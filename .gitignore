@@ -4,6 +4,20 @@
 __pycache__/
 *.pyc
 
+# Entornos virtuales, dependencias instaladas y cachés a cualquier profundidad
+.venv*/
+venv/
+env/
+.env/
+virtualenv/
+site-packages/
+pyvenv.cfg
+node_modules/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
 # Grabaciones y archivos locales de trabajo
 /audios/*
 !/audios/.gitkeep
