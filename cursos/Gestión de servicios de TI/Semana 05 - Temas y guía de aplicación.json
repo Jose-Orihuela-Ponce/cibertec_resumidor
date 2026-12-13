@@ -1,0 +1,16 @@
+{
+  "curso": "Gestión de servicios de TI",
+  "semana": 5,
+  "fuente": "Transcripción automática de la grabación identificada por el usuario como semana 5. Fecha de clase sin confirmar.",
+  "calidad": "31 fragmentos cubren la grabación completa. Hay errores de reconocimiento y repeticiones en pausas. No se ha escuchado la grabación íntegra.",
+  "temas": [
+    {"tema": "Gestión de incidentes", "clase": "Una interrupción o degradación no planificada del servicio requiere reducir el impacto y restaurar el servicio con rapidez."},
+    {"tema": "Flujo y comunicación", "clase": "Detectar, registrar, clasificar, diagnosticar y atender incidentes, con seguimiento y comunicación durante su ciclo de vida. Intervienen mesa de servicios, especialistas y proveedores según el caso."},
+    {"tema": "Problemas y soluciones temporales", "clase": "La gestión de incidentes busca recuperar el servicio. La gestión de problemas investiga las causas. Una solución temporal puede restablecer el servicio mientras se investiga."},
+    {"tema": "Configuración y cambios", "clase": "La información de configuración y las relaciones entre componentes ayudan a evaluar impacto. Una modificación puede requerir evaluación de riesgos y autorización de cambio."},
+    {"tema": "Evaluación del servicio", "clase": "Revisar el impacto, los tiempos y los resultados para usuarios, además de los tickets cerrados."},
+    {"tema": "Indicadores de red", "clase": "El profesor encarga investigar latencia, jitter y un tercer término transcrito como 'pin', posiblemente ping, pendiente de confirmación en audio."}
+  ],
+  "avisos": "El profesor anuncia un examen en el aula virtual y dice que se podrá resolver hasta el domingo; menciona que revisará a las 11, sin precisar de forma inequívoca el día ni el límite exacto. Pide revisar la fecha mostrada en el aula. Dice que compartió material con el delegado. Próxima sesión: viernes.",
+  "pendientes": "Comprobar en el aula la fecha y hora, el estado del examen, su consigna, modalidad, formato y denominación. La fecha de la grabación no está confirmada; no convertir el domingo en una fecha exacta."
+}

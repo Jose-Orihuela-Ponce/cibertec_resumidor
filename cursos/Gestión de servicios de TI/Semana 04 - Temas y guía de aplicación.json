@@ -1,0 +1,17 @@
+{
+  "curso": "Gestión de servicios de TI",
+  "semana": 4,
+  "fuente": "Transcripción de semana 4; semana identificada por el usuario. Fecha de sesión no confirmada.",
+  "calidad": "Transcripción automática; el reconocedor confunde ITIL con ETL y CI con otras siglas y repite palabras durante pausas. El tramo 01:45–01:50 se recuperó en cinco partes de un minuto. No se escuchó manualmente toda la grabación.",
+  "temas": [
+    {"tema":"Implementación de ITIL", "clase":"Evaluar madurez de procesos, capacidades del personal y herramientas; definir objetivos como tiempos de resolución, calidad y satisfacción; involucrar y capacitar a las personas.", "aplicacion":"Partir de la situación actual y priorizar mejoras medibles."},
+    {"tema":"Gestión de incidentes", "clase":"Restablecer el servicio y reducir el impacto; registrar, priorizar, asignar, diagnosticar, comunicar y dar seguimiento. Una solución temporal puede permitir continuar mientras se investiga.", "complemento":"Registrar un ticket es solo una parte del proceso; un incidente recurrente puede motivar la gestión de problemas, sin dejar de ser incidente."},
+    {"tema":"Gestión de nivel de servicio", "clase":"Acordar objetivos de servicio claros y alcanzables, medirlos, reportarlos y revisarlos con las partes interesadas.", "aplicacion":"Definir qué se mide, periodo y responsabilidades antes de evaluar cumplimiento."},
+    {"tema":"Gestión de configuración y CI", "clase":"Mantener información confiable de componentes necesarios para entregar servicios y de sus relaciones. No todo activo debe tratarse como CI.", "ejemplo":"Un servidor DNS puede estar relacionado con aplicaciones que dependen de él; sus relaciones ayudan a evaluar el impacto de una falla."},
+    {"tema":"CMDB", "clase":"Una base de datos de configuración registra CI y relaciones; tener una herramienta no basta: hacen falta responsables, control y actualización. Una hoja de cálculo o repositorio puede servir según el contexto.", "aplicacion":"Registrar responsable, atributos y dependencias, y comprobar periódicamente que estén actualizados."},
+    {"tema":"Cambios, problemas y configuración", "clase":"La configuración aporta información a incidentes, problemas y cambios. La habilitación de cambios evalúa riesgos y autorizaciones; configuración no es por sí sola la responsable de resolver incidentes."},
+    {"tema":"Evaluación de resultados", "clase":"Cerrar una cantidad de tickets no demuestra por sí solo eficacia: revisar tiempos, recurrencia, satisfacción e impacto en el negocio."}
+  ],
+  "avisos": "Al cierre el docente pide al delegado compartir el material, menciona un manual de ITIL 4 y recomienda un webinar sobre evolución del Service Desk. La URL no aparece en la transcripción. No se identificó una entrega nueva ni una fecha de examen en el cierre.",
+  "precauciones": "El docente comenta la versión 5 de ITIL; se conserva como afirmación de clase sin verificación externa. La grabación menciona marzo de 2026 al inicio, pero no basta para establecer la fecha real de esta sesión."
+}

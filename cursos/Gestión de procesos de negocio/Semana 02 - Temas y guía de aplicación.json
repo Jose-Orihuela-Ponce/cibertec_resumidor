@@ -1,0 +1,267 @@
+{
+  "version": 1,
+  "curso": "Gestión de procesos de negocio",
+  "semana": 2,
+  "titulo": "Alineación de procesos con TOGAF, Fase Preliminar y Fase A",
+  "fuente": {
+    "transcripcion": "Semana 02 - Alineación de procesos con TOGAF - Fase Preliminar y Fase A.txt",
+    "cobertura": "Sesión completa revisada; selección de teoría y ejemplos, sin avisos ni plazos administrativos.",
+    "sha256_audio_original": "2ef33ef72407f74bff5af010561b3031bf49059cd97877e8fb8641f774cef2ac"
+  },
+  "uso": {
+    "proposito": "Base breve para desarrollar actividades con el enfoque de la profesora sin releer habitualmente la transcripción completa.",
+    "criterio": "Usar con la guía teórica de la semana 1 y con la consigna, rúbrica y retroalimentaciones vigentes. Las aplicaciones son orientaciones de esta síntesis, no nuevos requisitos de entrega.",
+    "volver_al_txt": "Solo para citas literales, preguntas sobre qué se dijo, discrepancias, detalles ausentes o comprobación del contexto.",
+    "atribucion": "Resumen, enfoque y ejemplos sintetizan la clase. Los complementos son aclaraciones añadidas; no se atribuyen a la profesora. Los casos se conservan como ejemplos narrados, sin verificación histórica o comercial independiente."
+  },
+  "idea_central": "Antes de diseñar un sistema, acordar qué se quiere lograr, quién participa, qué reglas se respetarán, qué se incluye y con qué limitaciones. La coherencia entre estas decisiones sostiene el proyecto.",
+  "caso_conductor": {
+    "nombre_usado": "GymFit",
+    "contexto_de_clase": "Caso de un centro médico deportivo con alta demanda y demoras en la inscripción que afectan la atención y los ingresos. Se propone digitalizar la inscripción y mantener ordenada la información del afiliado.",
+    "uso": "Referencia didáctica para relacionar estrategia, dolor, solución, equipo, principios y visión. Sus datos no deben copiarse como si correspondieran a la empresa del trabajo."
+  },
+  "temas": [
+    {
+      "id": "S02-T01",
+      "tema": "ADM iterativo y adaptación al proyecto",
+      "resumen": "Se puede iterar el ciclo completo, entre fases y dentro de una fase. Cada revisión debe comprobar que la arquitectura sigue respondiendo a las necesidades del negocio.",
+      "enfoque_docente": "Volver a una fase anterior no implica necesariamente un error: permite incorporar lo aprendido. Documentar el cambio, validarlo con los interesados y ajustar alcance y cronograma.",
+      "ejemplos_clase": [
+        {
+          "caso": "Pago de inscripción del gimnasio",
+          "idea": "Al descubrir en fase B que el pago depende de otra empresa, volver a A para revisar el alcance y agregar al proveedor como interesado."
+        },
+        {
+          "caso": "Gob.pe",
+          "idea": "La incorporación progresiva de entidades ilustra un alcance por etapas que se revisa durante la transformación."
+        }
+      ],
+      "aplicacion": "Justificar las fases y el detalle necesarios para el proyecto, y registrar los cambios en las decisiones relacionadas.",
+      "complemento": {
+        "tipo": "resolucion_de_contradiccion_oral",
+        "texto": "Una frase aislada de la grabación describe una receta de una sola pasada, pero la explicación inmediata insiste en repetir y revisar el ciclo. Se adopta esa explicación reiterada, coherente con el ejemplo del proveedor de pagos."
+      },
+      "referencias_clase": [
+        "00:18:05-00:24:40",
+        "00:24:47-00:27:59",
+        "00:30:00-00:32:51"
+      ]
+    },
+    {
+      "id": "S02-T02",
+      "tema": "Fase Preliminar y descripción de la organización",
+      "resumen": "Prepara a la organización: identifica áreas impactadas, capacidad y madurez, gobierno, herramientas, equipo, principios y forma de trabajo. Para el curso se organiza en descripción de la empresa, equipo, principios y metodología.",
+      "enfoque_docente": "La descripción empresarial debe justificar el proyecto. Incluir actividad, productos o servicios, clientes, estructura, misión y visión, y vincularlos con el proceso que duele.",
+      "ejemplos_clase": [
+        {
+          "caso": "GymFit y crecimiento",
+          "idea": "La intención de expandirse entra en tensión con una inscripción lenta, manual y presencial. La descripción explica por qué es necesario cambiar."
+        }
+      ],
+      "aplicacion": "Seleccionar información relevante y representar la estructura organizacional. Mostrar la relación entre estrategia y problema, evitando una historia empresarial de relleno.",
+      "complemento": {
+        "tipo": "aclaracion_didactica",
+        "texto": "La madurez no depende solo de la actitud frente al cambio: también de procesos documentados, roles, información, herramientas y capacidad para sostener el trabajo. Los detalles no disponibles deben quedar como datos por levantar, sin inventarlos."
+      },
+      "referencias_clase": [
+        "00:32:54-00:46:35"
+      ]
+    },
+    {
+      "id": "S02-T03",
+      "tema": "Equipo de arquitectura, patrocinador y usuarios",
+      "resumen": "Definir participantes y responsabilidades concretas. Incluir a quienes conocen y ejecutan el proceso, a los usuarios afectados y al patrocinador que respalda las decisiones y el resultado del negocio.",
+      "enfoque_docente": "No formar un equipo exclusivamente de TI. La profesora contrasta medir que el sistema funcione con medir el beneficio que obtiene el negocio.",
+      "ejemplos_clase": [
+        {
+          "caso": "GymFit",
+          "idea": "Supervisor, recepcionista, cliente, director de proyecto y consultor aportan perspectivas distintas del proceso."
+        },
+        {
+          "caso": "Farmacia",
+          "idea": "El químico farmacéutico conoce condiciones de la operación que pueden cambiar el diseño de procesos y datos; debe ser consultado."
+        }
+      ],
+      "aplicacion": "Usar cargos pertinentes y describir qué decide o hace cada uno. Separar patrocinio, dirección, conocimiento operativo y apoyo técnico.",
+      "complemento": {
+        "tipo": "precision_didactica",
+        "texto": "Participar como interesado o usuario consultado no significa integrar formalmente el equipo de arquitectura. El patrocinador debe tener autoridad y responsabilidad sobre el beneficio esperado; no se determina solo por el nombre de su área."
+      },
+      "referencias_clase": [
+        "00:46:36-00:55:10"
+      ]
+    },
+    {
+      "id": "S02-T04",
+      "tema": "Principios de arquitectura e implicaciones reales",
+      "resumen": "Son reglas duraderas para orientar decisiones. En el formato del curso, cada principio lleva declaración —qué regla establece—, explicación —por qué se necesita— e implicaciones —qué obliga a hacer o aceptar—.",
+      "enfoque_docente": "Las implicaciones son la prueba del principio. Deben producir decisiones, costos, cambios de hábitos, capacitación o controles concretos; una intención sin consecuencias no guía el proyecto.",
+      "ejemplos_clase": [
+        {
+          "caso": "Cafetería de Manolo",
+          "idea": "Ningún pedido se pierde entre mesa y cocina: registro completo y consultable; evita errores y pérdidas de clientes; implica registro digital, capacitación y preparar solo pedidos registrados."
+        },
+        {
+          "caso": "Datos del afiliado",
+          "idea": "Registrar una sola vez implica reutilizar los datos disponibles y evitar solicitudes repetidas entre sedes."
+        }
+      ],
+      "aplicacion": "Redactar principios propios del problema y explicar qué decisiones concretas cambian. Vincularlos a los objetivos y comprobar su coherencia con el alcance.",
+      "complemento": {
+        "tipo": "precision_didactica",
+        "texto": "Un objetivo expresa un resultado; un principio establece una regla para decidir. Los enunciados amplios del caso —beneficio, optimización y participación— necesitan convertirse en reglas aplicables. Reutilizar datos no elimina la autenticación, los permisos o la actualización justificada de información."
+      },
+      "referencias_clase": [
+        "00:55:13-01:06:09",
+        "01:06:47-01:11:32"
+      ]
+    },
+    {
+      "id": "S02-T05",
+      "tema": "Metodología y elección estratégica del proceso",
+      "resumen": "Explicar por qué se elige un proceso y cómo se utilizará TOGAF. Declarar qué fases cubrirá el proyecto y cuáles quedarán fuera o como pasos posteriores.",
+      "enfoque_docente": "Preguntar si el proceso mueve un objetivo estratégico. GymFit elige la inscripción por su efecto en el primer contacto, las ventas y la imagen. La metodología debe estar adaptada, no copiada.",
+      "ejemplos_clase": [
+        {
+          "caso": "Inscripción de GymFit",
+          "idea": "Priorizar el proceso con impacto directo en la atención e ingresos y dejar abierta la extensión a otros procesos."
+        }
+      ],
+      "aplicacion": "Describir brevemente el propósito de cada fase elegida. Distinguir las fases de todo el proyecto de las que corresponden a la entrega actual.",
+      "complemento": {
+        "tipo": "aclaracion_de_alcance_academico",
+        "texto": "La propuesta docente para el recorrido del curso incluye Preliminar, A, B, C, D, E y G; F y H quedan como pasos siguientes. Esto no significa que una actividad inicial deba desarrollar todas. Un proceso de soporte también debe justificar su contribución estratégica; no se descarta por llamarse compras o limpieza."
+      },
+      "referencias_clase": [
+        "01:12:35-01:15:45"
+      ]
+    },
+    {
+      "id": "S02-T06",
+      "tema": "Fase A, visión de valor y declaración de trabajo",
+      "resumen": "Establece la visión de alto nivel y busca respaldo para desarrollar la arquitectura. Aclara beneficios, interesados, objetivos, alcance, restricciones, riesgos y responsabilidades.",
+      "enfoque_docente": "Es una fase de negociación y compromiso: todos deben entender qué se hará, para qué, hasta dónde y bajo qué condiciones. La propuesta debe explicar qué gana la empresa.",
+      "ejemplos_clase": [
+        {
+          "caso": "Págalo.pe",
+          "idea": "La visión de evitar colas se traduce en objetivos como el porcentaje de pagos digitales y en necesidades de ciudadanos, entidades, banco y seguridad."
+        }
+      ],
+      "aplicacion": "Redactar una visión comprensible del cambio y su valor. Cuando la consigna lo solicite, formalizar alcance, criterios de aceptación, responsables, comunicaciones, entregables, riesgos y cronograma general en la declaración de trabajo.",
+      "complemento": {
+        "tipo": "precision_didactica",
+        "texto": "La declaración de trabajo de arquitectura se compara en clase con un acta de constitución por su función de acordar y respaldar el esfuerzo; no son documentos necesariamente idénticos."
+      },
+      "referencias_clase": [
+        "01:15:52-01:24:06"
+      ]
+    },
+    {
+      "id": "S02-T07",
+      "tema": "Objetivos de negocio medibles y línea base",
+      "resumen": "Los objetivos del proyecto deben contribuir a los objetivos estratégicos y poder comprobarse. Indicar resultado, indicador, situación inicial, meta y plazo.",
+      "enfoque_docente": "Evitar frases como eliminar colas sin medida. Comprobar que los números sean razonables y medir el avance desde una línea base.",
+      "ejemplos_clase": [
+        {
+          "caso": "Tiempo de inscripción",
+          "idea": "La profesora propone reducirlo de 25 a 8 minutos en seis meses. Es una formulación didáctica, no una medición real transferible a otra empresa."
+        }
+      ],
+      "aplicacion": "Definir cómo se calcula el indicador, de dónde sale la base y cuándo se verificará la meta. Vincular cada objetivo con una prioridad estratégica.",
+      "complemento": {
+        "tipo": "complemento_didactico",
+        "texto": "SMART: específico, medible, alcanzable, relevante y con plazo. Si no existe una medición, identificar el supuesto o la base pendiente y cómo se obtendrá; no presentar una estimación como observación real. El objetivo del proyecto puede ser más concreto que el corporativo, manteniendo su alineación."
+      },
+      "referencias_clase": [
+        "01:24:14-01:28:05"
+      ]
+    },
+    {
+      "id": "S02-T08",
+      "tema": "Objetivo, meta y motivador",
+      "resumen": "El objetivo indica hacia dónde se quiere avanzar; la meta concreta qué se alcanzará; el motivador explica qué impulsa el cambio. Puede ser interno, como costos altos, o externo, como competencia o exigencias del entorno.",
+      "enfoque_docente": "No confundir el motivo para cambiar con una acción de la solución. En GymFit, la insatisfacción y la pérdida de ingresos explican por qué es necesario actuar.",
+      "ejemplos_clase": [
+        {
+          "caso": "GymFit",
+          "idea": "Mejorar la inscripción es el rumbo; un tiempo de atención objetivo concreta la meta; clientes insatisfechos e ingresos afectados motivan el proyecto."
+        }
+      ],
+      "aplicacion": "Para cada objetivo, especificar su meta y una presión o necesidad que lo justifique. Mantener la diferencia entre el porqué y el qué hacer.",
+      "complemento": null,
+      "referencias_clase": [
+        "01:28:06-01:30:25"
+      ]
+    },
+    {
+      "id": "S02-T09",
+      "tema": "Alcance, requerimientos y restricciones",
+      "resumen": "El alcance delimita el proceso y lo que se atenderá. Los requerimientos expresan lo que necesita el negocio. Las restricciones fijan límites y condiciones, como dinero, tiempo, herramientas o capacidades disponibles.",
+      "enfoque_docente": "Expresar también lo que queda fuera y reconocer las limitaciones desde el inicio. Si faltan recursos, considerar una solución modular; si hay resistencia al cambio, prever capacitación y acompañamiento.",
+      "ejemplos_clase": [
+        {
+          "caso": "GymFit",
+          "idea": "Inscripción remota y membresía digital dentro del alcance; cobranzas vencidas y gestión de entrenadores como posibles exclusiones. Se reconocen falta de recursos, documentación y especialistas, y poca flexibilidad al cambio."
+        }
+      ],
+      "aplicacion": "Precisar inicio y fin del tramo, áreas o sedes incluidas y exclusiones. Separar la necesidad del negocio de las limitaciones para realizarla.",
+      "complemento": {
+        "tipo": "correccion_conceptual",
+        "texto": "En clase se equipara restricción con riesgo para insistir en no ocultar limitaciones. Conviene distinguirlos: una restricción es un límite conocido; un riesgo es un evento o condición incierta que puede afectar un objetivo. Un presupuesto limitado puede originar el riesgo de no completar el alcance. Requerimientos, casos de uso y flujos tampoco son sinónimos: estos últimos pueden ayudar a representar o detallar necesidades.",
+        "fuentes": [
+          "RIESGOS"
+        ]
+      },
+      "referencias_clase": [
+        "00:20:01-00:20:28",
+        "01:30:36-01:34:13"
+      ]
+    },
+    {
+      "id": "S02-T10",
+      "tema": "Matriz de interesados y resolución de necesidades en conflicto",
+      "resumen": "Identifica interesados y lo que necesitan del proyecto. Puede incorporar influencia e interés para orientar participación, validación y comunicación.",
+      "enfoque_docente": "Redactar necesidades frente al cambio concreto, no funciones genéricas. La matriz permite anticipar tensiones y decidir con los objetivos y principios, no solo con la autoridad del solicitante.",
+      "ejemplos_clase": [
+        {
+          "caso": "Supervisor y recepcionista de GymFit",
+          "idea": "Reportes con muchos datos pueden alargar la inscripción. Registrar primero lo indispensable y completar después los datos adicionales puede conciliar ambas necesidades."
+        },
+        {
+          "caso": "Target en Canadá",
+          "idea": "La profesora ilustra el costo de un despliegue acelerado que no atiende suficientemente a quienes cargan y usan los datos operativos."
+        }
+      ],
+      "aplicacion": "Anotar necesidad específica, influencia e interés, y explicar cómo se atenderán los conflictos que afecten el objetivo prioritario.",
+      "complemento": {
+        "tipo": "aclaracion_didactica",
+        "texto": "Completar datos después solo procede si no se posterga información indispensable para el servicio o sus controles. La influencia es capacidad de afectar decisiones; el interés es grado de involucramiento o afectación. No asignar niveles únicamente por jerarquía."
+      },
+      "referencias_clase": [
+        "01:34:15-01:43:23"
+      ]
+    }
+  ],
+  "ruta_para_aplicar": [
+    "Mantener la empresa y el problema diagnosticados; justificar el vínculo con la estrategia.",
+    "Definir la capacidad inicial, los participantes y sus responsabilidades.",
+    "Redactar reglas con implicaciones y explicar las fases que se utilizarán.",
+    "Expresar el cambio esperado mediante objetivos, indicadores, bases, metas y plazos.",
+    "Delimitar alcance y exclusiones, necesidades del negocio y restricciones reales.",
+    "Identificar interesados, anticipar conflictos y comprobar la coherencia de todo el conjunto."
+  ],
+  "precauciones_de_la_fuente": [
+    "El nombre del gimnasio aparece con variantes en la transcripción. Se usa GymFit como rótulo del caso conductor; la mención final de Smart Fit no permite concluir que sean la misma empresa.",
+    "En el ejemplo de equipos autónomos la profesora menciona Spotify y luego duda del nombre. Se conserva la enseñanza de autonomía con estándares compartidos, sin atribuir el caso a una empresa confirmada.",
+    "Los casos sobre farmacia, gobierno digital y protección de datos ilustran la necesidad de consultar especialistas y condiciones del entorno. No constituyen una verificación de obligaciones legales vigentes.",
+    "La teoría de esta semana no desarrolla en detalle los entregables de fase B. Para resolverlos se necesitan su consigna y el material de la semana correspondiente."
+  ],
+  "fuentes_complementarias": [
+    {
+      "id": "RIESGOS",
+      "autor": "David Hillson, ponencia publicada por Project Management Institute",
+      "titulo": "How to manage the risks you didn't know you were taking",
+      "url": "https://www.pmi.org/learning/library/manage-risks-didnt-know-were-taking-9275"
+    }
+  ]
+}

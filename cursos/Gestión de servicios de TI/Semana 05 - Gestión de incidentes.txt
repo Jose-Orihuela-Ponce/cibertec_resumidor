@@ -1,0 +1,1708 @@
+Class recordings.m4a
+Duración: 02:31:05.216
+Fragmentos: 31
+
+[00:00:00.000 - 00:00:01.000] Gracias.
+[00:00:30.000 - 00:00:39.940] ahí ya llevamos las dos primeras prácticas
+[00:00:39.940 - 00:00:42.960] mesa de servicios y gestión de solicitudes
+[00:00:42.960 - 00:00:45.420] la tercera práctica involucrada es
+[00:00:45.420 - 00:00:47.280] la gestión de incidentes
+[00:00:47.280 - 00:00:51.600] aquí está la definición de lo que es un incidente
+[00:00:51.600 - 00:00:54.420] en dos partes es la interrupción no planificada
+[00:00:55.180 - 00:00:56.800] o inesperada de un servicio
+[00:00:56.800 - 00:01:02.460] y la reducción no planificada o inesperada en la calidad del servicio.
+[00:01:03.200 - 00:01:09.760] Puede ser que el servicio se caiga por completo, puede ser que esté lento, que a veces haga, que a veces no haga, que esté intermitente.
+[00:01:11.000 - 00:01:27.740] La pr de la gesti de incidentes tiene como prop minimizar el impacto negativo que tienen esos incidentes buscando la restauraci de la operaci normal del servicio lo m r posible
+[00:01:27.740 - 00:01:32.900] Y esta operación normal del servicio está especificada en los SLA.
+[00:01:33.640 - 00:01:44.740] Y entonces cualquier tipo de desviación a la especificación de los SLA y puede ser catalogada como un incidente.
+[00:01:45.460 - 00:01:50.740] Hay que analizarla, hay que revisarla precisamente para hacer esta categorización.
+[00:01:50.740 - 00:01:57.360] Y pues sí, lo que se busca es solucionarlo lo más rápidamente posible.
+[00:01:57.740 - 00:02:13.700] Aquí, dentro de la gestión de los incidentes, vamos a tener dos grandes flujos. El primero de ellos tiene que ver precisamente con el manejo y resolución de los incidentes.
+[00:02:13.700 - 00:02:47.160] Aqu tenemos seis grandes actividades y propiamente la detecci del incidente y el registro y la clasificaci de los incidentes Estas tres primeras actividades est directamente relacionadas con la herramienta que se est utilizando Entonces se puede imaginar llevar estas tres actividades de la detecci el registro y la clasificaci en una hoja de Excel
+[00:02:47.160 - 00:03:13.100] Y hace muchos años en una empresa donde yo estuve trabajando, lo hicimos. La verdad es que es materialmente imposible. Por eso es que las herramientas en la actualidad, como Remedy, ServiceNow, Manasenging, la que aplique, son muy útiles para poder eficientar todos estos flujos en la gestión de servicios.
+[00:03:13.100 - 00:03:30.800] Entonces, una vez que ya está registrado y clasificado el incidente, lo siguiente es propiamente hacer un diagnóstico. Bien, aquí hay una relación muy directa con la gestión de problemas por dos razones particulares.
+[00:03:30.800 - 00:03:33.080] bien, la primera de ellas
+[00:03:33.080 - 00:03:35.300] es porque
+[00:03:35.300 - 00:03:38.240] si el analista de la mesa
+[00:03:38.240 - 00:03:50.400] no encuentra informaci en la base de conocimiento relacionada con el incidente eso significa que en realidad lo que tenemos entre manos es un problema
+[00:03:51.140 - 00:03:59.000] Y entonces ahí se puede detonar el registro de un problema, para que se empiece a trabajar de la manera adecuada.
+[00:04:00.780 - 00:04:09.660] La segunda razón por la cual hay una relación directa con la gestión de problemas, pues es propiamente por la definición.
+[00:04:10.000 - 00:04:34.940] Porque un problema es la causa desconocida de uno o más incidentes. Entonces, esto nos lleva a un aprendizaje esencial. La mesa de servicio, cuando realiza actividades de la gestión de incidentes, no debe de tratar de solucionar nada que no esté previamente registrado en la base de conocimiento.
+[00:04:34.940 - 00:04:40.820] porque si no está ahí lo que significa es que nunca ha pasado no se conoce la
+[00:04:40.820 - 00:04:44.560] causa y por definición en realidad eso es un problema
+[00:04:44.560 - 00:04:50.960] entonces por eso hay que manejar hay que implementar una base de conocimiento
+[00:04:50.960 - 00:04:57.000] adecuado y bueno esto también implica que no se realiza realmente un
+[00:04:57.000 - 00:05:00.000] diagnóstico profundo aquí el diagnóstico que ha
+[00:05:00.000 - 00:05:06.480] hacer la mesa de servicios de los incidentes es preguntar las cosas básicas para poder encontrar
+[00:05:06.480 - 00:05:14.000] un documento en la base de conocimiento que sea útil. Y con eso se puede llevar a cabo propiamente
+[00:05:14.000 - 00:05:21.620] la resolución del incidente. Se aplica la resolución de lo que nos haya mostrado la base
+[00:05:21.620 - 00:05:27.640] de conocimiento y entonces con eso podemos proceder al cierre del incidente. Pero nuevamente,
+[00:05:27.640 - 00:05:30.600] en realidad, en la realidad
+[00:05:30.600 - 00:05:32.920] solucionar los incidentes
+[00:05:32.920 - 00:05:34.340] requiere más
+[00:05:34.340 - 00:05:36.700] que lo que está aquí establecido
+[00:05:36.700 - 00:05:37.800] en estas seis actividades
+[00:05:37.800 - 00:05:40.800] ya lo vimos, por eso hay que complementarlo
+[00:05:40.800 - 00:05:42.840] con la mesa, porque la mesa
+[00:05:42.840 - 00:05:45.320] de servicio tiene la responsabilidad
+[00:05:45.320 - 00:05:47.400] de la parte, por ejemplo, de la comunicación
+[00:05:47.400 - 00:05:49.240] aquí también hay que
+[00:05:49.240 - 00:05:50.920] relacionarlo con
+[00:05:50.920 - 00:05:53.240] la gestión de problemas, por lo que acabamos
+[00:05:53.240 - 00:05:55.320] de comentar, de que cuando no se conoce
+[00:05:55.320 - 00:05:57.040] la causa, estamos
+[00:05:57.040 - 00:06:02.020] realmente hablando de un problema y también lo tendríamos que relacionar con la práctica de la
+[00:06:02.020 - 00:06:09.080] gestión de conocimiento, porque esa base de conocimiento es una corresponsabilidad entre
+[00:06:09.080 - 00:06:22.320] problemas conocimientos y tambi incidentes b incidentes como consumidor Bien el segundo flujo tiene que ver con
+[00:06:22.320 - 00:06:25.100] la revisión periódica de los incidentes.
+[00:06:25.580 - 00:06:27.000] Pues aquí de lo que se trata en estas
+[00:06:27.000 - 00:06:29.160] tres grandes actividades es precisamente
+[00:06:29.160 - 00:06:31.920] de revisar los incidentes y hacer un
+[00:06:31.920 - 00:06:35.360] análisis de los registros. Puede ser por
+[00:06:35.360 - 00:06:37.440] semana, puede ser por mes, puede ser por
+[00:06:37.440 - 00:06:39.380] trimestre, y con esto vamos a
+[00:06:39.380 - 00:06:41.640] de identificar, por ejemplo, si hay
+[00:06:41.640 - 00:06:43.880] tendencias de algún tipo de incidente
+[00:06:43.880 - 00:06:45.680] que esté ocurriendo demasiado
+[00:06:45.680 - 00:06:48.160] frecuentemente o pudiera ser, por
+[00:06:48.160 - 00:06:50.200] ejemplo, también una cuestión de
+[00:06:50.200 - 00:06:55.900] de que estamos incumpliendo los niveles
+[00:06:55.900 - 00:06:58.220] de servicio, estamos rebasando los
+[00:06:58.220 - 00:07:00.060] tiempos para la resolución de los
+[00:07:00.060 - 00:07:01.980] incidentes. Eso nos lleva a la segunda
+[00:07:01.980 - 00:07:04.480] actividad de que hay que revisar también
+[00:07:04.480 - 00:07:07.600] aquí los modelos, mejorar los modelos de
+[00:07:07.600 - 00:07:09.880] los incidentes, porque también existen,
+[00:07:10.420 - 00:07:12.440] ¿sí? Esos modelos de incidentes son los
+[00:07:12.440 - 00:07:14.580] que principalmente pudieran estar
+[00:07:14.580 - 00:07:17.220] alimentando la base de conocimiento. Y
+[00:07:17.220 - 00:07:21.000] bueno, la última actividad es comunicar
+[00:07:21.000 - 00:07:23.120] la actualización de los modelos de
+[00:07:23.120 - 00:07:24.980] incidentes a las partes interesadas
+[00:07:24.980 - 00:07:35.560] internas de TI que correspondan Y entonces este es el segundo proceso importante o flujo importante que considerar dentro de
+[00:07:35.560 - 00:07:40.400] la gestión de incidentes. Bueno, factores
+[00:07:40.400 - 00:07:43.260] de éxito de la práctica.
+[00:07:44.520 - 00:07:47.800] Detectar los incidentes tempranamente,
+[00:07:48.360 - 00:07:51.620] lo más tempranamente posible. Y entonces
+[00:07:51.620 - 00:07:53.300] aquí hay una cuestión importante,
+[00:07:53.300 - 00:08:15.560] Sí, hay una métrica que nos habla del tiempo entre la ocurrencia del incidente y la detección. La única forma de poder reducir significativamente ese tiempo de detección con respecto al momento en el que ocurre es a través de las herramientas de monitoreo.
+[00:08:15.560 - 00:09:01.200] Entonces aqu tambi hay una relaci directa con la pr de monitoreo y gesti de eventos Y bueno si hablamos de las otras de los otros factores de resolver los incidentes r y eficientemente que aqu tiene que ver por ejemplo con la tasa de resoluci en el nivel uno es decir en la mesa de servicio s o el tiempo de diagn Este tiempo de diagn la forma de reducirlo es precisamente atendiendo este concepto o esta herramienta de la base de conocimiento y solucionando los incidentes solamente comprometi a tiempos cortos de lo que est ah ya documentado
+[00:09:01.200 - 00:09:09.120] o en la tercera, en el tercer factor de éxito, lo que es la mejora continua de la gestión de incidentes.
+[00:09:09.120 - 00:09:18.420] Así que en realidad pues habrá que buscar, aplicar modelos de incidentes, por eso viene la métrica del porcentaje de incidentes resueltos,
+[00:09:18.780 - 00:09:24.320] utilizando los modelos, utilizando lo que esté previamente documentado en la base de conocimiento.
+[00:09:24.320 - 00:09:27.280] en cuanto a los roles
+[00:09:27.280 - 00:09:30.620] vamos a tener un manager de incidentes
+[00:09:30.620 - 00:09:33.320] que precisamente es el que se va a hacer cargo
+[00:09:33.320 - 00:09:36.040] de coordinar todo el manejo de incidentes
+[00:09:36.040 - 00:09:39.200] el trabajo manual que en algún momento dado
+[00:09:39.200 - 00:09:42.500] se pudiera requerir, sobre todo cuando involucran
+[00:09:42.500 - 00:09:43.980] a varios equipos de trabajo
+[00:09:43.980 - 00:09:47.860] garantizar que haya una suficiente conciencia
+[00:09:47.860 - 00:09:50.520] de los incidentes, un sentido de urgencia
+[00:09:50.520 - 00:09:53.200] de lo que va primero, lo que va después
+[00:09:53.200 - 00:09:55.120] los criterios de prioridad
+[00:09:55.120 - 00:09:57.900] y bueno, otros roles que están involucrados
+[00:09:57.900 - 00:09:59.440] pues los propios analistas
+[00:10:00.000 - 00:10:12.900] De la mesa y los especialistas técnicos, proveedores, por supuesto, dueños de servicios, dueños de producto sobre el que se estén atendiendo los incidentes y propiamente también los usuarios.
+[00:10:12.900 - 00:10:37.900] En cuanto a las recomendaciones, la principal tiene que ver con el comprender y gestionar, mejorar el flujo de valor para la resolución de incidentes. Esto lo que quiere decir es, primero, diseñemos nuestro propio flujo de valor, procesos y procedimientos relacionados para los incidentes en nuestro contexto específico.
+[00:10:37.900 - 00:11:05.980] Si no cometamos el error, como ocurrió anteriormente, de enfocarnos en esta práctica solamente o en el proceso. Muchas empresas lo que hicieron fue tomar el libro de operaciones de ITIL versión 3 y copiar, literal, copiar el diagrama de flujo de la gestión de incidentes, llevarla a su propio documento y ponerle el nombre y decir que con eso ya tenían la gestión de incidentes.
+[00:11:05.980 - 00:11:07.880] No, no funciona de esa manera.
+[00:11:08.380 - 00:11:15.860] Aqu de lo que se trata es de hacer un traje a la medida Bien la siguiente pr
+[00:11:22.540 - 00:11:26.500] Entonces, empecemos con el tema de gestión de incidentes.
+[00:11:30.240 - 00:11:31.480] Buenas noches, profesor.
+[00:11:31.700 - 00:11:31.820] Sí.
+[00:11:32.600 - 00:11:32.940] ¿Qué tal?
+[00:11:33.040 - 00:11:36.760] Bueno, como usted ve, ¿qué es un incidente?
+[00:11:36.760 - 00:11:40.640] o cuando es un incidente
+[00:11:40.640 - 00:11:45.100] es algo que ocurre que no estaba planificado
+[00:11:45.100 - 00:11:51.160] y TIL viene ya desde TIL 4 y TIL 3
+[00:11:51.160 - 00:11:53.360] y de mucho más atrás
+[00:11:53.360 - 00:11:57.960] viene planificando, viene gestionando con las buenas prácticas
+[00:11:57.960 - 00:12:02.480] los temas de que los incidentes no se pueden eliminar
+[00:12:02.480 - 00:12:06.060] incidente no lo puedes eliminar
+[00:12:06.060 - 00:12:07.860] no lo puedes sacar fuera del contexto
+[00:12:07.860 - 00:12:10.020] de tu organización
+[00:12:10.020 - 00:12:11.520] lo que sí puedes hacer es
+[00:12:11.520 - 00:12:14.300] el impacto del incidente
+[00:12:14.300 - 00:12:15.460] sea lo más mínimo
+[00:12:15.460 - 00:12:18.140] para tu organización
+[00:12:18.140 - 00:12:20.360] de ocurrir un incidente
+[00:12:20.360 - 00:12:22.400] la solución, tenerlo lo más pronto
+[00:12:22.400 - 00:12:22.920] posible
+[00:12:22.920 - 00:12:46.220] habla de los SLA que son los acuerdos de nivel de servicio acuerdos de nivel de servicio donde est los contratos los tiempos de mantenimiento los tiempos de resoluci de problemas Y habla tambi de la trazabilidad o sea c la gesti de incidentes se mezcla con otras adicionales
+[00:12:46.220 - 00:12:51.300] Por ejemplo, se acuerda que hemos hablado de la mesa de servicios, ¿no?
+[00:12:52.080 - 00:12:58.000] Hemos hablado también de la gestión de la configuración, que es una base de datos.
+[00:12:59.300 - 00:13:02.040] ¿Te das cuenta que en todo ello hay una interrelación?
+[00:13:06.280 - 00:13:10.720] ¿Quién es el que recibe el reporte del incidente?
+[00:13:16.220 - 00:13:20.660] ¿Se malogró una impresora?
+[00:13:21.160 - 00:13:22.460] ¿Van al gerente o a dónde van?
+[00:13:32.460 - 00:13:34.960] ¿O dónde se iría si es que se malogra la impresora?
+[00:13:37.500 - 00:13:38.520] En la área de soporte.
+[00:13:39.620 - 00:13:50.320] Claro soporte pues O como aqu lo conoce Itil lo conoces como mesa de servicio o mesa de servicio o service deck
+[00:13:50.320 - 00:13:52.820] dentro del service deck
+[00:13:52.820 - 00:13:55.640] no, área de soporte, no service deck
+[00:13:55.640 - 00:13:58.360] o mesa de servicio
+[00:13:58.360 - 00:13:59.100] como lo guste
+[00:13:59.100 - 00:14:00.840] dentro de él
+[00:14:00.840 - 00:14:04.360] está contemplado nivel 1 y nivel 2
+[00:14:04.360 - 00:14:07.280] nivel 3, nivel 4
+[00:14:07.280 - 00:14:09.920] puede ser que sea muy aparte
+[00:14:09.920 - 00:14:13.120] fuera de la organización o ya son otros
+[00:14:13.120 - 00:14:15.240] especialistas ya, netamente de la marca
+[00:14:15.240 - 00:14:18.840] por ejemplo, ¿no? Entonces, Heldeps, por
+[00:14:18.840 - 00:14:21.840] ejemplo, los Heldeps son los que van en
+[00:14:21.840 - 00:14:24.200] primera línea a ver de repente es cable
+[00:14:24.200 - 00:14:26.880] o se ha movido o de repente es toner,
+[00:14:27.000 - 00:14:27.420] nada más.
+[00:14:29.460 - 00:14:31.360] Si es crítico la situación ya entre
+[00:14:31.360 - 00:14:32.220] los service deck.
+[00:14:34.540 - 00:14:36.780] Donde ellos también tienen que reportar
+[00:14:36.780 - 00:14:39.140] el incidente, tienen que generar un
+[00:14:39.140 - 00:14:40.380] ticket de reporte
+[00:14:40.380 - 00:14:45.260] y como venimos diciendo, no solamente
+[00:14:45.260 - 00:14:46.200] generar el ticket,
+[00:14:47.500 - 00:14:48.800] porque generar ticket
+[00:14:48.800 - 00:14:50.940] y dar una pronta
+[00:14:50.940 - 00:14:51.740] solución
+[00:14:51.740 - 00:14:54.700] no es la idea de
+[00:14:54.700 - 00:14:57.100] la gestión de servicios en
+[00:14:57.100 - 00:14:59.040] TI. La idea también
+[00:14:59.040 - 00:15:00.000] es generar un report
+[00:15:00.000 - 00:15:01.600] de solución, la idea es
+[00:15:01.600 - 00:15:04.160] guardar información
+[00:15:04.160 - 00:15:05.200] las ocurrencias
+[00:15:05.200 - 00:15:07.920] para más adelante sacar
+[00:15:07.920 - 00:15:08.920] un reporte general
+[00:15:08.920 - 00:15:13.900] ahí estamos realmente
+[00:15:13.900 - 00:15:14.660] gestionando
+[00:15:14.660 - 00:15:18.300] entonces se dan cuenta que todo tiene relación
+[00:15:18.300 - 00:15:20.380] y en ITIL
+[00:15:20.380 - 00:15:22.140] también indica, no necesariamente
+[00:15:22.140 - 00:15:24.280] tenemos que pasar por todas
+[00:15:24.280 - 00:15:25.200] las prácticas
+[00:15:25.200 - 00:15:27.940] no es así, no es que
+[00:15:27.940 - 00:15:29.940] tengamos que obligatoriamente pasar
+[00:15:29.940 - 00:15:31.600] por todas las prácticas de ideas,
+[00:15:32.480 - 00:15:34.100] ponerlo en práctica y dar solución.
+[00:15:34.960 - 00:15:36.980] Así no ocupemos todas las prácticas,
+[00:15:37.080 - 00:15:38.380] las 34 prácticas.
+[00:15:40.240 - 00:15:42.220] En ITIL 4, ¿cuántas prácticas eran?
+[00:15:45.100 - 00:15:46.460] ¿Tienen a bien idea?
+[00:15:49.240 - 00:15:51.060] ¿Cuántas prácticas eran en ITIL 4?
+[00:15:51.060 - 00:15:51.280] ¿Cuántas prácticas eran en ITIL 4?
+[00:15:59.940 - 00:16:04.700] y TIL 4
+[00:16:04.700 - 00:16:06.580] siguen siendo 34 prácticas
+[00:16:06.580 - 00:16:08.420] también, igual que TIL 5
+[00:16:08.420 - 00:16:09.400] no ha cambiado
+[00:16:09.400 - 00:16:23.260] es la diferencia o por qu se ha visto obligado a cambiar de versi La versi se ha visto obligada m a cambiar por tema de la gu correcto s est bien
+[00:16:23.260 - 00:16:27.680] O sea, ahora le da más, o sea, si en ITIC 4 ya se usaba la guía también,
+[00:16:27.940 - 00:16:33.440] aquí ahora le dan un espacio más, más, digamos, más titularidad le dan a la guía, ¿no?
+[00:16:33.440 - 00:16:35.160] pero aparte de ello
+[00:16:35.160 - 00:16:37.700] es que ahora ha migrado a ser
+[00:16:37.700 - 00:16:39.660] gestión de productos
+[00:16:39.660 - 00:16:42.160] y servicios, ya no solo gestión de servicios
+[00:16:42.160 - 00:16:45.600] eso es más que todo, porque la IA
+[00:16:45.600 - 00:16:47.500] se viene utilizando desde el 4
+[00:16:47.500 - 00:16:49.600] así que no
+[00:16:49.600 - 00:16:51.700] digamos que por culpa de la IA o no
+[00:16:51.700 - 00:16:53.960] ahora se ha migrado
+[00:16:53.960 - 00:16:55.020] o sea, ahora la idea
+[00:16:55.020 - 00:16:57.840] de la gestión de servicios de IA
+[00:16:57.840 - 00:16:59.660] es orientarse por
+[00:16:59.660 - 00:17:01.660] los productos digitales y servicios
+[00:17:01.660 - 00:17:02.020] también
+[00:17:02.020 - 00:17:04.720] esa es más que todo la idea
+[00:17:04.720 - 00:17:07.360] después de que la IA
+[00:17:07.360 - 00:17:09.160] los proyectos ágiles
+[00:17:09.160 - 00:17:10.800] la agilidad en los proyectos
+[00:17:10.800 - 00:17:13.160] todo ese tema ya de ITIL 4
+[00:17:13.160 - 00:17:14.040] se ha venido ya
+[00:17:14.040 - 00:17:17.160] solamente aquí se ha recalcado mucho más
+[00:17:17.160 - 00:17:17.680] nada más
+[00:17:17.680 - 00:17:21.380] y las prácticas siguen siendo las 34
+[00:17:21.380 - 00:17:23.820] las dimensiones
+[00:17:23.820 - 00:17:24.900] siguen siendo las 4
+[00:17:24.900 - 00:17:40.340] dimensiones tambi de ITIL 4 con los mismos problemas los mismos digamos debilidades o las amenazas externas siguen siendo los mismos Despu solamente ITIL 5 las 34 pr se
+[00:17:40.340 - 00:17:48.180] conservan, solamente en ITIL 4 se agrupaban, las 34 prácticas se agrupaban en tres grupos.
+[00:17:48.180 - 00:17:51.660] ahora las 34 prácticas
+[00:17:51.660 - 00:17:53.580] se agrupan en dos grupos nada más ya
+[00:17:53.580 - 00:17:55.540] pero siguen siendo
+[00:17:55.540 - 00:17:56.460] 34 ya
+[00:17:56.460 - 00:17:58.540] cuatro dimensiones
+[00:17:58.540 - 00:18:01.480] y en ITIL 5
+[00:18:01.480 - 00:18:03.700] también el tema de que
+[00:18:03.700 - 00:18:05.780] hay de los 34 prácticas
+[00:18:05.780 - 00:18:07.620] hay 15
+[00:18:07.620 - 00:18:09.340] que se profundiza bastante
+[00:18:09.340 - 00:18:11.280] que se dividen en
+[00:18:11.280 - 00:18:13.460] tres módulos que son los módulos de
+[00:18:13.460 - 00:18:15.320] gestión práctica o sea
+[00:18:15.320 - 00:18:17.760] no es que sean 15
+[00:18:17.760 - 00:18:20.220] muchos se equivocan a veces también ahí
+[00:18:20.220 - 00:18:22.260] he visto por ahí que ponen ¿no?
+[00:18:22.900 - 00:18:23.780] y TIL 5
+[00:18:23.780 - 00:18:26.500] contempla 15 prácticas, no es así
+[00:18:26.500 - 00:18:27.680] es 34
+[00:18:27.680 - 00:18:31.020] solo que de las 34 prácticas
+[00:18:31.020 - 00:18:34.820] hay una gestión
+[00:18:34.820 - 00:18:36.440] de prácticas que es, digamos
+[00:18:36.440 - 00:18:38.600] son 3 módulos
+[00:18:38.600 - 00:18:48.980] que est dividido en 5 pr cada uno y son 15 que se estudian en s relacionadas Eso lo vamos a ver conforme vayamos avanzando
+[00:18:58.060 - 00:19:00.200] La gestión de incidentes,
+[00:19:01.560 - 00:19:03.060] Incident Management,
+[00:19:03.060 - 00:19:07.000] la gestión de incidentes es una práctica de gestión
+[00:19:07.000 - 00:19:10.580] cuyo propósito, mire bien acá lo que dice bien claro,
+[00:19:10.740 - 00:19:12.660] el propósito de la gestión de incidentes
+[00:19:12.660 - 00:19:16.800] es minimizar el impacto negativo de los incidentes
+[00:19:16.800 - 00:19:20.880] mediante el restablecimiento de la operación normal
+[00:19:20.880 - 00:19:22.780] del servicio lo antes posible.
+[00:19:23.800 - 00:19:26.200] Es decir, de que el impacto sea lo más mínimo
+[00:19:26.200 - 00:19:29.140] y cómo usted logra que el impacto sea lo más mínimo
+[00:19:29.140 - 00:19:32.220] y que la operación vuelva a su normalidad
+[00:19:32.220 - 00:19:34.480] lo antes posible.
+[00:19:37.000 - 00:19:46.760] cuando hablamos de impacto, gestión de incidentes, cuando por ejemplo la incidencia puede ser total o puede ser parcial.
+[00:19:47.940 - 00:19:56.000] Por ejemplo, que digamos tenemos una lentitud para enviar correos, por ejemplo,
+[00:19:56.000 - 00:20:00.000] o para hacer descargas, ¿no? Normalmente nos demoramos 10...
+[00:20:00.000 - 00:20:02.560] minutos en descargas y nos estamos
+[00:20:02.560 - 00:20:04.940] demorando 15 a 20 minutos ahorita.
+[00:20:05.100 - 00:20:08.320] Entonces, esa es una forma de minimizar,
+[00:20:08.540 - 00:20:10.320] o sea, una forma de minimizar el servicio,
+[00:20:11.160 - 00:20:13.480] pero no de una manera cortante, sino de
+[00:20:13.480 - 00:20:15.020] una manera mínima, o sea,
+[00:20:16.760 - 00:20:17.920] amenorar el servicio.
+[00:20:21.740 - 00:20:24.360] Es como, por ejemplo, tenemos una ducha,
+[00:20:25.380 - 00:20:27.140] ¿no? Abremos la ducha para bañarnos, nos
+[00:20:27.140 - 00:20:28.340] cae un chorro de agua fuerte,
+[00:20:28.340 - 00:20:31.740] pero puede ser que al rato nos caiga
+[00:20:31.740 - 00:20:34.120] el chorro de agua pero más despacio
+[00:20:34.120 - 00:20:34.740] más lento
+[00:20:34.740 - 00:20:37.420] ese también es un incidente
+[00:20:37.420 - 00:20:39.680] el incidente puede ser total o puede ser parcial
+[00:20:58.340 - 00:20:59.340] Gracias.
+[00:21:10.000 - 00:21:24.220] la gestión de incidentes
+[00:21:24.220 - 00:21:24.500] miren
+[00:21:24.500 - 00:21:28.060] pertenece al módulo especializado
+[00:21:28.060 - 00:21:29.340] MSF
+[00:21:29.340 - 00:21:31.780] el módulo MSF
+[00:21:31.780 - 00:21:32.960] es de monitorear
+[00:21:32.960 - 00:21:35.720] dar soporte y cumplir
+[00:21:35.720 - 00:21:42.060] queda presente lo que le estoy diciendo
+[00:21:42.060 - 00:21:43.980] y TIL 5
+[00:21:43.980 - 00:21:46.620] contempla 34 prácticas de gestión
+[00:21:46.620 - 00:21:50.060] hay 3 módulos de paquete que se
+[00:21:50.060 - 00:21:51.500] conocen como Practice Manager
+[00:21:51.500 - 00:21:54.020] de las cuales son 15
+[00:21:54.020 - 00:21:55.680] las que se estudian específicamente
+[00:21:55.680 - 00:21:58.460] en 3 módulos especializados
+[00:21:58.460 - 00:21:59.560] MSF
+[00:21:59.560 - 00:22:01.820] que es de monitorear
+[00:22:01.820 - 00:22:04.140] dar soporte y atender solicitudes
+[00:22:04.140 - 00:22:06.880] el PIC
+[00:22:06.880 - 00:22:09.340] que es planificar, implementar y controlar
+[00:22:09.340 - 00:22:10.820] también son 5 prácticas ahí
+[00:22:10.820 - 00:22:13.080] CAI que es colaborar
+[00:22:13.080 - 00:22:15.320] asegurar y mejorar 5 prácticas
+[00:22:15.320 - 00:22:16.600] en total son 15
+[00:22:16.600 - 00:22:19.620] ¿dónde están las otras 19?
+[00:22:20.440 - 00:22:21.600] con las 19
+[00:22:21.600 - 00:22:22.260] forman
+[00:22:22.260 - 00:22:35.780] las 34 pr de gesti que quede presente eso solamente para un buen entendimiento o para entender mejor ya ITIL lo divide as en una gesti pr
+[00:22:36.700 - 00:22:39.020] Solamente para entenderlo mejor, nada más.
+[00:22:39.180 - 00:22:40.960] No es que sean las 15, nada más.
+[00:22:45.180 - 00:22:48.100] Entonces, MCF, el módulo MCF,
+[00:22:48.240 - 00:22:50.640] agrupa cinco prácticas especializadas
+[00:22:50.640 - 00:22:53.660] orientadas a monitorear los servicios,
+[00:22:53.660 - 00:22:56.980] atender las necesidades de los usuarios
+[00:22:56.980 - 00:23:02.640] gestionar las interrupciones
+[00:23:02.640 - 00:23:05.160] y contribuir a la estabilidad
+[00:23:05.160 - 00:23:07.660] y calidad de los servicios digitales
+[00:23:07.660 - 00:23:12.680] ¿Cuáles son las prácticas que contempla el MCF?
+[00:23:13.840 - 00:23:15.240] la mesa de servicio
+[00:23:15.240 - 00:23:17.160] que ya la hemos visto, ¿no es cierto?
+[00:23:17.360 - 00:23:18.680] ya hemos hablado de la mesa de servicio
+[00:23:18.680 - 00:23:20.820] la gestión de incidentes
+[00:23:20.820 - 00:23:21.960] las que estamos viendo ahorita
+[00:23:22.740 - 00:23:25.680] ¿No? Minimizar el impacto negativo de los incidentes,
+[00:23:26.420 - 00:23:28.960] restableciendo el servicio lo antes posible.
+[00:23:31.240 - 00:23:34.380] La mesa de servicio, actuar como punto de contacto
+[00:23:34.380 - 00:23:36.840] entre el proveedor de servicio y los usuarios.
+[00:23:39.080 - 00:23:50.240] correcto eso de la mesa de servicios dicen ustedes correcto Es el primer punto de contacto entre el cliente y la organizaci
+[00:23:51.340 - 00:23:52.400] ¿La mesa de servicios?
+[00:24:03.640 - 00:24:06.140] ¿Qué dicen? A ver, en el chat los leo.
+[00:24:06.140 - 00:24:06.460] A ver.
+[00:24:10.000 - 00:24:12.000] Sí, dicen por ahí.
+[00:24:26.560 - 00:24:30.880] Claro, por ejemplo, ¿qué proveedor de servicios les da a ustedes Internet?
+[00:24:34.780 - 00:24:36.640] Movistar, Wynn, claro, muy bien.
+[00:24:36.640 - 00:24:39.620] ya
+[00:24:39.620 - 00:24:41.860] digamos que hay una
+[00:24:41.860 - 00:24:44.100] avería en su servicio
+[00:24:44.100 - 00:24:44.720] de internet
+[00:24:44.720 - 00:24:46.520] ¿qué hacen?
+[00:24:48.100 - 00:24:48.980] llaman
+[00:24:48.980 - 00:24:50.800] ¿verdad?
+[00:24:51.180 - 00:24:52.420] ¿a qué se llama?
+[00:24:53.120 - 00:24:55.260] en Movistar se llama 104
+[00:24:55.260 - 00:24:56.440] 104 se llama
+[00:24:56.440 - 00:24:59.720] y en Movistar, pero en claro
+[00:25:00.000 - 00:25:06.620] también es 104
+[00:25:06.620 - 00:25:10.980] 1, 2, 3
+[00:25:10.980 - 00:25:11.940] ah ya, muy bien
+[00:25:11.940 - 00:25:13.780] ya, entonces, ¿qué es lo que hacen?
+[00:25:13.920 - 00:25:15.260] entonces nos llaman al 1, 2, 3
+[00:25:15.260 - 00:25:18.500] se comunican con, en este caso, con el call center
+[00:25:18.500 - 00:25:20.020] call center
+[00:25:20.020 - 00:25:21.680] si no puede resolver, digamos
+[00:25:21.680 - 00:25:24.000] sin línea, te pasa
+[00:25:24.000 - 00:25:25.540] a la mesa de servicio, entonces
+[00:25:25.540 - 00:25:27.580] es el primer contacto, ¿no?
+[00:25:27.580 - 00:25:28.600] entonces la mesa de servicios
+[00:25:28.600 - 00:25:30.860] te das cuenta
+[00:25:30.860 - 00:25:32.740] no creo que te vas a ir a hablar con el gerente
+[00:25:32.740 - 00:25:34.760] de claro, para que lo que no tienes
+[00:25:34.760 - 00:25:36.820] se haya caído tu línea
+[00:25:36.820 - 00:25:38.880] entonces es correcto
+[00:25:38.880 - 00:25:40.780] el primer punto de contacto entre los usuarios
+[00:25:40.780 - 00:25:42.640] y el proveedor es la mesa de servicios
+[00:25:42.640 - 00:25:45.160] y la gestión de incidentes
+[00:25:45.160 - 00:25:46.820] es de tratar de que el impacto sea
+[00:25:46.820 - 00:25:48.880] lo más mínimo negativo
+[00:25:48.880 - 00:25:49.960] para tu caso
+[00:25:49.960 - 00:25:52.840] por ejemplo si te contactas
+[00:25:52.840 - 00:25:55.800] dime
+[00:25:55.800 - 00:25:56.820] Juan
+[00:25:56.820 - 00:25:59.460] algo que decir
+[00:25:59.460 - 00:26:21.780] gr gr sobre qu no no gr si la idea es por ejemplo se me cae un servicio en mi
+[00:26:21.780 - 00:26:23.540] no sé, solamente
+[00:26:23.540 - 00:26:24.840] le di como ejemplo
+[00:26:24.840 - 00:26:27.700] usted llama, se contacta
+[00:26:27.700 - 00:26:29.620] con el soporte técnico primero
+[00:26:29.620 - 00:26:31.620] no creo que llames
+[00:26:31.620 - 00:26:33.580] al gerente
+[00:26:33.580 - 00:26:35.700] o al que te ha vendido
+[00:26:35.700 - 00:26:37.620] por ejemplo una laptop también es igualito
+[00:26:37.620 - 00:26:39.400] compras una laptop
+[00:26:40.000 - 00:26:43.180] Y digamos que hay una anomalía en la LAS, no hay un desperfecto.
+[00:26:44.120 - 00:26:47.840] Tú no vas y entregas y te dan, no, te contactan directamente con el soporte,
+[00:26:48.020 - 00:26:49.240] con la empresa de soporte.
+[00:26:50.440 - 00:26:53.480] Entonces, si ese primer punto de contacto, entonces,
+[00:26:56.420 - 00:26:57.780] la mesa de servicio.
+[00:26:59.500 - 00:27:02.500] La gestión de incidentes es en lo más mínimo el impacto.
+[00:27:02.680 - 00:27:07.000] Quiere decir, cuando tú haces un reclamo o algo,
+[00:27:07.000 - 00:27:09.660] pasas a una opción, a una lista
+[00:27:09.660 - 00:27:10.640] a una lista de
+[00:27:10.640 - 00:27:12.480] digamos también
+[00:27:12.480 - 00:27:14.980] de prioridades, también qué tipo de
+[00:27:14.980 - 00:27:17.180] el nivel de incidente que tiene, vamos a ver
+[00:27:17.180 - 00:27:19.000] si es una prioridad de urgencia
+[00:27:19.000 - 00:27:21.600] por ejemplo, si solo soy yo
+[00:27:21.600 - 00:27:22.500] el de mi zona
+[00:27:22.500 - 00:27:37.820] va a tener un n de ticket correcto pero va a tener tambi una prioridad pero si es todo mi cuadra o si es todo un sector m grande la prioridad va a aumentar no cree
+[00:27:37.820 - 00:27:55.080] entonces estas cinco prácticas
+[00:27:55.080 - 00:27:57.240] MSF es el mesa de servicios
+[00:27:57.240 - 00:27:58.680] gestión de incidentes
+[00:27:58.680 - 00:28:01.140] gestión de problemas
+[00:28:01.140 - 00:28:03.180] que viene después de la gestión de incidentes
+[00:28:03.180 - 00:28:05.000] gestión de solicitudes
+[00:28:05.000 - 00:28:05.780] de servicio
+[00:28:05.780 - 00:28:09.880] atender las solicitudes de servicio
+[00:28:09.880 - 00:28:12.160] predefinidas de manera eficaz y oportuna
+[00:28:12.160 - 00:28:15.020] la gestión del monitoreo y gestión de
+[00:28:15.020 - 00:28:17.640] eventos recuerden que el monitoreo
+[00:28:17.640 - 00:28:19.420] siempre es transversal no quiere decir
+[00:28:19.420 - 00:28:22.440] que el monitoreo atraviesa todas las
+[00:28:22.440 - 00:28:25.120] demás gestiones para verificar no si se
+[00:28:25.120 - 00:28:27.720] va cumpliendo lo lo que se pide en cada
+[00:28:27.720 - 00:28:28.240] gestión
+[00:28:28.240 - 00:28:32.260] Esas son
+[00:28:32.260 - 00:28:33.120] Los cinco
+[00:28:33.120 - 00:28:35.860] Gestiones que trabajan
+[00:28:35.860 - 00:28:37.460] En el MSF
+[00:28:37.460 - 00:28:56.520] MSF No solo consiste En atender tickets sino en monitorear recuperar mantener los servicios que generen valor para los usuarios y la organizaci
+[00:28:57.520 - 00:29:01.320] Eso lo hemos repetido desde otra vez, desde que vimos la gestión de la configuración.
+[00:29:02.080 - 00:29:03.780] La idea no es solo atender tickets.
+[00:29:03.780 - 00:29:07.020] la idea es de monitorear
+[00:29:07.020 - 00:29:08.940] recuperar
+[00:29:08.940 - 00:29:10.760] rápido los servicios, mantener también siempre
+[00:29:10.760 - 00:29:13.100] los servicios para generar
+[00:29:13.100 - 00:29:14.900] valor tanto
+[00:29:14.900 - 00:29:16.480] a los usuarios como a la organización
+[00:29:16.480 - 00:29:18.940] ¿cómo generamos valor o cómo
+[00:29:18.940 - 00:29:20.760] generamos valor cuando le damos importancia
+[00:29:20.760 - 00:29:23.040] a algo más allá de lo que vale?
+[00:29:24.040 - 00:29:24.760] por ejemplo
+[00:29:24.760 - 00:29:26.540] hay un dicho que dice, no, tú debes darle
+[00:29:26.540 - 00:29:28.840] al cliente más de lo que el cliente espera
+[00:29:28.840 - 00:29:32.920] que le vas a proporcionar
+[00:29:33.780 - 00:29:39.760] ¿Qué es un incidente?
+[00:29:39.960 - 00:29:40.780] Ya hemos dicho, ¿no?
+[00:29:40.820 - 00:29:42.800] Un incidente es una interrupción
+[00:29:42.800 - 00:29:46.080] no planificada de un servicio
+[00:29:46.080 - 00:29:50.780] o una reducción en la calidad de este.
+[00:29:51.720 - 00:29:53.940] Por ejemplo, caída del servicio de Internet,
+[00:29:55.040 - 00:29:57.060] indisponibilidad del correo institucional,
+[00:29:58.080 - 00:30:00.000] lentitud excesiva
+[00:30:00.000 - 00:30:01.520] en una plataforma académica,
+[00:30:02.720 - 00:30:04.740] interrupción del servicio de telefonía IP,
+[00:30:06.180 - 00:30:08.200] fallas en el acceso a una base de datos,
+[00:30:08.980 - 00:30:11.700] interrupción a un servicio de autenticación,
+[00:30:11.780 - 00:30:12.880] por ejemplo, un logic.
+[00:30:17.700 - 00:30:20.460] ¿Cuáles son los objetivos de la gestión de incidentes?
+[00:30:21.620 - 00:30:24.860] Minimizar el impacto adverso en las operaciones del negocio,
+[00:30:26.380 - 00:30:28.060] asegurar que los niveles de calidad
+[00:30:28.060 - 00:30:29.840] y disponibilidad de los servicios
+[00:30:29.840 - 00:30:32.500] se mantenga en el establecido,
+[00:30:34.260 - 00:30:36.700] restablecer la operación normal del servicio,
+[00:30:38.900 - 00:30:40.500] reducir los tiempos de interrupción,
+[00:30:43.360 - 00:30:46.740] priorizar los incidentes según su impacto y urgencia,
+[00:30:50.580 - 00:30:54.180] optimizar los recursos destinados a la atención de incidentes,
+[00:30:54.400 - 00:30:58.460] contribuir a la satisfacción de los usuarios.
+[00:30:59.840 - 00:31:04.380] esos son los objetivos de la gestión de incidentes
+[00:31:04.380 - 00:31:08.080] vamos a ver una terminología
+[00:31:08.080 - 00:31:21.040] incidente es cualquier evento que no es parte de una operaci est de un servicio y que causa o puede causar una interrupci o una reducci de la calidad del servicio
+[00:31:21.180 - 00:31:25.100] Entonces, no solamente un incidente es cuando es una interrupción,
+[00:31:25.460 - 00:31:31.660] como hemos venido diciendo, no solamente es un incidente cuando hay una interrupción.
+[00:31:33.020 - 00:31:39.880] También es un incidente cuando baja la calidad, por ejemplo, del servicio, por ejemplo, ¿no?
+[00:31:40.000 - 00:31:43.880] se baja a lo más mínimo
+[00:31:43.880 - 00:31:46.180] también es un incidente
+[00:31:46.180 - 00:31:49.520] y hay una frase muy conocida también que es
+[00:31:49.520 - 00:31:50.440] el workaround
+[00:31:50.440 - 00:31:53.900] el workaround es un método
+[00:31:53.900 - 00:31:55.620] de evitar un incidente
+[00:31:55.620 - 00:31:56.320] un problema
+[00:31:56.320 - 00:32:00.120] orientándolo a restablecer el servicio
+[00:32:00.120 - 00:32:03.940] es una solución temporal
+[00:32:03.940 - 00:32:05.940] que habitualmente
+[00:32:05.940 - 00:32:07.880] reduciría el servicio
+[00:32:07.880 - 00:32:08.320] es decir
+[00:32:09.260 - 00:32:11.700] si yo tengo un problema, por ejemplo, con una máquina,
+[00:32:12.860 - 00:32:15.640] yo puedo colocar otra momentáneamente
+[00:32:15.640 - 00:32:19.480] para de alguna manera no interrumpir el servicio,
+[00:32:19.660 - 00:32:24.340] pero solo es una interrupción o una solución temporal.
+[00:32:26.380 - 00:32:35.440] Cuando una impresora no imprime en un t puedes ir a imprimir a un m cercana eso ser un guardarrao una soluci alternativa
+[00:32:36.060 - 00:32:37.400] temporal, no para siempre.
+[00:32:37.400 - 00:32:55.040] solicitud de servicio
+[00:32:55.040 - 00:32:57.380] una solicitud de servicio
+[00:32:57.380 - 00:32:58.680] RFC
+[00:32:58.680 - 00:33:00.060] conocido como RFC
+[00:33:00.060 - 00:33:02.520] es cada evento
+[00:33:02.520 - 00:33:04.760] que no es un fallo en la infraestructura
+[00:33:04.760 - 00:33:05.100] TI
+[00:33:05.100 - 00:33:08.220] podría ser una solicitud de información
+[00:33:08.220 - 00:33:10.860] o una solicitud de cambio
+[00:33:10.860 - 00:33:13.700] relacionado con uno de los servicios
+[00:33:13.700 - 00:33:15.100] que entrega la organización.
+[00:33:15.660 - 00:33:18.420] Un ejemplo, una solución temporal
+[00:33:18.420 - 00:33:21.380] que habitualmente reducirá el servicio
+[00:33:21.380 - 00:33:23.240] redirigir trabajos de impresión
+[00:33:23.240 - 00:33:26.240] a otra impresora en el mismo edificio.
+[00:33:27.300 - 00:33:28.520] Se le conoce como workaround.
+[00:33:30.220 - 00:33:32.560] El usuario puede obtener los impresos
+[00:33:32.560 - 00:33:34.580] pero tendrá que caminar a una distancia
+[00:33:34.580 - 00:33:35.600] para obtenerlos.
+[00:33:37.980 - 00:33:39.460] Tengan presente que cuando
+[00:33:39.460 - 00:33:49.140] se genera un incidente siempre se recurre a una solicitud de servicio Y hay algo aqu s que quiero que quede claro En ETIL 5
+[00:33:50.500 - 00:33:52.040] RFC es una cosa
+[00:33:52.040 - 00:33:55.400] y la solicitud de servicio es otra cosa.
+[00:33:56.500 - 00:33:58.480] Eso también, a diferencia de ETIL 4,
+[00:33:58.480 - 00:34:00.480] que lo generaliza,
+[00:34:00.620 - 00:34:01.920] lo va a hacer de manera general.
+[00:34:03.280 - 00:34:04.080] En ETIL 5,
+[00:34:04.460 - 00:34:05.760] lo ha cambiado ya.
+[00:34:05.840 - 00:34:07.020] Ahí te lo vamos a ver también eso.
+[00:34:07.740 - 00:34:08.460] Vamos a ver aquí.
+[00:34:08.460 - 00:34:10.840] recuerden bien, una RFC
+[00:34:10.840 - 00:34:13.180] solicitud de servicio
+[00:34:13.180 - 00:34:15.240] ese era TITIL 4, ahora es
+[00:34:15.240 - 00:34:17.260] solicitud de servicio del cambio
+[00:34:17.260 - 00:34:18.400] o sea, es un cambio
+[00:34:18.400 - 00:34:21.120] porque también hay solicitud de servicio
+[00:34:21.120 - 00:34:23.560] para que dé un mantenimiento
+[00:34:23.560 - 00:34:25.460] una revisión
+[00:34:25.460 - 00:34:26.940] nada más, sin cambio
+[00:34:26.940 - 00:34:31.000] en TITIL 5
+[00:34:31.000 - 00:34:32.800] acá está, en TITIL 5 conviene
+[00:34:32.800 - 00:34:35.460] realizar tres precisiones
+[00:34:35.460 - 00:34:37.340] RFC
+[00:34:37.340 - 00:34:39.160] es de Red Cross for a Chain
+[00:34:39.160 - 00:34:42.220] significa solicitud de cambio
+[00:34:42.220 - 00:34:44.460] no solicitud de servicio
+[00:34:44.460 - 00:34:48.280] una solicitud de servicio
+[00:34:48.280 - 00:34:49.380] no es un evento
+[00:34:49.380 - 00:34:50.920] sino una petición
+[00:34:50.920 - 00:34:53.460] iniciada por un usuario
+[00:34:53.460 - 00:34:55.580] o un representante autorizado
+[00:34:55.580 - 00:35:00.000] no todo hay que hacer
+[00:35:00.000 - 00:35:02.100] aquello que no constituye un fallo es
+[00:35:02.100 - 00:35:04.020] necesariamente una solicitud de servicio.
+[00:35:15.320 - 00:35:17.480] Entonces hay un nuevo concepto que no
+[00:35:17.480 - 00:35:20.500] concepto actualizado de solicitud de
+[00:35:20.500 - 00:35:21.160] servicio.
+[00:35:30.000 - 00:35:36.660] solicitud de servicio es solamente, dice, no, es un SR nada más,
+[00:35:37.440 - 00:35:38.640] Service Request.
+[00:35:41.120 - 00:35:43.080] ¿Qué es una solicitud de servicio?
+[00:35:43.080 - 00:35:49.500] Es una petición realizada por un usuario o un representante autorizado
+[00:35:49.500 - 00:35:56.380] para iniciar una acción de servicio previamente acordada como parte normal
+[00:35:56.380 - 00:36:00.160] de la prestación de los servicios de la organización.
+[00:36:02.000 - 00:36:05.820] Puede incluir solicitudes de información, acceso, recursos,
+[00:36:06.780 - 00:36:21.740] acciones de servicio o cambios est previamente autorizado Muy importante saber esto una solicitud de servicio puede involucrar un cambio est
+[00:36:22.660 - 00:36:30.760] pero eso no significa que toda solicitud de servicio sea un RFC, es decir, una solicitud de cambio.
+[00:36:31.600 - 00:36:39.840] Por ejemplo, en una impresora, ¿el cambio de tóner sería un cambio estándar o no?
+[00:36:40.000 - 00:36:55.600] o tendría que hacerse por un RFC
+[00:37:04.600 - 00:37:05.940] es un RFC
+[00:37:05.940 - 00:37:14.880] ¿Qué dicen?
+[00:37:16.140 - 00:37:18.800] Un cambio de tonel en una impresora
+[00:37:18.800 - 00:37:22.180] ¿Es un cambio estándar o no?
+[00:37:22.440 - 00:37:24.320] ¿O tiene que ser por medio de un RFC?
+[00:37:33.000 - 00:37:45.000] dicen ser un cambio de est
+[00:37:45.000 - 00:37:46.700] profesor, el RFC sería ya cuando
+[00:37:46.700 - 00:37:48.500] el producto, en este caso la impresora
+[00:37:48.500 - 00:37:49.360] ya estaría fallando
+[00:37:49.360 - 00:37:52.660] claro, pero hay que tener presente algo
+[00:37:52.660 - 00:37:54.320] si el
+[00:37:54.320 - 00:37:56.640] las toners están
+[00:37:56.640 - 00:37:58.000] bajo la
+[00:37:58.000 - 00:38:00.240] gestión, digamos bajo
+[00:38:00.240 - 00:38:02.920] un CMDB, bajo
+[00:38:02.920 - 00:38:05.260] la base de datos de la configuración,
+[00:38:06.060 - 00:38:07.040] ¿cómo haces el descargo?
+[00:38:11.240 - 00:38:12.760] Si yo lo cambio, un cambio
+[00:38:12.760 - 00:38:14.880] estándar nomás, lo cambio sin pasar por RFC,
+[00:38:15.820 - 00:38:16.760] ¿cómo hago el descargo
+[00:38:16.760 - 00:38:17.880] de que ha sido, ha sido,
+[00:38:18.720 - 00:38:20.460] ha habido un descargo de toners
+[00:38:20.460 - 00:38:22.720] en la base de datos de la
+[00:38:22.720 - 00:38:23.380] configuración?
+[00:38:24.320 - 00:38:38.680] hay varias maneras
+[00:38:38.680 - 00:38:48.900] ser un cambio est m que todo se orienta por un cambio est hay varias maneras porque si t haces el cambio tienes que dejar el otro producto ah
+[00:38:51.240 - 00:38:52.440] Entonces, de esa manera,
+[00:38:53.300 - 00:38:56.040] puedes tener control sobre tus productos,
+[00:38:56.220 - 00:38:58.220] sobre tus activos.
+[00:38:59.900 - 00:39:02.220] Entonces, ahí va a depender bastante, ¿no?
+[00:39:02.220 - 00:39:06.220] Si es un RFC, es un cambio más crítico.
+[00:39:08.000 - 00:39:09.600] Pero si es un cambio estándar,
+[00:39:10.000 - 00:39:11.740] Solamente puede ser un SR, ¿no?
+[00:39:11.740 - 00:39:13.060] Pero como les repito, si es toner,
+[00:39:14.120 - 00:39:17.960] va a depender bastante de cómo esté configurado el toner, ¿no?
+[00:39:18.200 - 00:39:21.240] Generalmente lo manejan así, ¿no?
+[00:39:21.240 - 00:39:24.240] Si tú cambias un toner, tienes que dejar el otro toner ahí para...
+[00:39:25.600 - 00:39:28.000] Con un reporte, ¿no? De baja, ¿no?
+[00:39:28.000 - 00:39:31.600] Para que lo den de baja o para que lo vuelvan a cargar o compren nuevo, ¿eh?
+[00:39:35.140 - 00:39:36.260] Depende cómo lo tienen.
+[00:39:36.260 - 00:39:40.660] generalmente lo tienen en stock los toner blues
+[00:39:40.660 - 00:39:45.540] y algo más crítico puede ser un RFC
+[00:39:45.540 - 00:39:51.520] entonces un cambio, solicitud un SR sería algo simple como algo estándar
+[00:39:51.520 - 00:39:57.040] por ejemplo cambiar el conector, cambiar el cable de red
+[00:39:57.040 - 00:40:00.000] algo simple nada más, es un cambio estándar
+[00:40:00.000 - 00:40:02.800] pero cambios así como lo repito
+[00:40:02.800 - 00:40:04.760] RFC es por ejemplo como tóner
+[00:40:04.760 - 00:40:06.880] ahí si es un poquito hay que ver
+[00:40:06.880 - 00:40:08.800] cómo está estructurado o cómo están
+[00:40:08.800 - 00:40:09.500] los acuerdos
+[00:40:09.500 - 00:40:17.080] entonces
+[00:40:17.080 - 00:40:20.400] eso ya lo contempla en
+[00:40:20.400 - 00:40:22.360] ITIL 5 porque ITIL 4 es normal
+[00:40:22.360 - 00:40:24.240] RFC es una solicitud
+[00:40:24.240 - 00:40:25.700] de servicio
+[00:40:25.700 - 00:40:28.340] acá en ITIL 5 ya lo contemplan
+[00:40:28.340 - 00:40:30.400] ¿no? SR, solicitud
+[00:40:30.400 - 00:40:32.380] de servicio, versus solicitud de cambio,
+[00:40:32.520 - 00:40:33.280] que es un RFC.
+[00:40:34.480 - 00:40:36.200] ¿Qué hace el SR, solicitud
+[00:40:36.200 - 00:40:38.240] de servicios? Busca
+[00:40:38.240 - 00:40:40.200] satisfacer una necesidad del usuario,
+[00:40:41.440 - 00:40:42.060] forma parte
+[00:40:42.060 - 00:40:44.580] de la prestación normal del servicio,
+[00:40:45.960 - 00:40:48.760] gestión de solicitudes,
+[00:40:49.740 - 00:40:50.280] MCF,
+[00:40:50.380 - 00:40:51.140] forma parte de MCF.
+[00:40:52.060 - 00:40:54.100] Ejemplo, solicitar una cuenta de correo,
+[00:40:54.100 - 00:40:55.220] por ejemplo. Ese es un cambio
+[00:40:55.220 - 00:40:57.480] estándar nomás.
+[00:40:58.340 - 00:41:00.980] una solicitud de cambio
+[00:41:00.980 - 00:41:04.840] propone la realización de un cambio
+[00:41:04.840 - 00:41:09.300] puede modificar un producto, servicio componente
+[00:41:09.300 - 00:41:19.560] habilitaci del cambio o sea el RFC trabaja en otro m mira trabaja en el m PIC es un ejemplo de RFC
+[00:41:21.280 - 00:41:24.840] Solicitar la migración de un servidor de correo. Ese es un RFC, por ejemplo.
+[00:41:24.840 - 00:41:39.060] Ejemplo de solicitudes de servicio
+[00:41:39.060 - 00:41:41.300] Solicitar información sobre un servicio
+[00:41:41.300 - 00:41:45.700] Solicitar acceso a una aplicación
+[00:41:45.700 - 00:41:50.060] Solicitar la instalación de software autorizado
+[00:41:50.060 - 00:41:54.240] Solicitar el restablecimiento de una contraseña olvidada
+[00:41:54.240 - 00:41:57.160] solicitar el cambio estándar
+[00:41:57.160 - 00:41:58.520] previo
+[00:41:58.520 - 00:42:00.740] autorizado, previamente
+[00:42:00.740 - 00:42:01.460] autorizado
+[00:42:01.460 - 00:42:06.760] una solicitud de servicio
+[00:42:06.760 - 00:42:08.700] es una petición del usuario
+[00:42:08.700 - 00:42:10.840] para acceder a
+[00:42:10.840 - 00:42:12.740] información, recursos
+[00:42:12.740 - 00:42:15.240] o acciones
+[00:42:15.240 - 00:42:16.960] del servicio previamente
+[00:42:16.960 - 00:42:17.660] acordadas
+[00:42:17.660 - 00:42:21.200] como parte normal de la prestación
+[00:42:21.200 - 00:42:23.100] de los servicios de una organización
+[00:42:24.240 - 00:42:37.540] entonces es la gesti de incidentes la gesti de incidentes es una disciplina
+[00:42:37.540 - 00:42:41.380] dentro de la gestión de servicios de la tecnología en información
+[00:42:41.380 - 00:42:46.640] encargada de restablecer rápidamente el funcionamiento de un servicio
+[00:42:46.640 - 00:42:49.700] después de una interrupción
+[00:42:49.700 - 00:42:53.760] algunos ejemplos de interrupciones pueden ser
+[00:42:53.760 - 00:42:56.120] un computador que no inicia
+[00:42:56.120 - 00:42:57.960] un FIWARE que no funciona.
+[00:43:01.320 - 00:43:03.200] Involucra a los equipos de
+[00:43:03.200 - 00:43:04.800] Helders y ServiceDeck.
+[00:43:05.020 - 00:43:07.480] Entonces, involucra directamente
+[00:43:07.480 - 00:43:08.720] a la mesa de servicios.
+[00:43:10.360 - 00:43:13.340] Su propósito esencial es minimizar
+[00:43:13.340 - 00:43:15.380] los impactos negativos
+[00:43:15.380 - 00:43:18.220] en el ambiente del cliente
+[00:43:18.220 - 00:43:19.280] y su negocio.
+[00:43:21.160 - 00:43:23.100] Esa es la función principal
+[00:43:23.100 - 00:43:24.700] de la gestión de incidentes.
+[00:43:38.760 - 00:43:48.220] La gesti de incidentes siempre debe realizarse dentro de los acuerdos de nivel de servicio los famosos SLA
+[00:43:52.560 - 00:43:55.640] Esta acción forma parte del marco de
+[00:43:55.640 - 00:43:58.520] mejores prácticas ITIL a la hora de
+[00:43:58.520 - 00:44:01.900] brindar la atención al cliente, una
+[00:44:01.900 - 00:44:02.840] atención de calidad.
+[00:44:10.000 - 00:44:13.980] un SLA
+[00:44:13.980 - 00:44:16.580] un acuerdo de nivel de servicios
+[00:44:16.580 - 00:44:19.000] no es solamente
+[00:44:19.000 - 00:44:20.780] un compromiso de tiempo
+[00:44:20.780 - 00:44:21.500] de atención
+[00:44:21.500 - 00:44:23.600] sino
+[00:44:23.600 - 00:44:27.100] un compromiso con la calidad del servicio
+[00:44:27.100 - 00:44:29.200] y las necesidades
+[00:44:29.200 - 00:44:29.940] del negocio
+[00:44:40.000 - 00:44:50.100] Si un proveedor cumple con todos los SLA contratados, pero los usuarios están insatisfechos, ¿está generando valor?
+[00:44:50.860 - 00:44:52.880] A ver, esa es una pregunta para debatir.
+[00:44:53.880 - 00:44:57.020] Recuerden que las preguntas para debatir son ideas que tenemos nosotros.
+[00:45:00.000 - 00:45:01.580] ¿Qué dicen ustedes? A ver.
+[00:45:16.580 - 00:45:19.320] Lo dejamos, a ver, cinco minutos ahí para que lo piense, ¿ya?
+[00:45:30.000 - 00:45:36.660] a ver la pregunta es dice si un proveedor cumple con todos los SLA contratados o sea con los
+[00:45:36.660 - 00:45:40.260] acuerdos de nivel servicios contratados un proveedor cumple con todos los acuerdos de
+[00:45:40.260 - 00:45:48.140] nivel de servicio pero los usuarios están insatisfechos estamos generando valor
+[00:46:00.000 - 00:46:02.960] claro, no necesariamente
+[00:46:02.960 - 00:46:05.780] dice cumplir las necesidades no garantiza la generación de valor
+[00:46:05.780 - 00:46:12.440] m A ver
+[00:46:22.240 - 00:46:24.220] Es como si a mí se me va el internet, ¿no?
+[00:46:24.640 - 00:46:25.960] Y se me va el internet,
+[00:46:26.640 - 00:46:28.620] hago mi reclamo, hago mi
+[00:46:28.620 - 00:46:30.800] mi ticket, genero mi ticket
+[00:46:30.800 - 00:46:31.860] de reclamo, incidencia,
+[00:46:31.860 - 00:46:34.480] y me reponen
+[00:46:34.480 - 00:46:35.860] el internet, pero está lentísimo.
+[00:46:37.880 - 00:46:39.060] ¿Fue solucionado
+[00:46:39.060 - 00:46:39.720] mi incidente?
+[00:46:40.000 - 00:46:55.660] genera valor el cumplimiento de la
+[00:46:55.660 - 00:46:57.260] gestión de incidentes ahí
+[00:46:57.260 - 00:46:58.980] y
+[00:47:10.000 - 00:47:15.440] No necesariamente
+[00:47:15.440 - 00:47:18.080] porque puedes garantizar cobertura
+[00:47:18.080 - 00:47:20.080] al 100% pero si
+[00:47:20.080 - 00:47:22.320] esa cobertura es lenta o deficiente
+[00:47:22.320 - 00:47:24.040] puedes estar cumpliendo
+[00:47:24.040 - 00:47:35.520] pero no est generando valor As es Correcto As es Igual los SLA El proveedor
+[00:47:35.520 - 00:47:36.260] cumple
+[00:47:36.260 - 00:47:39.280] con los SLA, con los servicios,
+[00:47:39.400 - 00:47:40.480] cumple con los SLA
+[00:47:40.480 - 00:47:42.440] que ha pedido, ¿no?
+[00:47:42.760 - 00:47:45.040] El restablecimiento del servicio en menos de 20 minutos
+[00:47:45.040 - 00:47:46.720] se cumple.
+[00:47:47.300 - 00:47:49.140] Pero se vuelve a fallar
+[00:47:49.140 - 00:47:50.940] y vuelve a estar en ese
+[00:47:50.940 - 00:47:52.840] mismo sistema de fallos.
+[00:47:53.720 - 00:47:54.980] Pero está cumpliendo
+[00:47:54.980 - 00:47:57.240] el proveedor cumple con lo que se está pidiendo
+[00:47:57.240 - 00:47:57.580] pero
+[00:47:57.580 - 00:48:00.560] los usuarios están insatisfechos
+[00:48:00.560 - 00:48:02.600] genera valor, no genera valor
+[00:48:02.600 - 00:48:04.120] tienes razón
+[00:48:04.120 - 00:48:07.140] no genera valor eso
+[00:48:12.720 - 00:48:14.180] si bien es cierto
+[00:48:14.180 - 00:48:17.080] es posible que los indicadores
+[00:48:17.080 - 00:48:17.920] establecidos
+[00:48:17.920 - 00:48:20.740] no representan adecuadamente
+[00:48:20.740 - 00:48:22.820] no ha sido planificado adecuadamente
+[00:48:22.820 - 00:48:27.120] no se ve
+[00:48:27.120 - 00:48:28.840] las necesidades de los usuarios
+[00:48:28.840 - 00:48:30.920] de repente son equipos
+[00:48:30.920 - 00:48:32.540] importantes para la empresa y no
+[00:48:32.540 - 00:48:35.300] lo han mapeado adecuadamente
+[00:48:35.300 - 00:48:35.580] ¿no?
+[00:48:36.540 - 00:48:38.060] cumplir con los indicadores
+[00:48:38.060 - 00:48:48.420] no significa que va a haber co de valor significa la co de valor Ya tambi lo hemos explicado
+[00:48:53.060 - 00:49:07.820] La co-creación de valor es cuando el proveedor le da un servicio al usuario y recibe un feedback de parte del usuario hacia el proveedor.
+[00:49:07.820 - 00:49:11.280] entonces de esa manera yo corrijo
+[00:49:11.280 - 00:49:12.500] de repente
+[00:49:12.500 - 00:49:14.140] no sé, de repente
+[00:49:14.140 - 00:49:16.500] el usuario me dice
+[00:49:16.500 - 00:49:18.960] todo bien pero a las 10 de la noche
+[00:49:18.960 - 00:49:21.140] presento problemas de lentitud
+[00:49:21.140 - 00:49:22.920] entonces ahí yo empiezo
+[00:49:22.920 - 00:49:25.960] a ver por qué el cuello de botella
+[00:49:25.960 - 00:49:27.000] o algo
+[00:49:27.000 - 00:49:29.020] el tráfico por esa
+[00:49:29.020 - 00:49:30.680] línea, por ese canal
+[00:49:30.680 - 00:49:32.600] tengo que cambiar de canal
+[00:49:32.600 - 00:49:34.500] no sé, darle alguna solución
+[00:49:34.500 - 00:49:35.320] pero como me entero
+[00:49:35.320 - 00:49:38.000] siempre evaluando
+[00:49:38.000 - 00:49:40.000] al usuario
+[00:49:40.000 - 00:49:42.220] entonces eso se llama co-creación de valor
+[00:49:42.220 - 00:49:44.200] cuando cliente
+[00:49:44.200 - 00:49:46.100] usuario interactúan, perdón, proveedor
+[00:49:46.100 - 00:49:47.440] usuario interactúan
+[00:49:47.440 - 00:49:49.860] y se genera
+[00:49:49.860 - 00:49:51.600] un feedback
+[00:49:51.600 - 00:49:51.960] ¿no?
+[00:50:00.000 - 00:50:04.340] la gestión de incidentes es una disciplina de TI
+[00:50:04.340 - 00:50:06.360] encargada de restablecer el funcionamiento
+[00:50:06.360 - 00:50:09.040] de un servicio después de una interrupción
+[00:50:09.040 - 00:50:14.340] es uno de los procesos incluidos en la operación de servicio ITIL
+[00:50:14.340 - 00:50:18.640] que reúne conceptos y mejores prácticas
+[00:50:18.640 - 00:50:23.280] para alinear la acción del departamento de TI
+[00:50:23.280 - 00:50:26.260] con las necesidades del negocio
+[00:50:30.000 - 00:50:36.640] actividades clave, por ejemplo,
+[00:50:38.960 - 00:50:40.100] tenemos detección,
+[00:50:41.800 - 00:50:44.660] identifica la interrupción o degradación del servicio.
+[00:50:44.780 - 00:50:48.520] Mira, una degradación también es un incidente.
+[00:50:50.080 - 00:50:53.360] La interrupción, lógico que es un incidente de interrupción, ¿no?
+[00:50:54.200 - 00:50:58.520] El registro, documento de la información del incidente,
+[00:50:58.520 - 00:51:00.840] la clasificación
+[00:51:00.840 - 00:51:02.920] la clasificación
+[00:51:02.920 - 00:51:03.520] es para categorizar
+[00:51:04.140 - 00:51:05.520] el incidente
+[00:51:05.520 - 00:51:07.560] según su naturaleza
+[00:51:07.560 - 00:51:09.520] la priorización
+[00:51:10.280 - 00:51:24.020] determinar la prioridad considerando el impacto y la urgencia el diagn investigar la falla e identificar posibles soluciones
+[00:51:26.760 - 00:51:35.040] el escalamiento, involucrar a todos los especialistas o niveles de autoridad cuando sea necesario.
+[00:51:35.040 - 00:51:38.040] es decir, un incidente se soluciona
+[00:51:38.040 - 00:51:39.900] en el primer nivel
+[00:51:39.900 - 00:51:40.520] con los
+[00:51:40.520 - 00:51:42.420] con los
+[00:51:42.420 - 00:51:44.740] de no ocurrir
+[00:51:44.740 - 00:51:45.960] en ese nivel
+[00:51:45.960 - 00:51:48.160] pasamos al segundo nivel
+[00:51:48.160 - 00:51:49.340] que son los service deck
+[00:51:49.340 - 00:51:51.900] pasar a otro nivel
+[00:51:51.900 - 00:51:54.160] a un tercer nivel ya demanda
+[00:51:54.160 - 00:51:56.200] costos y gastos
+[00:51:56.200 - 00:51:58.420] porque son
+[00:51:58.420 - 00:52:00.280] involucran especialistas ya
+[00:52:00.280 - 00:52:01.320] de otras áreas
+[00:52:01.320 - 00:52:04.620] involucran hacer una convocatoria
+[00:52:04.620 - 00:52:06.260] o convocar a otro especialista
+[00:52:06.260 - 00:52:08.660] generalmente
+[00:52:08.660 - 00:52:10.560] los que trabajan en
+[00:52:10.560 - 00:52:11.720] arrendamiento de TI
+[00:52:11.720 - 00:52:14.600] y trabajan con la marca
+[00:52:14.600 - 00:52:16.680] entonces ellos ya se encargan de esa parte
+[00:52:16.680 - 00:52:17.000] también
+[00:52:17.000 - 00:52:20.500] para generar más rápido la solución
+[00:52:20.500 - 00:52:33.900] resoluci y recuperaci aplicar una soluci temporal o definitiva para restablecer el servicio
+[00:52:35.320 - 00:52:44.240] Hacemos también el cierre, verificamos la recuperación y documentamos los resultados.
+[00:52:44.980 - 00:52:48.940] ¿Cuál es el objetivo de documentar los resultados? A ver, ¿qué me dicen?
+[00:52:55.000 - 00:52:58.560] Bueno, verificar la recuperación y documentar los resultados.
+[00:52:59.840 - 00:53:02.460] ¿Cuál será el motivo de documentar los resultados?
+[00:53:04.460 - 00:53:07.320] Saber que ya se solucionó nada más.
+[00:53:20.320 - 00:53:21.660] Yo les hago un ejemplo.
+[00:53:21.660 - 00:53:24.240] yo tengo una máquina que trabaja
+[00:53:24.240 - 00:53:25.460] 24-7
+[00:53:25.460 - 00:53:29.660] hubo un incidente
+[00:53:29.660 - 00:53:33.140] y digamos
+[00:53:33.140 - 00:53:36.740] su problema fue el banco de la memoria RAM
+[00:53:36.740 - 00:53:38.720] que no valía
+[00:53:38.720 - 00:53:52.020] se cambi la memoria RAM por una nueva se document el cambio se document un RFC se document en la gesti de la configuraci
+[00:53:52.020 - 00:53:53.120] el cambio de memoria,
+[00:53:53.920 - 00:53:55.240] la fecha y hora.
+[00:53:56.060 - 00:53:57.840] Digamos que no ha pasado ni un mes
+[00:53:57.840 - 00:54:01.800] y vuelve a fallar el banco de memoria.
+[00:54:04.640 - 00:54:06.060] ¿Qué podría ser ahí?
+[00:54:07.340 - 00:54:08.540] ¿Tenemos mala suerte?
+[00:54:09.320 - 00:54:09.620] ¿O qué?
+[00:54:10.000 - 00:54:15.120] ¿Qué dicen? A ver.
+[00:54:15.120 - 00:54:34.240] ¿Alguien sabe
+[00:54:34.240 - 00:54:37.400] en una placa madre
+[00:54:37.400 - 00:54:39.240] cómo se llama
+[00:54:39.240 - 00:54:41.180] o cómo se denomina el punto
+[00:54:41.180 - 00:54:43.040] que es para el voltaje del procesador?
+[00:54:45.120 - 00:54:46.120] Gracias.
+[00:55:00.000 - 00:55:03.840] es el V-Core
+[00:55:03.840 - 00:55:05.000] se llama, V-Core
+[00:55:05.000 - 00:55:08.420] las
+[00:55:08.420 - 00:55:11.320] procesadores Intel
+[00:55:11.320 - 00:55:13.820] manejan un voltaje
+[00:55:13.820 - 00:55:15.700] preciso de 1.7
+[00:55:15.700 - 00:55:18.100] algunos 0.7
+[00:55:18.100 - 00:55:18.980] ya está
+[00:55:18.980 - 00:55:21.580] ejecutado, si se pasa a los
+[00:55:21.580 - 00:55:22.620] 1.7
+[00:55:22.620 - 00:55:25.280] hay problemas de recalentamiento
+[00:55:25.280 - 00:55:26.000] problemas de
+[00:55:26.000 - 00:55:28.580] y si nosotros tenemos
+[00:55:28.580 - 00:55:31.220] el banco de memoria que se malora
+[00:55:31.220 - 00:55:31.920] cada rato
+[00:55:31.920 - 00:55:34.680] ¿qué problema podemos tener ahí?
+[00:55:35.180 - 00:55:36.960] ¿tenemos mala suerte en el proveedor
+[00:55:36.960 - 00:55:38.240] que hemos comprado o qué?
+[00:55:44.140 - 00:55:45.220] debemos de conocer
+[00:55:45.220 - 00:55:46.320] soporte para eso también
+[00:55:46.320 - 00:55:48.980] son casos que pasan fortuito
+[00:55:48.980 - 00:55:50.060] pero pasan
+[00:55:50.060 - 00:55:56.740] hubo una vez una experiencia que
+[00:55:56.740 - 00:55:58.620] la fuente de alimentación
+[00:55:58.620 - 00:56:00.480] se malogró
+[00:56:00.480 - 00:56:02.320] compraron una nueva
+[00:56:02.320 - 00:56:03.160] y se volvió a malograr
+[00:56:03.160 - 00:56:03.660] ahí nada más
+[00:56:03.660 - 00:56:04.300] casi a la semana
+[00:56:04.300 - 00:56:07.120] cambiaron de proveedor
+[00:56:07.120 - 00:56:07.720] a otro lado
+[00:56:07.720 - 00:56:09.080] pero se volvía a malograr
+[00:56:09.080 - 00:56:20.700] puede ser a ver estamos comprando mal Nos est enga
+[00:56:20.700 - 00:56:21.020] ¿Qué?
+[00:56:21.380 - 00:56:23.020] Algo tiene que haber ahí
+[00:56:40.000 - 00:56:50.120] ¿Ustedes han escuchado hablar de un
+[00:56:50.120 - 00:56:51.840] tomacorriente y su presor de picos?
+[00:57:00.180 - 00:57:01.380] Claro, sí, profe.
+[00:57:02.480 - 00:57:04.240] ¿En qué consiste el su presor de picos?
+[00:57:04.320 - 00:57:05.860] ¿O cuál es la función de un su presor de picos?
+[00:57:07.860 - 00:57:09.480] Es talibilizar la corriente
+[00:57:09.480 - 00:57:11.860] para que no afecte a tus productos
+[00:57:11.860 - 00:57:12.600] estilísticos.
+[00:57:13.480 - 00:57:15.920] Pero si tú te das cuenta, tu supresor de picos
+[00:57:15.920 - 00:57:17.100] que tienes, ¿nunca lo has abierto?
+[00:57:17.320 - 00:57:19.720] ¿No hay nada dentro que digamos que puedas exprimir algún pico?
+[00:57:21.060 - 00:57:21.860] No, nunca
+[00:57:21.860 - 00:57:22.540] lo he abierto.
+[00:57:23.640 - 00:57:34.920] Es algo simple nada m es una regleta negra con chupes o no Solamente tiene un badistor de protecci si se eleva la corriente se bloquea y se hace corte
+[00:57:36.280 - 00:57:37.120] Pero no es un
+[00:57:37.120 - 00:57:38.320] sorpresor de pico como tal.
+[00:57:39.520 - 00:57:40.780] Lo que pasa es que cuando
+[00:57:40.780 - 00:57:42.940] hay empresas donde el ruido eléctrico
+[00:57:42.940 - 00:57:44.960] se llama régimen
+[00:57:44.960 - 00:57:47.340] transitorio en corriente
+[00:57:47.340 - 00:57:49.080] eléctrica, si ustedes googlean después
+[00:57:49.080 - 00:57:50.740] busquen, se llama
+[00:57:50.740 - 00:57:53.260] régimen transitorio en corriente
+[00:57:53.260 - 00:57:53.880] eléctrica.
+[00:57:55.000 - 00:58:21.400] ese es el ruido que generan motores, generan equipos motrices, por ejemplo, un motor de moliendo, un motor de un molino que está en parada y hace el encendido, de la inercia pasa a movimiento y hace un voltaje, crea un voltaje de retorno en la misma corriente eléctrica y ese es un ruido que se mete en la corriente.
+[00:58:21.400 - 00:58:24.340] el problema como les comentaba
+[00:58:24.340 - 00:58:25.940] es que había bastante ruido
+[00:58:25.940 - 00:58:27.340] en la corriente
+[00:58:27.340 - 00:58:30.840] tuvieron que ver el tema del espectro
+[00:58:30.840 - 00:58:32.480] el espectro eléctrico
+[00:58:32.480 - 00:58:33.640] en esta falla
+[00:58:33.640 - 00:58:35.900] y generaba ese ruido
+[00:58:35.900 - 00:58:37.980] y con esas fuentes de alimentación
+[00:58:37.980 - 00:58:39.720] que no son certificadas
+[00:58:39.720 - 00:58:51.240] en una nom a la semana volaban se tuvo que cambiar a una fuente certificada adicionalmente a toda la implementaci se le puso
+[00:58:51.240 - 00:58:52.520] un transformador aislador
+[00:58:52.520 - 00:58:55.020] para suprimir el ruido
+[00:58:55.020 - 00:58:57.040] que venía en la corriente eléctrica directamente
+[00:58:57.040 - 00:58:58.300] desde la red eléctrica
+[00:58:58.300 - 00:59:00.440] entonces
+[00:59:00.440 - 00:59:03.400] estos temas
+[00:59:03.400 - 00:59:04.720] se documentan
+[00:59:04.720 - 00:59:05.980] para más adelante
+[00:59:05.980 - 00:59:08.180] por un error conocido
+[00:59:08.180 - 00:59:10.620] por ejemplo si no hubieran puesto el transformador aislador
+[00:59:10.620 - 00:59:12.320] y pasara
+[00:59:12.320 - 00:59:13.920] seguidamente en otras máquinas
+[00:59:13.920 - 00:59:15.760] sería un error conocido
+[00:59:15.760 - 00:59:18.140] poner una fuente
+[00:59:18.140 - 00:59:20.360] certificada, no sé qué
+[00:59:20.360 - 00:59:22.060] Gol, Bron, no sé
+[00:59:22.060 - 00:59:24.280] las cantidades de fuentes certificadas que hay
+[00:59:24.280 - 00:59:26.820] no va a depender de la eficiencia
+[00:59:26.820 - 00:59:28.980] de la fuente, de la certificación de la fuente
+[00:59:28.980 - 00:59:30.540] entonces
+[00:59:30.540 - 00:59:32.760] para eso se coloca como
+[00:59:32.760 - 00:59:34.560] para saber los errores conocidos
+[00:59:34.560 - 00:59:36.140] para eso se documenta también
+[00:59:38.180 - 00:59:47.220] La revisión y mejora es analizar el desempeño e identificar oportunidades de mejora.
+[00:59:48.200 - 00:59:53.580] En toda actividad que hagamos dentro de la gestión de servicios siempre hay algo que mejorar.
+[00:59:53.580 - 00:59:59.400] Los tiempos, la forma, ¿no? Entonces siempre hay algo de mejora. Hay que mejorar algo, ¿ya?
+[01:00:00.000 - 01:00:29.980] ¿Qué es un incidente?
+[01:00:30.000 - 01:00:36.500] flujo referencial de la gestión de
+[01:00:36.500 - 01:00:37.380] incidentes
+[01:00:37.380 - 01:00:39.960] según el flujo referencial tenemos
+[01:00:39.960 - 01:00:41.960] detección del incidente
+[01:00:41.960 - 01:00:47.120] registro del incidente clasificación y
+[01:00:47.120 - 01:00:47.880] priorización
+[01:00:47.880 - 01:00:53.360] diagnóstico y escalamiento si
+[01:00:53.360 - 01:00:54.460] corresponde
+[01:00:54.460 - 01:00:58.360] resolución y recuperación del servicio
+[01:00:58.360 - 01:01:03.180] verificación y cierre
+[01:01:03.180 - 01:01:08.720] esos son los pasos a seguir o el flujo
+[01:01:08.720 - 01:01:21.640] referencial siempre de la gesti de incidentes nos damos un break de 20 minutos y volvemos Ya Tomen su cafecito o algo
+[01:01:23.540 - 01:01:24.440] ¿Cuánto tiempo, profesor?
+[01:01:25.020 - 01:01:25.360] 20.
+[01:01:26.360 - 01:01:27.360] Dale, profesor. Gracias.
+[01:01:27.680 - 01:01:27.980] Ahí está.
+[01:01:40.000 - 01:01:41.000] Gracias.
+[01:02:10.000 - 01:02:11.000] Gracias.
+[01:02:25.000 - 01:02:26.000] Gracias.
+[01:02:55.000 - 01:02:56.000] Gracias.
+[01:03:25.000 - 01:03:26.000] Gracias.
+[01:03:40.000 - 01:03:41.000] Gracias.
+[01:04:10.000 - 01:04:11.000] Gracias.
+[01:04:40.000 - 01:04:41.000] Gracias.
+[01:05:00.000 - 01:05:01.000] Gracias.
+[01:05:30.000 - 01:05:31.000] Gracias.
+[01:06:00.000 - 01:06:01.000] Gracias.
+[01:06:10.000 - 01:06:11.000] Gracias.
+[01:06:40.000 - 01:06:41.000] Gracias.
+[01:07:10.000 - 01:07:11.000] Gracias.
+[01:07:25.000 - 01:07:26.000] Gracias.
+[01:07:55.000 - 01:07:56.000] Gracias.
+[01:08:25.000 - 01:08:26.000] Gracias.
+[01:08:40.000 - 01:08:41.000] Gracias.
+[01:09:10.000 - 01:09:11.000] Gracias.
+[01:09:40.000 - 01:09:41.000] Gracias.
+[01:10:00.000 - 01:10:01.000] Gracias.
+[01:10:30.000 - 01:10:31.000] Gracias.
+[01:11:00.000 - 01:11:01.000] Gracias.
+[01:11:10.000 - 01:11:11.000] Gracias.
+[01:11:40.000 - 01:11:41.000] Gracias.
+[01:12:10.000 - 01:12:11.000] Gracias.
+[01:12:25.000 - 01:12:26.000] Gracias.
+[01:12:55.000 - 01:12:56.000] Gracias.
+[01:13:25.000 - 01:13:26.000] Gracias.
+[01:13:40.000 - 01:13:41.000] Gracias.
+[01:14:10.000 - 01:14:11.000] Gracias.
+[01:14:40.000 - 01:14:41.000] Gracias.
+[01:15:00.000 - 01:15:01.000] Gracias.
+[01:15:30.000 - 01:15:31.000] Gracias.
+[01:16:00.000 - 01:16:01.000] Gracias.
+[01:16:10.000 - 01:16:11.000] Gracias.
+[01:16:40.000 - 01:16:41.000] Gracias.
+[01:17:10.000 - 01:17:11.000] Gracias.
+[01:17:25.000 - 01:17:26.000] Gracias.
+[01:17:55.000 - 01:17:56.000] Gracias.
+[01:18:25.000 - 01:18:26.000] Gracias.
+[01:18:40.000 - 01:18:41.000] Gracias.
+[01:19:10.000 - 01:19:11.000] Gracias.
+[01:19:40.000 - 01:19:41.000] Gracias.
+[01:20:00.000 - 01:20:01.000] Gracias.
+[01:20:30.000 - 01:20:31.000] Gracias.
+[01:21:00.000 - 01:21:01.000] Gracias.
+[01:21:10.000 - 01:21:11.000] Gracias.
+[01:21:40.000 - 01:21:41.000] Gracias.
+[01:22:10.000 - 01:22:11.000] Gracias.
+[01:22:25.000 - 01:22:26.000] Gracias.
+[01:22:55.000 - 01:22:56.000] Gracias.
+[01:23:25.000 - 01:23:26.000] Gracias.
+[01:23:40.000 - 01:23:41.000] Gracias.
+[01:24:10.000 - 01:24:11.000] Gracias.
+[01:24:40.000 - 01:24:41.000] Gracias.
+[01:25:00.000 - 01:25:01.000] Gracias.
+[01:25:30.000 - 01:25:31.000] Gracias.
+[01:26:00.000 - 01:26:01.000] Gracias.
+[01:26:10.000 - 01:26:11.000] Gracias.
+[01:26:40.000 - 01:26:41.000] Gracias.
+[01:27:10.000 - 01:27:11.000] Gracias.
+[01:27:25.000 - 01:27:26.000] Gracias.
+[01:27:55.000 - 01:27:56.000] Gracias.
+[01:28:25.000 - 01:28:33.720] Listo, volvemos.
+[01:28:40.000 - 01:28:41.000] Gracias.
+[01:29:10.000 - 01:29:11.000] Gracias.
+[01:29:40.000 - 01:29:54.720] A ver, entonces, el flujo referencial, ojo, es un flujo referencial, ¿no?
+[01:29:55.460 - 01:30:00.000] Digamos, como referencia para un flujo normal de un incidente.
+[01:30:00.000 - 01:30:06.980] Recuerda bien, ITIL no obliga a seguir, ¿no? Siempre tienes que adaptarlo adecuado a tu organización.
+[01:30:06.980 - 01:30:20.980] Ya, detección del incidente, registro del incidente, clasificación y priorización, diagnóstico y escalamiento si corresponde.
+[01:30:20.980 - 01:30:34.800] Resolución y recuperación del servicio y verificación y cierre.
+[01:30:50.980 - 01:30:56.860] cuando hablamos de priorización de
+[01:30:56.860 - 01:30:59.460] incidentes, la prioridad de un incidente
+[01:30:59.460 - 01:31:03.100] puede determinarse considerando dos
+[01:31:03.100 - 01:31:04.480] factores fundamentales.
+[01:31:06.700 - 01:31:07.460] Impacto,
+[01:31:09.220 - 01:31:21.200] el impacto de la magnitud de las consecuencias sobre los servicios y el negocio urgencia rapidez con la que se necesita resolver el incidente
+[01:31:40.000 - 01:31:59.560] acá hay un ejemplo matriz
+[01:31:59.560 - 01:32:01.080] ¿no?
+[01:32:01.300 - 01:32:02.860] urgencia, impacto
+[01:32:02.860 - 01:32:05.220] va a depender ¿no?
+[01:32:05.220 - 01:32:06.940] según el cuadrante que nos
+[01:32:06.940 - 01:32:09.380] lo ubiquemos el incidente
+[01:32:09.380 - 01:32:09.540] ¿no?
+[01:32:10.000 - 01:32:14.740] Si es un impacto alto y urgencia alta, entonces es crítico.
+[01:32:15.540 - 01:32:22.380] Si es un impacto alto y la urgencia es media, es alto,
+[01:32:23.400 - 01:32:35.200] va a depender seg el cuadrante que se ubique como lo ve ah La prioridad
+[01:32:35.200 - 01:32:37.400] de esta práctica es recuperar
+[01:32:37.400 - 01:32:39.060] el servicio, no necesariamente
+[01:32:39.060 - 01:32:41.320] encontrar la causa raíz
+[01:32:41.320 - 01:32:43.260] del incidente. O sea,
+[01:32:43.420 - 01:32:45.680] aquí nosotros, en la gestión de incidentes,
+[01:32:46.260 - 01:32:47.180] no nos preocupamos
+[01:32:47.180 - 01:32:49.240] tanto por ubicar la causa raíz, ¿no?
+[01:32:49.240 - 01:32:51.220] Porque ya si el incidente
+[01:32:51.220 - 01:32:53.460] se vuelve reiterativo, se genera un problema
+[01:32:53.460 - 01:32:55.260] y en el problema ya tenemos que ver
+[01:32:55.260 - 01:32:57.600] análisis causa raíz de lo que está
+[01:32:57.600 - 01:32:59.640] generando, pero en incidentes
+[01:32:59.640 - 01:33:02.040] no, la gestión de incidentes
+[01:33:02.040 - 01:33:03.740] se abarca
+[01:33:03.740 - 01:33:05.880] la prioridad de él es recuperar
+[01:33:05.880 - 01:33:07.700] el servicio lo antes posible
+[01:33:07.700 - 01:33:15.700] la relación con otras prácticas
+[01:33:15.700 - 01:33:17.180] de ITIL 5
+[01:33:23.460 - 01:33:29.140] por ejemplo, se relaciona con la mesa de servicio,
+[01:33:30.440 - 01:33:34.560] porque es el que solicita el contacto, registro y comunicación con los usuarios,
+[01:33:35.540 - 01:33:37.000] con la gestión de problemas también,
+[01:33:37.000 - 01:33:50.400] es lo que investiga las causas de los incidentes gestiona soluciones temporales y errores conocidos en la gesti de la configuraci tambi proporciona informaci sobre los
+[01:33:50.400 - 01:33:51.420] EIs afectados
+[01:33:51.420 - 01:33:53.600] y sus dependencias
+[01:33:53.600 - 01:33:56.460] monitoreo
+[01:33:56.460 - 01:33:57.660] y gestión de eventos
+[01:33:57.660 - 01:34:00.960] facilita la detección temprana de incidentes
+[01:34:00.960 - 01:34:02.760] en la
+[01:34:02.760 - 01:34:04.100] habilitación del cambio
+[01:34:04.100 - 01:34:07.120] apoya la evaluación
+[01:34:07.120 - 01:34:08.600] y autorización de cambios
+[01:34:08.600 - 01:34:12.400] necesarios para recuperar el servicio,
+[01:34:14.240 - 01:34:18.300] gestión de nivel de servicio, proporción
+[01:34:18.300 - 01:34:20.640] de información sobre los niveles de
+[01:34:20.640 - 01:34:23.480] servicio acordados, también existe la
+[01:34:23.480 - 01:34:26.460] gestión del conocimiento, facilita el
+[01:34:26.460 - 01:34:28.340] acceso a soluciones y experiencias
+[01:34:28.340 - 01:34:31.200] anteriores, ahí donde se va, se almacena
+[01:34:31.200 - 01:34:32.080] por ejemplo los
+[01:34:32.080 - 01:34:36.680] las posibles soluciones y experiencias
+[01:34:36.680 - 01:34:37.880] que han pasado anteriormente.
+[01:34:41.120 - 01:34:47.120] Gestión de la disponibilidad contribuye el análisis de las interrupciones del servicio.
+[01:34:48.120 - 01:34:53.920] Vuelvo a repetir, no necesariamente tiene que pasar por todos estos niveles.
+[01:34:54.580 - 01:35:00.000] La recomendación y la trazabilidad de la gestión de incidencia.
+[01:35:00.000 - 01:35:06.000] es que se convive o se relaciona con todas estas prácticas,
+[01:35:07.340 - 01:35:10.480] pero no obliga a tener que pasar por todas ellas.
+[01:35:15.060 - 01:35:20.000] Entonces vemos diferencia entre incidente, problema y evento.
+[01:35:20.000 - 01:35:21.000] ¿Qué es el incidente?
+[01:35:30.000 - 01:35:32.920] incidente
+[01:35:32.920 - 01:35:36.860] interrupción o degradación de un servicio
+[01:35:36.860 - 01:35:40.820] buscar recuperar el servicio
+[01:35:40.820 - 01:35:44.920] por ejemplo el servidor web dejó de funcionar
+[01:35:48.880 - 01:35:51.920] problema sería no causa real o potencial
+[01:35:51.920 - 01:35:53.920] de uno o más incidentes
+[01:35:53.920 - 01:35:59.400] busca gestionar las causas y reducir la
+[01:35:59.400 - 01:36:01.240] recurrencia o impacto.
+[01:36:02.380 - 01:36:03.860] Un ejemplo sería error de
+[01:36:03.860 - 01:36:05.860] software provoca las caídas del
+[01:36:05.860 - 01:36:06.340] servidor.
+[01:36:11.200 - 01:36:21.240] Y un evento cambio de estado significativo para la gesti de un servicio o elementos de configuraci
+[01:36:22.660 - 01:36:25.720] Permite detectar situaciones relevantes.
+[01:36:27.000 - 01:36:30.220] Un ejemplo, alerta por consumo elevado de memoria.
+[01:36:32.060 - 01:36:38.700] El evento informa un cambio, el incidente, la interrupción o degradación que afecta el servicio.
+[01:36:38.700 - 01:36:42.680] y el problema es la causa que lo origina.
+[01:36:42.980 - 01:36:46.260] Recuerde bien, ya si el incidente es muy recurrente,
+[01:36:46.360 - 01:36:48.380] ya se convierte en un problema también.
+[01:36:50.200 - 01:36:53.680] Y hay que analizar la causa raíz del problema.
+[01:36:59.220 - 01:37:01.980] Minimizar el impacto negativo de los incidentes
+[01:37:01.980 - 01:37:05.040] mediante la restauración del funcionamiento normal del servicio
+[01:37:05.040 - 01:37:07.480] lo más rápido posible.
+[01:37:07.820 - 01:37:09.700] Esa es la idea de la gestión de incidentes.
+[01:37:09.780 - 01:37:11.180] Ya se debe quedar bien claro.
+[01:37:14.640 - 01:37:16.480] La gestión de incidentes y tickets.
+[01:37:16.920 - 01:37:18.100] ¿Qué tiene que ver con los tickets?
+[01:37:18.180 - 01:37:19.320] La gestión de incidentes.
+[01:37:20.120 - 01:37:22.220] Disponer de una herramienta que genera tickets
+[01:37:22.220 - 01:37:23.880] no significa que una organización
+[01:37:23.880 - 01:37:36.120] est gestionando correctamente esos incidentes Eso ya lo venimos repitiendo desde versiones anteriores desde pr anteriores Desde la gesti de la configuraci
+[01:37:38.200 - 01:37:44.980] ¿No? Venimos viendo el tema, ¿no? No porque tengamos un eficiente software que gestione
+[01:37:44.980 - 01:37:51.900] tickets vamos a hacer una buena gestión de servicios. Tiene que estar relacionado con
+[01:37:51.900 - 01:37:53.440] varias prácticas.
+[01:37:55.260 - 01:37:58.460] Entonces, si solo registramos con
+[01:37:58.460 - 01:38:00.840] tickets, registramos la falla,
+[01:38:01.700 - 01:38:03.240] generamos un número de ticket,
+[01:38:03.840 - 01:38:05.500] almacenamos alguna información, tal
+[01:38:05.500 - 01:38:07.440] vez, registramos una atención,
+[01:38:08.220 - 01:38:10.140] cerramos ticket, contabilizamos
+[01:38:10.140 - 01:38:10.740] tickets.
+[01:38:12.700 - 01:38:15.100] Gestionar incidentes es evaluar el
+[01:38:15.100 - 01:38:17.340] impacto de la falla, establecer
+[01:38:17.340 - 01:38:19.040] prioridades, asignar
+[01:38:19.040 - 01:38:22.860] responsabilidades, realizar seguimiento y
+[01:38:22.860 - 01:38:26.220] escalamiento, verificar la recuperación
+[01:38:26.220 - 01:38:28.780] del servicio, medir resultados y mejorar.
+[01:38:32.220 - 01:38:34.380] Recuerden que cerrar un ticket no
+[01:38:34.380 - 01:38:37.040] necesariamente significa haber
+[01:38:37.040 - 01:38:39.900] restablecido el servicio ni haber
+[01:38:39.900 - 01:38:50.960] generado valor al usuario Entonces que quede presente eso eso es algo que deben llevarse bien No porque tengamos una excelente herramienta que genera
+[01:38:50.960 - 01:38:54.740] tickets o tickets de atención, estamos
+[01:38:54.740 - 01:38:56.260] gestionando bien nuestros servicios.
+[01:39:06.280 - 01:39:09.580] Un workaround, el workaround es una
+[01:39:09.580 - 01:39:12.700] solución temporal, si bien no
+[01:39:12.700 - 01:39:15.040] soluciona el problema, pero sí
+[01:39:15.040 - 01:39:17.360] permite restaurar cuanto antes
+[01:39:17.360 - 01:39:19.820] el servicio. Por ejemplo, en
+[01:39:19.820 - 01:39:21.380] algunas empresas que priorizan
+[01:39:21.380 - 01:39:23.500] bastante el internet, trabajan
+[01:39:23.500 - 01:39:24.840] con dos proveedores, ¿no? Para
+[01:39:24.840 - 01:39:27.760] cada sector. Pero de de caer un
+[01:39:27.760 - 01:39:28.580] proveedor, ¿qué hacen?
+[01:39:28.780 - 01:39:30.080] Automáticamente hacen un hacen
+[01:39:30.080 - 01:39:31.700] el puente y con un solo
+[01:39:31.700 - 01:39:34.040] proveedor restauran el servicio.
+[01:39:34.160 - 01:39:36.780] Si bien es cierto, se podrá a
+[01:39:36.780 - 01:39:39.420] ver, se podrá notar la caída o
+[01:39:39.420 - 01:39:44.240] la degradación de la velocidad del servicio, pero es una solución temporal.
+[01:39:49.340 - 01:39:55.780] El problema sería el servicio presenta falla. La solución temporal se aplica a una solución
+[01:39:55.780 - 01:39:58.780] alternativa para restablecer el servicio rápidamente.
+[01:40:00.000 - 01:40:04.680] Una vez que el servicio es restaurado, vuelve a estar disponible para los usuarios.
+[01:40:05.820 - 01:40:12.120] Recuerda bien que el Workaround es temporal, reduce el impacto, restablece la operación.
+[01:40:12.120 - 01:40:16.220] Se utiliza mientras se busca la solución definitiva.
+[01:40:17.880 - 01:40:25.220] El Workaround es parte de la gestión de incidentes y ayuda a mantener la continuidad del servicio
+[01:40:25.220 - 01:40:29.460] mientras se gestiona la causa raíz.
+[01:40:30.000 - 01:40:33.640] causa raíz tiene que ver con él la
+[01:40:33.640 - 01:40:34.980] gestión de problemas
+[01:40:34.980 - 01:40:44.700] y los indicadores de desempeño o KPIs
+[01:40:44.700 - 01:40:49.240] tiempo medio de resolución
+[01:40:49.240 - 01:40:52.580] evalúa la rapidez de resolución de
+[01:40:52.580 - 01:40:55.580] incidentes el tiempo medio de
+[01:40:55.580 - 01:40:58.340] recuperación mide cuánto tarda en
+[01:40:58.340 - 01:41:08.660] recuperarse del servicio, resolución en el primer contacto, evalúa la capacidad de resolución inicial, cumplimiento de los
+[01:41:08.660 - 01:41:19.100] acuerdos de nivel de servicio verifica los compromisos de servicios aplicables Porcentaje de incidentes reabiertos
+[01:41:20.240 - 01:41:22.060] Evalúa la eficacia de las soluciones.
+[01:41:23.940 - 01:41:25.360] Incidentes pendientes.
+[01:41:26.740 - 01:41:28.780] Identifica la acumulación de trabajo.
+[01:41:31.180 - 01:41:32.500] Satisfacción del usuario.
+[01:41:33.780 - 01:41:35.820] Evalúa la experiencia del usuario.
+[01:41:40.000 - 01:41:43.500] entradas y salidas de un incidente.
+[01:41:43.600 - 01:41:44.520] ¿Cuáles son las entradas?
+[01:41:44.620 - 01:41:47.380] Por ejemplo, detalles de incidentes
+[01:41:47.380 - 01:41:49.640] provenientes del Service Deck,
+[01:41:50.140 - 01:41:51.820] redes, operaciones de computadores,
+[01:41:53.200 - 01:41:55.040] detalles de configuración de la base de datos
+[01:41:55.040 - 01:41:56.600] de la gestión de la configuración,
+[01:41:58.860 - 01:42:00.700] respuestas de emparejar incidentes
+[01:42:00.700 - 01:42:03.020] con problemas y errores conocidos.
+[01:42:03.580 - 01:42:06.340] ¿Dónde encontramos los errores conocidos, por ejemplo?
+[01:42:07.160 - 01:42:08.980] Los errores conocidos los encontramos
+[01:42:08.980 - 01:42:10.720] en la gestión del conocimiento
+[01:42:10.720 - 01:42:12.240] ahí están almacenados
+[01:42:12.240 - 01:42:14.180] los errores conocidos
+[01:42:14.180 - 01:42:15.640] ¿cómo hacemos? consultamos
+[01:42:15.640 - 01:42:18.340] errores que ha pasado en esta impresora
+[01:42:18.340 - 01:42:21.100] ahí sale nuestro reporte de los errores
+[01:42:21.100 - 01:42:23.140] que esa impresora ha tenido por ejemplo
+[01:42:23.140 - 01:42:24.800] ¿ya?
+[01:42:24.980 - 01:42:34.160] entonces errores conocidos como cae gesti del conocimiento Gesti de problemas an causa ra
+[01:42:35.200 - 01:42:41.120] Gestión de incidente, work around para solucionar problemas rápidamente, de manera temporal.
+[01:42:42.880 - 01:42:51.420] Respuestas de RFCs, recuerda que los RFCs son las solicitudes de cambio para resolución de incidentes.
+[01:42:55.000 - 01:43:00.680] salidas
+[01:43:00.680 - 01:43:06.040] los RFC para resolución de incidentes
+[01:43:06.040 - 01:43:08.000] registro de incidentes actualizados
+[01:43:08.000 - 01:43:10.060] incluyendo resolución
+[01:43:10.060 - 01:43:10.920] o workaround
+[01:43:10.920 - 01:43:15.840] incidentes resueltos y cerrados
+[01:43:15.840 - 01:43:18.620] comunicación a los clientes
+[01:43:18.620 - 01:43:22.060] información de gestión de reportes
+[01:43:22.060 - 01:43:35.980] incidentes. ¿Quién es el que se comunica con el cliente? ¿El que está a cargo de los incidentes?
+[01:43:43.460 - 01:43:53.580] En algunos le ponen un especialista de incidentes es el que est a cargo de toda la parte de gesti de incidentes pero el que se comunica con los clientes es la mesa de servicios
+[01:43:57.180 - 01:43:58.900] para hacer un seguimiento
+[01:43:58.900 - 01:44:03.080] de sus servicios, para ver cómo va su producto
+[01:44:03.080 - 01:44:06.780] en qué estado va el incidente, todo eso
+[01:44:06.780 - 01:44:09.100] comunicación, mesa de servicios
+[01:44:09.100 - 01:44:29.300] El ciclo de vida de un incidente
+[01:44:29.300 - 01:44:31.900] La detección y registro
+[01:44:31.900 - 01:44:35.960] Clasificación, priorización y soporte inicial
+[01:44:35.960 - 01:44:39.240] ¿Se genera la solicitud de servicio?
+[01:44:39.540 - 01:44:42.000] Sí, si se genera la solicitud de servicio
+[01:44:42.000 - 01:44:45.080] pasa a una solicitud de servicio propio
+[01:44:45.080 - 01:44:47.900] Si es que no se genera
+[01:44:47.900 - 01:44:50.500] tenemos que hacer investigación y diagnóstico
+[01:44:50.500 - 01:44:53.260] resolución y recuperación
+[01:44:53.260 - 01:44:56.280] Si el incidente es resuelto
+[01:44:56.280 - 01:44:59.000] cierras el incidente
+[01:44:59.000 - 01:45:00.000] Si no...
+[01:45:00.000 - 01:45:03.800] vuelve a pasar por él la investigación y diagnóstico.
+[01:45:05.660 - 01:45:11.060] Y todo eso es monitoreado por el monitoreo y seguimiento de la comunicación.
+[01:45:11.060 - 01:45:17.060] O sea, por todas estas etapas va a haber una etapa que es transversal,
+[01:45:17.760 - 01:45:19.980] la cual va a monitorear a todas las etapas.
+[01:45:30.000 - 01:45:39.460] las nueve etapas
+[01:45:39.460 - 01:45:41.220] acá miren son nueve etapas
+[01:45:41.220 - 01:45:45.540] y los estados presentados
+[01:45:45.540 - 01:45:47.400] constituyen un modelo didáctico
+[01:45:47.400 - 01:45:49.280] tradicional adaptable al
+[01:45:49.280 - 01:45:51.200] contexto de cada organización
+[01:45:51.200 - 01:45:53.460] quiere decir que no representa
+[01:45:53.460 - 01:45:55.300] de manera obligatoria
+[01:45:55.300 - 01:45:56.880] que debe ser así
+[01:45:56.880 - 01:46:06.060] Detección y riesgo
+[01:46:06.060 - 01:46:07.920] y perdón, detección y registro
+[01:46:07.920 - 01:46:09.160] del incidente
+[01:46:09.160 - 01:46:22.220] El registro de datos de acuerdo a la interrupci o reducci del servicio es muy importante para localizar el incidente a lo largo total de su ciclo de vida
+[01:46:23.320 - 01:46:27.920] añadir información útil que pueda ayudar, informar y asistir a los grupos de soporte
+[01:46:27.920 - 01:46:32.500] para que puedan encontrar una solución rápida o un workaround.
+[01:46:32.820 - 01:46:38.020] Es decir, por ejemplo, en la gestión de conocimiento va a estar la solución alternativa que hubo,
+[01:46:38.020 - 01:46:40.680] también va a estar la solución
+[01:46:40.680 - 01:46:41.740] a ese caso
+[01:46:41.740 - 01:46:44.060] o a ese típico falla
+[01:46:44.060 - 01:46:46.640] recoger información histórica
+[01:46:46.640 - 01:46:47.920] para uso futuro también
+[01:46:47.920 - 01:46:50.420] coleccionar información
+[01:46:50.420 - 01:46:51.640] para reportes
+[01:46:51.640 - 01:46:54.480] sobre el número de incidentes, eficiencia
+[01:46:54.480 - 01:46:55.300] disponibilidad
+[01:46:55.300 - 01:46:57.900] y análisis de tendencias
+[01:46:57.900 - 01:46:59.660] y otros procesos de gestión
+[01:46:59.660 - 01:47:06.560] clasificación y soporte
+[01:47:06.560 - 01:47:08.580] el service deck determina la prioridad
+[01:47:08.580 - 01:47:10.700] de los incidentes a medida
+[01:47:10.700 - 01:47:12.700] que los recibe consultando
+[01:47:12.700 - 01:47:14.100] con el cliente
+[01:47:14.100 - 01:47:16.660] y de acuerdo a las disposiciones
+[01:47:16.660 - 01:47:17.340] de la SLA
+[01:47:17.340 - 01:47:20.300] el service deck determina la prioridad
+[01:47:20.300 - 01:47:23.300] a partir del impacto y la urgencia de los incidentes
+[01:47:23.300 - 01:47:24.740] consultar
+[01:47:24.740 - 01:47:35.060] la CMDB es necesario para obtener informaci sobre el servicio que se interrumpe los datos de acuerdo
+[01:47:35.060 - 01:47:36.240] al nivel de servicio
+[01:47:36.240 - 01:47:39.000] los elementos
+[01:47:39.000 - 01:47:40.700] de configuración impactados
+[01:47:40.700 - 01:47:42.980] relacionados a este
+[01:47:42.980 - 01:47:44.940] servicio con incidentes pasados y
+[01:47:44.940 - 01:47:45.940] errores conocidos
+[01:47:45.940 - 01:47:48.680] recuerda que los errores conocidos
+[01:47:48.680 - 01:47:50.680] también acuerdos de nivel
+[01:47:50.680 - 01:47:53.460] todos están en la base de la gestión del conocimiento
+[01:47:55.000 - 01:48:00.600] cuando hablamos de errores conocidos es
+[01:48:00.600 - 01:48:03.240] un que es un problema cuya causa raíz
+[01:48:03.240 - 01:48:06.480] ha sido identificada y documentada
+[01:48:06.480 - 01:48:10.820] junto con una solución temporal o una
+[01:48:10.820 - 01:48:14.260] solución definitiva disponible o en
+[01:48:14.260 - 01:48:14.960] planificación
+[01:48:14.960 - 01:48:18.520] error conocido tenemos causa raíz
+[01:48:18.520 - 01:48:21.300] guardarán solución definitiva cuál es
+[01:48:21.300 - 01:48:23.520] el propósito de gestionar y mantener
+[01:48:23.520 - 01:48:27.120] información sobre problemas con causa
+[01:48:27.120 - 01:48:29.540] conocida para
+[01:48:29.540 - 01:48:35.340] resolver incidentes más rápido, reducir
+[01:48:35.340 - 01:48:38.880] el impacto en el servicio, evitar la
+[01:48:38.880 - 01:49:01.920] recurrencia del problema informaci contiene los errores conocidos Descripci del problema causa ra identificada alguna soluci temporal soluci definitiva si existiera el estado si est en uso en implementaci resuelto
+[01:49:01.920 - 01:49:22.680] ¿Qué valor y beneficio nos dan los errores conocidos? Atención más rápida de incidentes, menor impacto en los usuarios, base de conocimiento reutilizable, reducción de incidentes recurrentes, facilita la mejora continua del servicio.
+[01:49:22.680 - 01:49:27.780] sus prácticas relacionadas con la gestión de errores conocidos
+[01:49:27.780 - 01:49:30.180] es la gestión de problemas
+[01:49:30.180 - 01:49:32.060] ¿dónde se encuentra la gestión de problemas?
+[01:49:32.500 - 01:49:34.740] en el módulo MSF
+[01:49:34.740 - 01:49:36.580] ¿no? juntos con la gestión de incidentes también
+[01:49:36.580 - 01:49:47.720] ¿qué no es gestión de incidentes?
+[01:49:52.680 - 01:50:00.000] A veces...
+[01:50:00.000 - 01:50:02.580] además de conocer lo que algo es,
+[01:50:03.120 - 01:50:05.280] también es importante saber lo que no es.
+[01:50:06.460 - 01:50:08.700] En el caso de la gestión de incidentes,
+[01:50:09.300 - 01:50:11.400] existen dos competencias similares,
+[01:50:12.240 - 01:50:14.580] pero distintas que se deben diferenciar
+[01:50:14.580 - 01:50:16.920] de la gestión de incidentes.
+[01:50:16.920 - 01:50:19.760] La gestión de solicitud del servicio
+[01:50:19.760 - 01:50:22.900] y la gestión de problemas.
+[01:50:25.220 - 01:50:29.620] Ambos son diferentes, se les ve de manera independiente.
+[01:50:30.000 - 01:50:39.380] aporte de valor a la organización
+[01:50:39.380 - 01:50:42.260] la gestión de incidentes
+[01:50:42.260 - 01:50:43.420] contribuye
+[01:50:43.420 - 01:50:46.260] a reducir las pérdidas económicas
+[01:50:46.260 - 01:50:49.600] minimizar las interrupciones operativas
+[01:50:49.600 - 01:50:52.780] mejorar la experiencia del usuario
+[01:50:52.780 - 01:50:55.460] y mantener la continuidad
+[01:50:55.460 - 01:50:57.160] de las actividades del negocio
+[01:50:57.160 - 01:51:00.840] no debemos medir el éxito de una
+[01:51:00.840 - 01:51:04.220] práctica únicamente por la cantidad de
+[01:51:04.220 - 01:51:08.040] tickets cerrados, sino por los resultados
+[01:51:08.040 - 01:51:26.220] obtenidos en la recuperaci de los servicios Esto de los tickets es muy importante porque ah casi siempre es el punto cr Yo genero mis tickets yo soluciono mis tickets yo rollo y soluciono los tickets pero no medimos otras cosas pues
+[01:51:26.220 - 01:51:35.020] generar tickets es registrar
+[01:51:35.020 - 01:51:35.680] información
+[01:51:35.680 - 01:51:38.400] gestionar incidentes
+[01:51:38.400 - 01:51:41.660] es organizar recursos, tomar decisiones
+[01:51:41.660 - 01:51:43.420] recuperar servicios
+[01:51:43.420 - 01:51:44.620] para generar valor
+[01:51:44.620 - 01:51:49.240] ¿estamos?
+[01:51:50.040 - 01:51:50.860] ¿se entiende eso?
+[01:51:56.220 - 01:51:59.280] gestionar un incidente implica
+[01:51:59.280 - 01:52:01.860] mantener el control, la responsabilidad
+[01:52:01.860 - 01:52:04.900] la comunicación durante todo su ciclo de vida
+[01:52:04.900 - 01:52:08.040] no solamente registrar y cerrar
+[01:52:08.040 - 01:52:08.660] ticket
+[01:52:08.660 - 01:52:13.500] pregunta jóvenes
+[01:52:13.500 - 01:52:16.420] alguna pregunta por ahí que quedaba en duda
+[01:52:16.420 - 01:52:19.020] si, la te doy
+[01:52:19.020 - 01:52:23.140] esa bella pregunta simple nada más
+[01:52:23.140 - 01:52:35.420] con su manual que tiene que les he compartido suficiente o m que todo son pensamiento cr qu es el pensamiento cr escuchado hablar del pensamiento cr
+[01:52:38.700 - 01:52:39.420] profesor
+[01:52:39.420 - 01:52:40.800] disculpe, buenas noches
+[01:52:40.800 - 01:52:43.180] mis compañeros en el grupo
+[01:52:43.180 - 01:52:45.520] me preguntan esto, quiero habilitar al examen
+[01:52:45.520 - 01:52:51.440] el pensamiento
+[01:52:51.440 - 01:52:53.640] crítico se usa bastante también en la gestión de proyectos
+[01:52:53.640 - 01:52:53.780] ¿ah?
+[01:52:55.000 - 01:53:12.440] A ver, el examen lo voy a habilitar después de la clase.
+[01:53:12.440 - 01:53:14.460] Ahorita no más, después de la clase no más,
+[01:53:14.520 - 01:53:18.540] ya terminamos la ronda de preguntas, lo habilito, ¿ya?
+[01:53:20.260 - 01:53:23.880] Son preguntas simples, nada más que ustedes lo pueden contestar
+[01:53:23.880 - 01:53:25.940] de manera, no se van a demorar
+[01:53:25.940 - 01:53:26.680] mucho, pero igual
+[01:53:26.680 - 01:53:28.780] les voy a dar el tiempo
+[01:53:28.780 - 01:53:32.100] para que lo puedan resolver
+[01:53:32.100 - 01:53:32.340] ¿ya?
+[01:53:40.000 - 01:53:59.740] Vamos a las preguntas.
+[01:53:59.740 - 01:54:02.440] Un momento, voy a pegar las preguntas.
+[01:54:03.300 - 01:54:05.140] ¿Alguien tiene alguna pregunta adicional?
+[01:54:07.820 - 01:54:09.520] Ya, por eso les digo, miren.
+[01:54:10.000 - 01:54:13.940] El examen solamente son algunas preguntas simples y concretas.
+[01:54:15.220 - 01:54:18.140] Solamente, pero igual les voy a dar el tiempo para que lo hagan hasta el domingo, ¿ya?
+[01:54:18.140 - 01:54:38.340] se van a dar cuenta cuando les yo sé
+[01:54:38.340 - 01:54:40.080] que les va a tomar 20 minutos y lo van a
+[01:54:40.080 - 01:54:40.380] resolver
+[01:54:48.140 - 01:55:00.000] En todo caso, a ver, si quien...
+[01:55:00.000 - 01:55:02.120] Miren, déjenme solamente, terminamos las preguntas.
+[01:55:06.580 - 01:55:12.260] Por eso, a ver, los que me dicen que no, miren, les estoy diciendo que les voy a dar suficiente tiempo hasta el domingo para que lo resuelvan.
+[01:55:13.320 - 01:55:20.300] Terminando la ronda de preguntas, vas a ver, te vas a dar cuenta que son solamente aproximadamente 20 minutos y lo vas a resolver rápido, ¿sí?
+[01:55:20.300 - 01:55:25.700] otra cosa no puedo hacer ya pues porque
+[01:55:25.700 - 01:55:29.220] porque ya también hay normas que
+[01:55:29.220 - 01:55:30.820] nosotros tenemos que nos ordenan
+[01:55:30.820 - 01:55:34.000] entonces incluso les estoy dando más del
+[01:55:34.000 - 01:55:35.400] tiempo de lo que me han dicho que tengo
+[01:55:35.400 - 01:55:35.820] que dar
+[01:55:35.820 - 01:55:38.880] porque yo el lunes tengo que tengo que
+[01:55:38.880 - 01:55:41.680] tener ya listas las notas en subidas ya
+[01:55:41.680 - 01:55:43.840] también porque eso es lo que nos piden
+[01:55:43.840 - 01:55:44.420] a nosotros
+[01:55:44.420 - 01:55:47.860] yo entiendo también ese tema de que
+[01:55:47.860 - 01:55:49.740] ustedes han tenido exámenes porque justo
+[01:55:49.740 - 01:55:52.440] esta semana de exámenes es la semana
+[01:55:52.440 - 01:55:53.920] cargada de exámenes para todos
+[01:55:53.920 - 01:55:55.580] de todos los cursos
+[01:55:55.580 - 01:55:57.940] y todos no tienen los tiempos
+[01:55:57.940 - 01:55:58.720] ya entonces
+[01:55:58.720 - 01:56:04.100] le vamos a dar el tiempo suficiente
+[01:56:04.100 - 01:56:07.480] ya de no poder resolverlo hasta incluso
+[01:56:07.480 - 01:56:09.280] no puedes resolverlo hasta el domingo en la noche
+[01:56:09.280 - 01:56:14.820] ya pues ya me comunicas con tu delegado que no has podido resolver el examen Veo otra forma
+[01:56:40.000 - 01:56:41.000] Gracias.
+[01:57:10.000 - 01:57:11.000] Gracias.
+[01:57:25.000 - 01:57:26.000] Gracias.
+[01:57:55.000 - 01:57:56.000] Gracias.
+[01:58:25.000 - 01:58:26.000] Gracias.
+[01:58:40.000 - 01:58:41.000] Gracias.
+[01:59:10.000 - 01:59:11.000] Gracias.
+[01:59:40.000 - 01:59:46.320] ¿Cuál es el propósito de la
+[01:59:46.320 - 01:59:47.960] gestión de incidentes? A ver,
+[01:59:48.140 - 01:59:49.880] creo que ya lo ya lo entendimos
+[01:59:49.880 - 01:59:50.920] el propósito, ¿No? A ver,
+[01:59:51.000 - 01:59:51.860] pónganlo en el chat, a ver.
+[01:59:55.120 - 01:59:56.560] El propósito de la gestión de
+[01:59:56.560 - 01:59:59.540] incidentes será saber la causa
+[01:59:59.540 - 02:00:00.000] raíz de la situación.
+[02:00:00.000 - 02:00:03.000] del incidente
+[02:00:03.000 - 02:00:08.520] creo que más que todo sería esto
+[02:00:08.520 - 02:00:12.560] solucionar el problema y dar de alta
+[02:00:12.560 - 02:00:14.560] esto, el servicio
+[02:00:14.560 - 02:00:14.760] ¿no?
+[02:00:14.760 - 02:00:15.460] que se
+[02:00:15.460 - 02:00:18.700] restara el servicio
+[02:00:18.700 - 02:00:19.400] como dice el compañero
+[02:00:19.400 - 02:00:22.740] a ver, pónganlo en el chat
+[02:00:22.740 - 02:00:23.140] por favor
+[02:00:23.140 - 02:00:24.760] ...
+[02:00:30.000 - 02:00:37.360] minimizar el tiempo para restaurar
+[02:00:37.360 - 02:00:38.120] la posta de la situación
+[02:00:38.120 - 02:00:40.280] claro
+[02:00:40.280 - 02:00:43.500] ojo, con eso no quiero decir por ejemplo
+[02:00:43.500 - 02:00:45.180] por ejemplo
+[02:00:45.180 - 02:00:47.420] si le van a internet a un punto
+[02:00:47.420 - 02:00:48.300] de una
+[02:00:48.300 - 02:00:51.620] de una oficina
+[02:00:51.620 - 02:00:55.000] voy y muevo el cable
+[02:00:55.000 - 02:00:56.720] y restauro
+[02:00:56.720 - 02:00:58.000] la señal
+[02:00:58.000 - 02:01:00.640] a mí no me importa
+[02:01:00.640 - 02:01:03.400] disolución, no me importa que sea el cable
+[02:01:03.400 - 02:01:05.340] ya la disolución, ya la moví, ya la disolución
+[02:01:05.340 - 02:01:06.900] no, pues si salgo ahí
+[02:01:06.900 - 02:01:09.820] es una falla
+[02:01:09.820 - 02:01:20.040] est entonces ah si requiere cambio tampoco vayamos al porque ocurre as tambi ocurre Por ejemplo empresas mismas Que a veces
+[02:01:20.040 - 02:01:21.760] se iba el internet,
+[02:01:22.020 - 02:01:23.900] venía el de
+[02:01:23.900 - 02:01:25.760] Helder, lo movía, ya está, me decían,
+[02:01:25.820 - 02:01:27.760] ahí nomás ha sido el conector, nomás.
+[02:01:28.700 - 02:01:29.900] Se mueve, me dicen, ya está.
+[02:01:30.560 - 02:01:31.840] Pero no, pero la idea es cambiar ahí.
+[02:01:31.900 - 02:01:33.140] En este caso ya es un cambio estándar.
+[02:01:33.140 - 02:01:43.240] es minimizar el impacto negativo de los incidentes
+[02:01:43.240 - 02:01:46.620] mediante el restablecimiento de la operación normal lo antes posible
+[02:01:46.620 - 02:01:49.820] lo que sus compañeros en sus propias palabras han dicho
+[02:01:49.820 - 02:01:55.560] ¿qué es un incidente según ITIL?
+[02:01:55.560 - 02:02:03.500] es una interrupción
+[02:02:03.500 - 02:02:05.760] no planificado de un servicio
+[02:02:05.760 - 02:02:08.180] o reducción
+[02:02:08.180 - 02:02:09.640] de la calidad de este
+[02:02:09.640 - 02:02:11.920] ojo, si el internet
+[02:02:11.920 - 02:02:14.140] se baja, la transferencia
+[02:02:14.140 - 02:02:15.660] se baja, todo esto es
+[02:02:15.660 - 02:02:17.980] incidente, no necesariamente
+[02:02:17.980 - 02:02:19.700] tiene que ser corte total
+[02:02:19.700 - 02:02:22.020] también es la degradación
+[02:02:22.020 - 02:02:23.400] del servicio también
+[02:02:23.400 - 02:02:35.400] un incidente necesariamente implica la ca total del servicio Ya la respuesta es por s sola
+[02:02:39.880 - 02:02:46.260] No, también puede presentar una degradación en su calidad, lentitud excesiva,
+[02:02:47.180 - 02:02:50.300] intermitencia o pérdida parcial de funcionalidades.
+[02:02:55.000 - 02:03:02.780] ¿Cuál es la diferencia entre un incidente y un problema?
+[02:03:04.140 - 02:03:05.040] Aquí sí, a ver
+[02:03:05.040 - 02:03:07.400] Ya hemos hablado del incidente, ¿no?
+[02:03:07.440 - 02:03:08.480] Ya hemos dicho también el problema
+[02:03:08.480 - 02:03:10.500] Ya lo hemos mencionado también
+[02:03:14.460 - 02:03:18.100] Ahí está, el internet anda lag, se lagea, ¿no?
+[02:03:19.040 - 02:03:20.560] ¿Qué posible falla puede ser?
+[02:03:25.000 - 02:03:27.340] ustedes han escuchado hablar de la latencia
+[02:03:27.340 - 02:03:30.820] del jitter
+[02:03:30.820 - 02:03:35.460] se atrecen a que no les explico también
+[02:03:35.460 - 02:03:35.800] claro
+[02:03:45.880 - 02:03:50.940] de tarea les dejo ya busquen que es latencia que es jitter pin claro tambi
+[02:03:50.940 - 02:03:51.860] el pin es uno de los
+[02:03:51.860 - 02:03:54.460] robando wifi
+[02:03:54.460 - 02:03:56.500] ese del wifi
+[02:03:56.500 - 02:03:59.020] escuché decir una vez
+[02:03:59.020 - 02:04:01.280] tener wifi
+[02:04:01.280 - 02:04:02.280] en una empresa
+[02:04:02.280 - 02:04:04.640] es como tener un hueco en el techo
+[02:04:04.640 - 02:04:09.500] a no ser que tengas un
+[02:04:09.500 - 02:04:12.180] un DMZ, ¿no?
+[02:04:12.180 - 02:04:14.180] No sectorizado
+[02:04:14.780 - 02:04:15.080] por
+[02:04:15.080 - 02:04:18.040] partes donde la red de
+[02:04:18.040 - 02:04:20.120] Wi-Fi sea parte, ¿no? Es un tema
+[02:04:20.120 - 02:04:21.420] bien complicado tener Wi-Fi.
+[02:04:22.200 - 02:04:23.620] Generalmente las empresas no se
+[02:04:23.620 - 02:04:25.720] no se recomienda, ¿no?
+[02:04:25.760 - 02:04:27.260] Si no hay otro caso, ya pues, ¿no?
+[02:04:31.820 - 02:04:34.100] Claro, la latencia es el tiempo de respuesta
+[02:04:34.100 - 02:04:35.640] que tarda en llegar a ese dato, que sé.
+[02:04:35.920 - 02:04:36.320] Correcto.
+[02:04:39.500 - 02:04:42.200] ¿Cuál es la diferencia entre un incidente y un problema?
+[02:04:45.780 - 02:04:49.100] Un incidente es una interrupción o degradación del servicio,
+[02:04:49.860 - 02:04:54.800] mientras que un problema es la causa real o potencial de uno o más incidentes.
+[02:04:55.960 - 02:04:59.420] Si un incidente se repite el mismo incidente, es un problema.
+[02:05:00.000 - 02:05:03.800] Y si un incidente ocasiona otros incidentes, es problema también.
+[02:05:06.200 - 02:05:10.800] ¿Qué factores se consideran para determinar la prioridad de un incidente?
+[02:05:16.960 - 02:05:19.340] Principalmente es el impacto urgencia, ¿no?
+[02:05:19.380 - 02:05:22.500] La posición secuela del cuadrante, impacto, urgencia.
+[02:05:23.980 - 02:05:27.560] Considerado también en el contexto y las necesidades del negocio.
+[02:05:30.000 - 02:05:36.300] ¿Cuál es la diferencia entre escalamiento funcional y escalamiento jerárquico?
+[02:05:37.560 - 02:05:41.100] Esto sí no lo hemos tocado mucho en los escalamientos, ¿no?
+[02:05:41.420 - 02:05:44.040] Hay escalamiento horizontal, escalamiento vertical.
+[02:05:45.400 - 02:05:50.560] Escalamiento funcional busca involucrar personal con mayores capacidades técnicas,
+[02:05:51.680 - 02:05:57.420] mientras que el escalamiento jerárquico busca involucrar responsables con mayor autoridad
+[02:05:57.420 - 02:06:01.440] para tomar decisiones o disponer de recursos.
+[02:06:02.260 - 02:06:08.860] Ejemplo, yo sé que mi servidor quiere mantenimiento,
+[02:06:08.860 - 02:06:21.180] no s por temas ya de suciedad del ambiente Requiere mantenimiento de los ventiladores pasta t metal l no s
+[02:06:21.380 - 02:06:21.900] Bueno, ya.
+[02:06:22.900 - 02:06:24.580] Pero yo no puedo cambiar eso así nomás.
+[02:06:24.820 - 02:06:27.620] Requiere de un escalamiento jerárquico.
+[02:06:31.360 - 02:06:35.580] O sea, de alguien con autoridad para que te dé la autoridad
+[02:06:35.580 - 02:06:36.520] para que hagas eso.
+[02:06:37.500 - 02:06:39.420] Y otro más peculiar.
+[02:06:40.000 - 02:06:47.080] Los equipos servidores Dell requieren de un personal certificado por Dell para poder darle mantenimiento.
+[02:06:48.340 - 02:06:57.800] Si tú pones a otra persona a tu service de que trabaja contigo, pierde toda la garantía.
+[02:06:57.800 - 02:07:04.460] pierde la garantía del equipo
+[02:07:04.460 - 02:07:05.620] y para hacer
+[02:07:05.620 - 02:07:07.660] un soporte del
+[02:07:07.660 - 02:07:10.440] certificado tiene un costo también
+[02:07:10.440 - 02:07:14.480] la garantía que te da
+[02:07:14.480 - 02:07:16.080] del 5 años
+[02:07:16.080 - 02:07:17.700] no recuerdo, o 3, no recuerdo bien
+[02:07:17.700 - 02:07:19.800] depende también de los acuerdos de nivel
+[02:07:19.800 - 02:07:23.960] pero requiere de un equipo
+[02:07:23.960 - 02:07:34.600] certificado por DELA no es cualquiera que guarde el mantenimiento y ojo estamos hablando de servidores que tienen un costo muy elevado
+[02:07:36.020 - 02:07:38.380] Así que así tan fácilmente no vamos a decidir también,
+[02:07:38.460 - 02:07:41.980] aunque fuera una máquina normal, pues no se puede cambiar.
+[02:07:47.440 - 02:07:50.220] Generar un ticket significa gestionar un incidente, ¿qué dicen?
+[02:07:50.220 - 02:07:54.160] si generamos un ticket por cada incidente
+[02:07:54.160 - 02:07:55.520] estamos gestionando incidentes
+[02:08:01.740 - 02:08:02.180] claro
+[02:08:02.180 - 02:08:02.700] si tú
+[02:08:02.700 - 02:08:05.260] renovas las garantías y solo llamas a técnicos
+[02:08:05.260 - 02:08:06.160] de él, así es
+[02:08:06.160 - 02:08:08.040] correcto
+[02:08:08.040 - 02:08:11.360] ¿sabes cuánto está la certificación para técnico
+[02:08:11.360 - 02:08:13.040] de él, Carlos?
+[02:08:15.400 - 02:08:17.080] no, no sé, por eso me pregunto, yo no sé
+[02:08:17.080 - 02:08:19.160] sé que es costo alto, pero no sé cuánto
+[02:08:20.220 - 02:08:25.820] pensé que de repente conocías a alguien
+[02:08:25.820 - 02:08:28.120] no, no, no sé, sé que es un costo altísimo
+[02:08:28.120 - 02:08:29.160] pero no sé cuánto es
+[02:08:29.160 - 02:08:30.700] a ver
+[02:08:30.700 - 02:08:33.720] nada que ver
+[02:08:33.720 - 02:08:36.160] aunque no lo creas, no es así tan fácil
+[02:08:36.160 - 02:08:38.160] a ver, generar un ticket
+[02:08:38.160 - 02:08:45.320] significa gestionar un incidente dicen dice s
+[02:09:02.820 - 02:09:03.220] ¿quién dice sí?
+[02:09:03.220 - 02:09:04.800] a mil dólares está la certificación
+[02:09:04.800 - 02:09:06.280] sí, sí, me han dicho así está pues
+[02:09:06.280 - 02:09:09.200] a ver, a generar un ticket
+[02:09:09.200 - 02:09:11.140] claro, ya muy bien, no significa
+[02:09:11.140 - 02:09:12.600] no porque generar un ticket
+[02:09:12.600 - 02:09:15.020] significa gestionar un incidente
+[02:09:15.020 - 02:09:16.720] no, nadie puede decir así
+[02:09:16.720 - 02:09:19.300] en verdad no hemos explicado
+[02:09:19.300 - 02:09:19.700] entonces
+[02:09:19.700 - 02:09:22.900] no, generar un ticket es
+[02:09:22.900 - 02:09:25.260] registrar información, gestionar
+[02:09:25.260 - 02:09:27.380] un incidente implica organizar
+[02:09:27.380 - 02:09:29.140] recursos, establecer responsabilidades
+[02:09:29.140 - 02:09:31.300] tomar decisiones, realizar
+[02:09:31.300 - 02:09:33.140] seguimiento y recuperar el servicio
+[02:09:33.140 - 02:09:34.640] entonces
+[02:09:34.640 - 02:09:37.180] la generación de ticket
+[02:09:37.180 - 02:09:39.020] del incidente es la primera parte
+[02:09:39.020 - 02:09:40.980] nada más, porque después tiene que pasar por
+[02:09:40.980 - 02:09:42.720] varias prácticas.
+[02:09:45.900 - 02:09:47.180] ¿Se puede resolver
+[02:09:47.180 - 02:09:48.760] un incidente sin
+[02:09:48.760 - 02:09:50.340] conocer su causa raíz?
+[02:09:51.200 - 02:09:51.600] A ver.
+[02:09:54.880 - 02:09:55.800] ¿Sí o no?
+[02:09:57.420 - 02:09:59.120] ¿Se puede resolver un incidente
+[02:09:59.120 - 02:10:00.000] sin conocer su causa raíz?
+[02:10:00.000 - 02:10:00.400] raíz?
+[02:10:02.260 - 02:10:02.780] ¿No?
+[02:10:06.420 - 02:10:07.600] Mira bien la pregunta.
+[02:10:07.940 - 02:10:09.900] ¿Se puede resolver un incidente sin conocer
+[02:10:09.900 - 02:10:10.820] su causa raíz?
+[02:10:13.880 - 02:10:14.400] Imposible.
+[02:10:15.820 - 02:10:16.040] Ah.
+[02:10:20.600 - 02:10:21.780] Por ahí me han dicho no,
+[02:10:22.000 - 02:10:23.680] otro me ha dicho sí. No se puede.
+[02:10:24.780 - 02:10:25.760] No se puede.
+[02:10:25.760 - 02:10:27.380] A ver.
+[02:10:28.540 - 02:10:29.760] En la gestión de
+[02:10:29.760 - 02:10:31.980] incidentes no le interesa la causa raíz,
+[02:10:32.380 - 02:10:34.160] le interesa resolver lo más pronto
+[02:10:34.160 - 02:10:37.060] posible mediante workaround, lo que sea,
+[02:10:37.960 - 02:10:41.340] levantar el servicio. La causa raíz se
+[02:10:41.340 - 02:10:42.880] ve en otra parte, no se ve acá.
+[02:10:46.000 - 02:10:48.460] Entonces sí, ¿no es cierto? Porque acá sí
+[02:10:48.460 - 02:10:48.860] podemos.
+[02:10:50.520 - 02:10:53.300] La prioridad es restablecer el servicio
+[02:10:53.300 - 02:10:55.880] acá en la gestión de incidentes. La
+[02:10:55.880 - 02:10:58.000] investigación de la causa raíz le
+[02:10:58.000 - 02:10:59.740] corresponde a la gestión de problemas.
+[02:10:59.760 - 02:11:05.660] ¿Se puede utilizar una solución temporal
+[02:11:05.660 - 02:11:07.240] para resolver un incidente?
+[02:11:08.280 - 02:11:09.620] Recuerda, War Car Round
+[02:11:09.620 - 02:11:21.220] Si una soluci temporal War Car Round puede permitir restablecer el servicio o reducir el impacto mientras se investiga una soluci definitiva
+[02:11:23.620 - 02:11:27.220] ¿Cerrar un ticket significa necesariamente que se ha generado valor?
+[02:11:33.220 - 02:11:35.240] Está como la pregunta que hicimos, ¿no?
+[02:11:35.240 - 02:11:40.500] atendemos los tickets pero los clientes
+[02:11:40.500 - 02:11:41.540] están insatisfechos
+[02:11:41.540 - 02:11:52.240] yo puedo cerrar un ticket y no he
+[02:11:52.240 - 02:11:53.980] generado satisfacción en los usuarios
+[02:11:53.980 - 02:12:01.720] el valor se relaciona con los resultados
+[02:12:01.720 - 02:12:03.720] obtenidos la recuperación efectiva del
+[02:12:03.720 - 02:12:05.800] servicio y la reducción del impacto sobre
+[02:12:05.800 - 02:12:08.020] los usuarios y la organización. Entonces
+[02:12:08.020 - 02:12:11.780] no, la palabra es no. La mesa de
+[02:12:11.780 - 02:12:13.840] servicio es la única responsable de
+[02:12:13.840 - 02:12:14.240] resolver
+[02:12:14.240 - 02:12:17.000] los incidentes.
+[02:12:25.260 - 02:12:35.320] No puede coordinar la atenci resolver determinados incidentes pero tambi puede intervenir especialistas proveedores y otros equipos de soporte cuando hablamos de
+[02:12:35.320 - 02:12:37.100] de Dell por ejemplo
+[02:12:37.100 - 02:12:39.440] que tiene que intervenir un especialista
+[02:12:39.440 - 02:12:40.460] Dell ya pues
+[02:12:40.460 - 02:12:43.000] no solamente la mesa de servicios
+[02:12:43.000 - 02:12:44.240] hay otros
+[02:12:44.240 - 02:12:49.160] la comunicación con el usuario debe
+[02:12:49.160 - 02:12:51.260] realizarse únicamente al cerrar
+[02:12:51.260 - 02:12:52.460] el incidente
+[02:12:52.460 - 02:12:54.080] que dice
+[02:12:55.000 - 02:13:02.100] o sea solamente le informamos al usuario
+[02:13:02.100 - 02:13:03.560] cuando el incidente está cerrado
+[02:13:03.560 - 02:13:04.740] si no, no le informamos nada
+[02:13:04.740 - 02:13:14.700] la comunicación debe ser
+[02:13:14.700 - 02:13:17.280] mantenerse durante el ciclo de vida del incidente
+[02:13:17.280 - 02:13:19.240] de acuerdo con la prioridad y la necesidad
+[02:13:19.240 - 02:13:20.220] de los interesados
+[02:13:20.220 - 02:13:23.100] un servidor web
+[02:13:23.100 - 02:13:24.880] presenta fallas todas las semanas
+[02:13:24.880 - 02:13:29.200] y el personal técnico lo reinicia para recuperar el servicio,
+[02:13:29.320 - 02:13:30.140] o lo que ocurra, ¿no?
+[02:13:30.500 - 02:13:31.680] Presiona reset nada más.
+[02:13:32.620 - 02:13:34.360] ¿Qué prácticas deberían intervenir?
+[02:13:36.840 - 02:13:39.760] La gestión de incidentes para recuperar el servicio,
+[02:13:40.500 - 02:13:51.900] la gesti de problemas para investigar y gestionar las causas de fallas recurrentes Una organizaci necesita modificar la configuraci de su firewall
+[02:13:51.900 - 02:13:55.540] para recuperar un servicio.
+[02:13:55.920 - 02:13:58.000] ¿Qué otras prácticas podrían intervenir?
+[02:13:59.800 - 02:14:04.720] La habilitación del cambio, la gestión de la configuración del servicio
+[02:14:04.720 - 02:14:10.300] para evaluar los riesgos, autorizar la modificación según corresponda
+[02:14:10.300 - 02:14:16.040] y mantener actualizada la información de configuración.
+[02:14:17.860 - 02:14:21.160] Recuerda, la base de datos de la configuración tiene que estar actualizada
+[02:14:21.160 - 02:14:24.940] porque si no está actualizada la base de datos de la configuración,
+[02:14:26.100 - 02:14:28.580] corremos el riesgo de tomar malas decisiones.
+[02:14:34.720 - 02:14:44.960] una organización no demuestra su
+[02:14:44.960 - 02:14:47.380] capacidad gestionando incidentes por la
+[02:14:47.380 - 02:14:50.460] cantidad de tickets que cierra sino por
+[02:14:50.460 - 02:14:52.480] su capacidad de recuperar servicios
+[02:14:52.480 - 02:14:55.460] minimizar impactos y generar valor
+[02:14:55.460 - 02:14:58.160] esa es la palabra correcta generar valor
+[02:14:58.160 - 02:14:59.940] tanto para lo
+[02:15:00.000 - 02:15:01.220] usuarios y organización.
+[02:15:04.820 - 02:15:05.560] Listo.
+[02:15:06.100 - 02:15:06.820] Preguntas.
+[02:15:17.900 - 02:15:19.060] Delegado, por favor,
+[02:15:19.220 - 02:15:21.120] mándame un mensaje.
+[02:15:30.000 - 02:15:31.000] Gracias.
+[02:16:00.000 - 02:16:01.000] Gracias.
+[02:16:10.000 - 02:16:11.000] Gracias.
+[02:16:40.000 - 02:16:41.000] Gracias.
+[02:17:10.000 - 02:17:11.000] Gracias.
+[02:17:25.000 - 02:17:26.000] Gracias.
+[02:17:55.000 - 02:17:56.000] Gracias.
+[02:18:25.000 - 02:18:26.000] Gracias.
+[02:18:40.000 - 02:19:05.980] A ver, me indica por favor si puede visualizar el examen ahí en el aula virtual.
+[02:19:10.000 - 02:19:19.060] ya le pasé también el material al delegado
+[02:19:19.060 - 02:19:20.540] para que lo comparta con ustedes
+[02:19:40.000 - 02:19:41.000] Gracias.
+[02:20:00.000 - 02:20:06.740] si lo pueden visualizar
+[02:20:20.660 - 02:20:22.000] ven también la fecha
+[02:20:22.000 - 02:20:24.000] la fecha también de entrega
+[02:20:24.000 - 02:20:27.340] y abran a ver el examen
+[02:20:27.340 - 02:20:28.240] a ver para que lo vean
+[02:20:28.240 - 02:20:30.580] Es pensamiento crítico más que todo.
+[02:20:46.060 - 02:20:47.840] Así es, esa es la fecha.
+[02:20:48.980 - 02:20:52.840] Traten de hacerlo antes, por favor, porque yo a las 11 voy a revisar
+[02:20:53.480 - 02:20:56.460] para poder subir las notas.
+[02:20:58.240 - 02:21:00.440] si usted se da tiempo
+[02:21:00.440 - 02:21:02.860] 20 minutos ahorita lo realiza ahorita nada más
+[02:21:02.860 - 02:21:04.660] pero bueno, algunos están
+[02:21:04.660 - 02:21:06.340] cansados, tienen otras actividades
+[02:21:06.340 - 02:21:09.840] por eso les da ese tiempo
+[02:21:18.720 - 02:21:20.040] si comparti
+[02:21:20.040 - 02:21:22.920] claro si lo entregas lo subes antes
+[02:21:22.920 - 02:21:26.460] lo haces ahorita nada más lo subes antes
+[02:21:26.460 - 02:21:27.120] no hay problema
+[02:21:27.120 - 02:21:28.900] lo puedes subir ya
+[02:21:40.000 - 02:21:46.560] ¿Alguien tiene? ¿Ya compartió el delegado
+[02:21:46.560 - 02:21:47.720] con ustedes el material también?
+[02:21:50.720 - 02:21:51.320] Listo.
+[02:21:52.460 - 02:21:54.140] ¿Alguna pregunta que tengan?
+[02:21:54.400 - 02:21:55.420] ¿Que haya quedado en duda algo?
+[02:22:10.000 - 02:22:11.000] Gracias.
+[02:22:25.000 - 02:22:26.000] Gracias.
+[02:22:55.000 - 02:23:24.980] ¿Puedo terminar?
+[02:23:25.000 - 02:23:28.020] tienen el tiempo de pasar hasta el domingo
+[02:23:28.020 - 02:23:43.140] pregunta adicional j
+[02:24:03.440 - 02:24:06.000] Listo, nos vemos el viernes.
+[02:24:10.000 - 02:24:11.000] Gracias.
+[02:24:40.000 - 02:24:41.000] Gracias.
+[02:25:00.000 - 02:25:01.000] Gracias.
+[02:25:30.000 - 02:25:31.000] Gracias.
+[02:26:00.000 - 02:26:01.000] Gracias.
+[02:26:10.000 - 02:26:11.000] Gracias.
+[02:26:40.000 - 02:26:41.000] Gracias.
+[02:27:10.000 - 02:27:11.000] Gracias.
+[02:27:25.000 - 02:27:26.000] Gracias.
+[02:27:55.000 - 02:27:56.000] Gracias.
+[02:28:25.000 - 02:28:26.000] Gracias.
+[02:28:40.000 - 02:28:41.000] Gracias.
+[02:29:10.000 - 02:29:11.000] Gracias.
+[02:29:40.000 - 02:29:41.000] Gracias.
+[02:30:00.000 - 02:30:01.000] Gracias.
+[02:30:30.000 - 02:30:31.000] Gracias.
+[02:31:00.000 - 02:31:01.000] Gracias.
+
+SHA-256 del audio: dacc27c6dea0c3a1c656f9a39e5e1064997aeafdced024ba30ea3bee3014c54e

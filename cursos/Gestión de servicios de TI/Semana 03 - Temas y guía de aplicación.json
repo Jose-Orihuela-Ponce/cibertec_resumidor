@@ -1,0 +1,156 @@
+{
+  "version": 1,
+  "curso": "Gestión de servicios de TI",
+  "semana": 3,
+  "titulo": "Mesa de servicios, soporte y gestión de incidentes",
+  "sesion": {
+    "fecha": "2026-11-20",
+    "criterio_fecha": "El docente dice hoy viernes 20; noviembre de 2026 se establece por el contexto del curso y la fecha local del archivo. El año y mes no se pronuncian en ese pasaje."
+  },
+  "fuente": {
+    "transcripcion": "Semana 03 - Mesa de servicios, soporte y gestión de incidentes.txt",
+    "sha256_audio_original": "c4b24df0cc1dd42cce5b27fb7be54d068eab3022fc513b44e5c17864696b9746",
+    "duracion_segundos": 8597.0986875,
+    "fragmentos": 29,
+    "cobertura": "Revisados los 29 fragmentos completos, incluido inicio y cierre. Guía centrada en teoría; consultar TXT y estado para coordinación y evaluación."
+  },
+  "uso": {
+    "proposito": "Apuntes permanentes para consultar la clase y desarrollar futuras actividades.",
+    "criterio": "Usar con la consigna, rúbrica, materiales pertinentes y trabajos previos del mismo curso. Las aplicaciones son orientaciones de esta síntesis, no nuevas exigencias del docente.",
+    "atribucion": "Se resume lo explicado por el docente y las intervenciones de estudiantes. Casos empresariales, costos, empleo y opiniones sobre software no se verificaron externamente. Las precauciones son observaciones de revisión, no citas del profesor."
+  },
+  "idea_central": "La mesa de servicios conecta a los usuarios con TI y coordina la atención completa: registrar, diagnosticar, derivar, informar y seguir hasta el cierre. Una reparación técnica aislada no basta si el usuario pierde tiempo o no recibe comunicación.",
+  "temas": [
+    {
+      "id": "GSTI-S03-T01",
+      "tema": "Incidentes, problemas y comunicación al usuario",
+      "resumen": "Se analiza una interrupción y recurrencia de fallas en banca móvil y banca por internet. El docente relaciona la restauración, investigación de causas, monitoreo, comunicación y niveles de servicio.",
+      "enfoque_docente": "Evaluar impacto y prioridad y distinguir la recuperación inicial de la continuidad posterior. El comunicado debería orientar al usuario sobre canales afectados, alternativas y recuperación estimada.",
+      "ejemplos_clase": [
+        "Caso Banco de la Nación narrado por el docente, sin verificación externa de la causa ni del comunicado mostrado."
+      ],
+      "aplicacion": "Para un caso académico, separar servicio afectado, impacto, acciones de restauración, comunicación y análisis de causas; no deducir un ciberataque solo por la caída.",
+      "referencias_clase": [
+        "00:00:00-00:25:00"
+      ]
+    },
+    {
+      "id": "GSTI-S03-T02",
+      "tema": "Valor del servicio: utilidad, garantía y resultados",
+      "resumen": "La utilidad responde a para qué sirve el servicio; la garantía se relaciona con las condiciones esperadas de disponibilidad, continuidad y seguridad. Informar aporta orientación, pero el consumidor necesita poder continuar sus actividades.",
+      "enfoque_docente": "Medir el resultado para el usuario, además del trabajo técnico del proveedor.",
+      "ejemplos_clase": [
+        "La comunicación bancaria informa, pero no permite por sí misma realizar operaciones.",
+        "Una computadora reparada no representa una atención satisfactoria si la falta de coordinación hace perder tres horas de clase."
+      ],
+      "aplicacion": "Explicar tanto la solución técnica como el tiempo, la comunicación y el efecto en la actividad del usuario.",
+      "referencias_clase": [
+        "00:15:00-00:25:00",
+        "01:55:00-02:00:00"
+      ]
+    },
+    {
+      "id": "GSTI-S03-T03",
+      "tema": "Mesa de servicios y punto único de contacto, SPOC",
+      "resumen": "El Service Desk recibe incidentes y solicitudes, registra tickets, realiza atención inicial, deriva, da seguimiento, informa y comunica el resultado para confirmar el cierre.",
+      "enfoque_docente": "SPOC significa un punto de contacto organizado; puede integrar teléfono, correo, portal y chat. No equivale a un solo técnico o un único canal.",
+      "ejemplos_clase": [
+        "Un docente que no accede a Blackboard reporta a la mesa de servicios y consulta allí el avance, aunque intervengan redes o servidores."
+      ],
+      "aplicacion": "Diseñar un recorrido de atención con registro, responsables, comunicación y seguimiento coherentes.",
+      "referencias_clase": [
+        "00:25:00-00:40:00"
+      ]
+    },
+    {
+      "id": "GSTI-S03-T04",
+      "tema": "Niveles de soporte y escalamiento",
+      "resumen": "La clase presenta un primer nivel para soluciones frecuentes, otro más especializado y una escalada a especialistas o fabricante para casos complejos.",
+      "enfoque_docente": "Reconocer límites de capacidad y soporte contratado. Los niveles y su distribución dependen de la organización.",
+      "ejemplos_clase": [
+        "Configuración, conexión y tóner de una impresora frente a errores que requieren asistencia de la marca o de un proveedor autorizado."
+      ],
+      "aplicacion": "Identificar qué puede resolver cada equipo, cuándo escalar y quién mantiene informado al usuario.",
+      "referencias_clase": [
+        "00:40:00-01:00:00"
+      ]
+    },
+    {
+      "id": "GSTI-S03-T05",
+      "tema": "Modalidades de mesa de servicios",
+      "resumen": "Se presentan mesas locales, centralizadas, virtuales, con relevo entre zonas horarias o follow the sun, automatizadas e híbridas. Pueden combinarse.",
+      "enfoque_docente": "Elegir según usuarios, complejidad, cobertura, costos, riesgos y resultados esperados. El docente señala que no existe una modalidad superior para todos los casos.",
+      "ejemplos_clase": [
+        "Laboratorios con soporte presencial y plataformas académicas con atención remota.",
+        "Empresa de transporte con atención centralizada, diagnóstico remoto y desplazamiento a sedes cuando hace falta.",
+        "Portal autorizado para restablecer contraseñas."
+      ],
+      "aplicacion": "Justificar la combinación pertinente para el servicio y explicar cómo se coordinarán sus canales y equipos.",
+      "referencias_clase": [
+        "01:00:00-01:25:00",
+        "01:45:00-01:55:00"
+      ]
+    },
+    {
+      "id": "GSTI-S03-T06",
+      "tema": "Asistencia remota, tercerización y costos de soporte",
+      "resumen": "Se discuten herramientas de acceso remoto, soporte del fabricante, arrendamiento y contratación externa de mesas de servicios.",
+      "enfoque_docente": "Considerar el tipo de organización, costo, capacidad y cobertura. Las opiniones de clase sobre herramientas y precios son experiencias particulares.",
+      "ejemplos_clase": [
+        "Comparación oral entre TeamViewer y AnyDesk.",
+        "Equipos cuyo mantenimiento requiere al fabricante y cuyo costo dificulta su reparación."
+      ],
+      "aplicacion": "Comparar alternativas con el mismo alcance y revisar lo que realmente cubren los acuerdos, sin convertir los ejemplos en cotizaciones.",
+      "referencias_clase": [
+        "00:50:00-01:10:00"
+      ]
+    },
+    {
+      "id": "GSTI-S03-T07",
+      "tema": "Automatización, IA y criterio humano",
+      "resumen": "La automatización puede atender solicitudes frecuentes y apoyar el diagnóstico. La discusión identifica límites en incidentes que requieren intervención física, decisión y atención a la experiencia del usuario.",
+      "enfoque_docente": "La pregunta central es si una mesa automatizada podría reemplazar a personas en todos los incidentes; la discusión concluye que no se puede generalizar ese reemplazo.",
+      "ejemplos_clase": [
+        "Atención automatizada que transfiere a un agente especializado cuando llega a su límite."
+      ],
+      "aplicacion": "Precisar qué casos se automatizan, cómo se escalan las excepciones y quién responde por el resultado.",
+      "referencias_clase": [
+        "01:50:00-02:00:00"
+      ]
+    },
+    {
+      "id": "GSTI-S03-T08",
+      "tema": "Help Desk y Service Desk: enfoque y alcance",
+      "resumen": "El docente asocia Help Desk con asistencia técnica reactiva y Service Desk con un alcance más amplio de interacción, coordinación, comunicación y experiencia del usuario.",
+      "enfoque_docente": "La mesa de servicios no necesita resolver todo por sí misma: articula equipos y otras prácticas y sigue el caso hasta su resultado.",
+      "ejemplos_clase": [
+        "Restablecer conectividad de un estudiante frente a coordinar reportes y recuperación de la plataforma académica.",
+        "Cambio de memoria con registro y coordinación de la configuración del equipo."
+      ],
+      "aplicacion": "Describir funciones, responsabilidades e indicadores del caso; evitar reducir la mesa de servicios a reparación de equipos.",
+      "referencias_clase": [
+        "01:55:00-02:10:00"
+      ]
+    }
+  ],
+  "precauciones_de_la_fuente": [
+    "El transcriptor reconoce Service Desk como Service Deck, ServiceDex o similares; Help Desk presenta variantes. Esta guía normaliza la escritura sin alterar el TXT.",
+    "Hay un descanso anunciado de veinte minutos. El audio de 01:25:00 a 01:45:00 fue comprobado con FFmpeg: volumen medio y máximo de -91 dB, compatible con silencio digital. Las repeticiones Gracias en esos fragmentos son artefactos del reconocimiento y no contenido de clase.",
+    "Después de la despedida también aparecen repeticiones Gracias; no se extraen nuevos avisos de esas repeticiones.",
+    "El docente alterna referencias a ITIL 4 y a ITIL 5. Se conserva esa atribución; esta síntesis no verifica versiones ni sustituye el material vigente de la actividad.",
+    "La explicación vincula incidentes recurrentes con gestión de problemas; no utilizar el mero paso de días como regla automática para reclasificar registros.",
+    "La clase asocia Help Desk con nivel 1 y parte de Service Desk con nivel 2. Leerlo como organización ilustrativa, no como distribución obligatoria para toda empresa.",
+    "La explicación de follow the sun incluye ejemplos de soporte internacional; trabajar para otro país por sí solo no demuestra el relevo entre equipos que también se describió en la sesión.",
+    "El nombre de una herramienta adicional de acceso remoto compartida en el chat no se reconoce claramente. El TXT no conserva una URL verificable; no inventar el enlace.",
+    "No se conservó el contenido visual del examen ni de las diapositivas compartidas; revisar los archivos originales antes de desarrollar la evaluación."
+  ],
+  "ruta_para_aplicar": [
+    "Identificar servicio, usuarios y resultados necesarios.",
+    "Registrar incidente o solicitud, impacto y prioridad.",
+    "Definir punto de contacto, canales, responsables y escalamiento.",
+    "Justificar modalidad de atención y automatización según el contexto.",
+    "Informar avances y alternativas y coordinar con especialistas.",
+    "Comprobar recuperación y experiencia del usuario antes de cerrar."
+  ],
+  "fuentes_complementarias": []
+}

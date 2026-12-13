@@ -1,0 +1,43 @@
+{
+  "curso": "Lenguaje de ciencia de datos 2",
+  "semana": 5,
+  "fecha_clase": "No confirmada",
+  "fuente": "Transcripción automática de la semana 5",
+  "calidad": "Transcripción automática con errores en términos técnicos y repeticiones en silencios; la grabación no se ha escuchado íntegramente.",
+  "temas": [
+    {
+      "tema": "Proyecto aplicativo",
+      "clase": "Solución analítica sobre caso elegido: ingesta, limpieza y transformación, aplicación interactiva y despliegue; final en semana 7."
+    },
+    {
+      "tema": "Ingesta",
+      "clase": "Obtener datos de una o más fuentes; se mencionan API, web y archivos. El ejemplo de avance extrae información y la almacena en CSV."
+    },
+    {
+      "tema": "Aplicación de datos con Python",
+      "clase": "El docente muestra una aplicación de ventas con filtros, selección de categorías y regiones, indicadores, gráficos y descarga. El reconocimiento del nombre de la herramienta es impreciso; por contexto parece Streamlit, sujeto a verificación con el código de clase."
+    },
+    {
+      "tema": "Controles y dependencias",
+      "clase": "Inputs, sliders, filtros, gestión del entorno y bibliotecas para ejecutar la aplicación."
+    }
+  ],
+  "evaluacion_2": {
+    "producto": "Avance grupal: primera etapa de ingesta automatizada desde una fuente relacionada con el caso; código Python. El docente dice que no exige informe para el avance.",
+    "plazo": "Al cierre: jueves a medianoche; antes dijo jueves 10, 23:59. Fecha de clase y vigencia por confirmar en aula.",
+    "modalidad": "Grupos; menciona dos a cuatro integrantes y después pide grupos de cuatro. Coordinador consolida y presenta.",
+    "entrega": "Docente dice que creó una actividad de evaluación 2; verificar ubicación y reglas en el aula.",
+    "estado": "No confirmado"
+  },
+  "proyecto_final": {
+    "fecha": "Semana 7; fecha y hora por confirmar",
+    "entregables": "Informe digital, código fuente, datos procesados, evidencias de despliegue y PPT; presentación ejecutando código y mostrando resultados.",
+    "nota": "Despliegue local o nube pendiente de aclaración; profesor anticipa probablemente local."
+  },
+  "materiales": "El docente indica que el código de procesamiento está en semana 4 y el de la aplicación en semana 5.",
+  "pendientes": [
+    "Confirmar fecha real de clase y plazo vigente de evaluación 2.",
+    "Conseguir consigna, rúbrica y código del aula.",
+    "Confirmar grupo, envío y estado del proyecto."
+  ]
+}

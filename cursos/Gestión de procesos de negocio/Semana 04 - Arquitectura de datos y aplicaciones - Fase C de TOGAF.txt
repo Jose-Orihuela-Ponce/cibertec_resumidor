@@ -1,0 +1,1440 @@
+Class recordings.m4a
+Duración: 02:16:55.253
+Fragmentos: 28
+
+[00:00:00.000 - 00:00:01.000] Gracias.
+[00:00:30.000 - 00:00:31.000] Gracias.
+[00:01:00.000 - 00:01:01.000] Gracias.
+[00:01:10.000 - 00:01:11.000] Gracias.
+[00:01:40.000 - 00:02:09.020] Muy buenas noches, ¿cómo están?
+[00:02:09.020 - 00:02:15.580] Bienvenidos a todos a una nueva sesión del curso de gestión de proyectos.
+[00:02:16.280 - 00:02:17.680] Espero que todos estén bien.
+[00:02:18.200 - 00:02:19.820] Veo que somos 13 conectados.
+[00:02:20.320 - 00:02:20.880] Excelente.
+[00:02:21.820 - 00:02:22.660] Ok, muy bien.
+[00:02:23.280 - 00:02:35.080] El d de hoy iniciamos bueno la semana 4 Les hab compartido tambi en los anuncios los temas que veremos el d de hoy como tambi unos videos de referencia para que puedan profundizar en los diferentes temas
+[00:02:35.800 - 00:02:40.180] El tema que tenemos programado para el día de hoy es el tema 5, que es la arquitectura de datos,
+[00:02:40.640 - 00:02:45.340] y el tema 6, que es la arquitectura de aplicación, que está bastante enfocada en la siguiente fase,
+[00:02:45.340 - 00:02:47.680] que es la fase C del ADN.
+[00:02:48.520 - 00:02:52.880] Entonces, prácticamente estamos aperturando la unidad 2, ¿sí?
+[00:02:52.880 - 00:03:08.140] Para ello es importante mencionar el logro que necesitamos obtener de esta unidad porque cada unidad tiene un logro. Por lo tanto, lo que se espera es que ustedes puedan construir un plan de transformación digital viable, ¿no? Tiene que ser viable, ¿no?
+[00:03:08.140 - 00:03:13.700] Y a partir de la arquitectura empresarial que ustedes ya han definido en sus proyectos, ¿no?
+[00:03:13.700 - 00:03:18.120] Y que está bastante centrada en la creación de valor para el negocio, ¿no?
+[00:03:18.120 - 00:03:21.920] Que hemos mencionado mucho en las semanas anteriores.
+[00:03:22.200 - 00:03:25.660] Y también de acuerdo a las normas metodológicas, ¿no?
+[00:03:25.660 - 00:03:27.040] Hay una metodología por detrás.
+[00:03:27.700 - 00:03:32.180] Entonces, eso es lo que tendríamos que tener como logro para la unidad 2.
+[00:03:33.100 - 00:04:07.320] Entonces dicho eso cabe mencionar que ya les he podido compartir la retroalimentaci de la T1 Sus notas est en el portal ya est p en el portal del estudiante Es el portal que ustedes ven sus notas finales Las que realmente son las oficiales Y les hago aqu un recordatorio que las notas oficiales son la T1 la T2 y la evaluaci final Son tres notas Entonces esas notas son pr ustedes las van a ver en el portal del estudiante de manera individual
+[00:04:07.320 - 00:04:23.840] Entonces ya pueden verlas. Si en caso alguno de ustedes no tiene nota, me avisa. Como les digo, tenemos dos portales, ¿no? El portal que me estoy refiriendo es al portal del estudiante, no al Blackboard, ¿sí? Entonces en el portal del estudiante ya están las notas publicadas.
+[00:04:23.840 - 00:04:43.320] Y en el Blackboard, en realidad lo que nos ayuda es poder también tener las notas de las actividades, ¿no? Que prácticamente se le comunica al coordinador. Y el coordinador lo que tiene que hacer es compartir toda la retroalimentación y la nota obtenida al grupo, ¿sí? Es por eso que tiene el rol de coordinador.
+[00:04:44.220 - 00:04:50.920] Ok, entonces, dicho eso, cualquier estudiante que no tenga nota me avisa.
+[00:04:51.620 - 00:04:55.200] Puede ser que por el apuro de subir las notas se me haya pasado alguna nota,
+[00:04:55.380 - 00:05:00.000] pero si no es así, todos deberían tener una nota ya registrada.
+[00:05:00.000 - 00:05:29.980] En estos momentos.
+[00:05:30.000 - 00:05:37.020] de una empresa y prácticamente han preparado su proyecto para esta primera fase preliminar y la
+[00:05:37.020 - 00:05:44.240] fase a que son prácticamente las fases iniciales y la semana pasada recuerdan que dibujaron también
+[00:05:44.240 - 00:05:53.620] el proceso tal como funciona y es más fue parte de la actividad 3 entonces con ello pudieron obtener
+[00:05:53.620 - 00:05:59.780] o dibujar y tener claridad sobre el flujo así no el flujo actual sus casos de uso su mapa de
+[00:05:59.780 - 00:06:06.560] procesos y su primera matriz de brechas entonces van avanzando bastante bien necesitamos seguir
+[00:06:06.560 - 00:06:22.440] con ese mismo esa misma profundidad esa misma responsabilidad y compromiso que vienen tanto reflejando en todas sus actividades Igualmente con respecto a la actividad 3 ya les he podido compartir tambi la retroalimentaci
+[00:06:22.560 - 00:06:28.940] el nivel es muy bueno, los flujos que me han podido compartir definitivamente me muestran
+[00:06:28.940 - 00:06:33.740] la gran honestidad que tiene cada uno de los grupos en poder ver qué cosas se tienen que ajustar,
+[00:06:34.040 - 00:06:35.720] ver reprocesos, ¿no?
+[00:06:35.760 - 00:06:37.780] Que es exactamente lo que buscamos, ¿no?
+[00:06:37.840 - 00:06:38.720] Desde el proyecto.
+[00:06:38.720 - 00:06:56.680] Entonces, aquí les dejo 4 recomendaciones generales ya para todos, en realidad, que les van a servir mucho desde hoy, ¿no? Entonces, la primera, ¿no? Recordemos siempre que todo flujo VPN necesita su evento de inicio y su evento final.
+[00:06:56.680 - 00:07:14.720] Al menos una decisión, ¿sí? Debe tener una decisión porque en realidad ningún proceso es de forma lineal, ¿no? O sea, recta, quiero decir. La segunda recomendación es que cada actividad va en el carril de quien la ejecuta, ¿sí?
+[00:07:14.720 - 00:07:24.560] y todo actor que aparece en su tabla debe de aparecer en el flujo o en los casos de uso si no
+[00:07:24.560 - 00:07:41.760] participa explique el porqu siempre la tercera recomendaci en la matriz de brechas si las filas son las que son las que pr existen hoy no y las columnas son los componentes del tubi
+[00:07:42.900 - 00:07:52.820] y en cada cada celda va una sola acción cuál es esta acción eliminar implementar mejorar o
+[00:07:52.820 - 00:08:02.040] mantener también, ¿no? Y la cuarta recomendación, lo que describen en el párrafo ASIS de brechas,
+[00:08:02.860 - 00:08:09.800] debe poder prácticamente ubicarse en el diagrama, ¿no? De manera sencilla. Eso es importante. Hay
+[00:08:09.800 - 00:08:14.700] algunos grupos que les he dado una recomendación más detallada aún, pero rescato estas cuatro
+[00:08:14.700 - 00:08:20.240] recomendaciones porque prácticamente fluctúan en todos los proyectos, ¿ok? Y algo importante
+[00:08:20.240 - 00:08:20.780] también
+[00:08:20.780 - 00:08:24.180] que al entregar
+[00:08:24.180 - 00:08:26.060] el documento prácticamente completo, que
+[00:08:26.060 - 00:08:28.020] prácticamente ya es la evaluación final, todavía
+[00:08:28.020 - 00:08:30.300] tenemos una entrega parcial, que es la T2,
+[00:08:30.960 - 00:08:31.080] ¿no?
+[00:08:32.480 - 00:08:34.160] De alguna u otra manera, incorporen
+[00:08:34.160 - 00:08:36.120] todas las observaciones que
+[00:08:36.120 - 00:08:38.520] les puedo brindar en cada retroalimentación,
+[00:08:38.600 - 00:08:50.780] Y si hay alguna que no va comenten el porqu tambi Porque ustedes son libres de poder elegir qu es lo mejor que se adapta para su proyecto Entonces este documento que voy a ver en la T2
+[00:08:50.920 - 00:08:53.060] que prácticamente viene a ser la próxima semana, ¿no?
+[00:08:53.060 - 00:08:55.060] Estamos en la semana 4, sí, pues,
+[00:08:55.120 - 00:08:56.540] la próxima semana tenemos la T2.
+[00:08:57.040 - 00:08:58.420] Es el siguiente avance, ¿no?
+[00:08:58.500 - 00:08:59.860] Del proyecto, ¿OK?
+[00:09:00.360 - 00:09:02.100] Recuerden la rúbrica que les compartí.
+[00:09:02.100 - 00:09:07.540] Ahí les especifica prácticamente los temas que van a formar
+[00:09:07.540 - 00:09:09.020] parte de la T2, ¿no?
+[00:09:09.060 - 00:09:12.060] Que son los temas que estamos viendo la semana pasada y esta,
+[00:09:12.400 - 00:09:12.560] ¿no?
+[00:09:13.040 - 00:09:14.800] Y las actividades, más que todo, ¿no?
+[00:09:14.840 - 00:09:18.580] Que prácticamente cada actividad es el input para poder seguir
+[00:09:18.580 - 00:09:20.260] armando rompecabezas de su proyecto.
+[00:09:21.160 - 00:09:21.420] ¿OK?
+[00:09:21.960 - 00:09:22.320] Muy bien.
+[00:09:23.100 - 00:09:28.460] Entonces, hasta aquí hemos hecho un recorrido de las
+[00:09:28.460 - 00:09:30.280] evaluaciones que hemos tenido la semana pasada.
+[00:09:31.460 - 00:09:35.180] Hoy, hoy prácticamente nos vamos a centrar en recorrer la fase C,
+[00:09:35.760 - 00:09:35.960] ¿sí?
+[00:09:35.960 - 00:09:44.780] La fase C del ADM, que aquí vamos a profundizar en la arquitectura de sistemas de información, que según Tohaf tiene dos partes.
+[00:09:45.540 - 00:09:58.500] La arquitectura de datos, que es el tema 5, que prácticamente es el cierre de la unidad 1, y la arquitectura de aplicación, que es el tema 6, la cual abre la unidad 2, ¿sí?
+[00:09:58.500 - 00:09:59.120] ¿Sí?
+[00:10:00.000 - 00:10:04.580] Y les adelanto en este punto que, bueno,
+[00:10:04.600 - 00:10:07.240] ya tenemos publicada también la actividad número 4 de la semana
+[00:10:07.240 - 00:10:11.880] 4 dentro del tema 6, ¿sí?
+[00:10:12.040 - 00:10:15.160] Dentro de la unidad 2 está la actividad que seguramente ya la
+[00:10:15.160 - 00:10:16.860] pueden ver y descargar.
+[00:10:17.360 - 00:10:20.740] Aquí también lo tienen subido en la sesión para que puedan
+[00:10:20.740 - 00:10:23.600] también descargar, si en caso no lo ubican en el blackboard, ¿no?
+[00:10:23.600 - 00:10:29.160] Pero está dentro de la unidad 2, debajo del tema 6, ¿sí?
+[00:10:30.000 - 00:10:36.580] Muy bien, dicho eso, clase, vamos a empezar con los temas que tenemos para el día de hoy.
+[00:10:38.300 - 00:10:42.240] Bien, quiero iniciar haciéndoles una pregunta, ¿no?
+[00:10:42.320 - 00:10:45.080] Siempre partiendo de la parte del análisis, ¿no?
+[00:10:45.080 - 00:10:49.060] Porque veo que cada uno de los grupos va a profundizar en el análisis y eso está excelente.
+[00:10:49.660 - 00:10:54.000] Porque siempre cuando ya están en la cancha, o sea, ya elaborando,
+[00:10:54.520 - 00:10:58.320] lo que va a primar y los va a diferenciar siempre es de la profundidad del análisis
+[00:10:58.320 - 00:11:04.720] que tenga cada uno de ustedes, ¿no? En la labor, en el rol y el cual desempeñen, ¿no?
+[00:11:05.040 - 00:11:21.980] Y eso trata mucho mis sesiones mis clases de que profundicen y vayan mejorando el nivel de an Porque eso pr se aprende en la cancha Normalmente no lo ejecutamos en una sesi pero la idea es que estas sesiones conmigo sean bastante pr
+[00:11:22.360 - 00:11:25.760] Y que ustedes ya puedan ir bastante preparados, ¿no?
+[00:11:25.980 - 00:11:30.460] A un trabajo que donde ya puedan ustedes tener el nivel de análisis
+[00:11:30.460 - 00:11:32.640] como lo requiere la empresa, ¿no?
+[00:11:32.840 - 00:11:34.700] Entonces eso es bastante importante y valioso.
+[00:11:35.520 - 00:11:37.880] Dicho eso, empezamos la clase con una pregunta.
+[00:11:37.880 - 00:11:44.400] Seguramente muchos de ustedes están dentro de la carrera, ¿no?
+[00:11:44.560 - 00:11:46.260] La carrera de datos, de sistemas.
+[00:11:47.680 - 00:11:49.920] Y que les pregunto, ¿no?
+[00:11:49.980 - 00:11:52.120] Si tuvieran que elegir, ¿no?
+[00:11:52.460 - 00:11:56.000] A ver si les dan esa oportunidad de elegir,
+[00:11:56.720 - 00:11:58.860] ¿qué es lo más valioso para una empresa?
+[00:11:59.640 - 00:12:02.200] ¿Sus aplicaciones o sus datos?
+[00:12:03.000 - 00:12:04.420] Si les hacen esa pregunta, por ejemplo,
+[00:12:04.480 - 00:12:05.880] en una entrevista de trabajo, ¿no?
+[00:12:05.880 - 00:12:07.560] ¿Qué creen ustedes?
+[00:12:07.880 - 00:12:09.380] ¿Qué elegirían?
+[00:12:09.380 - 00:12:13.240] La pregunta es, ¿qué es más valioso para una empresa?
+[00:12:13.520 - 00:12:15.180] ¿Sus aplicaciones o sus datos?
+[00:12:16.060 - 00:12:17.520] Los leo por aquí en el chat.
+[00:12:19.440 - 00:12:20.760] Nos dice Brian los datos.
+[00:12:21.280 - 00:12:21.720] Muy bien.
+[00:12:24.780 - 00:12:33.600] Alimas nos dice alguna respuesta Ac nos dice Iv su informaci OK muy bien o datos
+[00:12:35.040 - 00:12:36.340] Ambos nos dice, Joana.
+[00:12:36.740 - 00:12:37.000] OK.
+[00:12:37.680 - 00:12:38.640] Carlos, los datos.
+[00:12:39.700 - 00:12:40.500] Muy bien.
+[00:12:40.920 - 00:12:43.860] Entonces, cada uno tiene respuestas diversas,
+[00:12:43.900 - 00:12:45.120] lo cual también es correcto, ¿no?
+[00:12:45.120 - 00:12:48.640] Pero importante, importante clase,
+[00:12:49.200 - 00:12:54.700] saber que los datos, los datos suelen ser más valiosos.
+[00:12:55.000 - 00:12:57.860] y más duraderos, ¿sí?
+[00:12:58.160 - 00:13:00.520] Porque son datos de los clientes.
+[00:13:01.560 - 00:13:04.980] En cambio, las aplicaciones pueden cambiar, ¿no?
+[00:13:05.060 - 00:13:08.320] Es como que el DNI definitivamente es un dato.
+[00:13:08.580 - 00:13:09.740] No lo podemos cambiar, ¿verdad?
+[00:13:11.080 - 00:13:13.860] Por eso es súper valioso saber cuál es el DNI,
+[00:13:14.100 - 00:13:15.460] que prácticamente es la clave, la llave,
+[00:13:16.120 - 00:13:17.740] y es duradero en el tiempo.
+[00:13:18.500 - 00:13:21.040] Y las aplicaciones, como les decía, pueden cambiar.
+[00:13:21.620 - 00:13:22.720] Es más, pueden evolucionar.
+[00:13:22.720 - 00:13:25.060] se pueden descartar también.
+[00:13:25.720 - 00:13:30.120] Se pueden reemplazar o comprar nuevos a un nuevo proveedor en
+[00:13:30.120 - 00:13:31.140] los siguientes meses, ¿no?
+[00:13:31.380 - 00:13:31.820] ¿Por qué?
+[00:13:31.880 - 00:13:35.180] Porque las tecnologías evolucionan, ¿no?
+[00:13:35.700 - 00:13:49.200] Entonces los datos acumulados durante a sobre clientes sus ventas productos que tengan los clientes sus operaciones no se pueden comprar en ning lado
+[00:13:50.380 - 00:13:54.320] Por eso, en el material que tienen ustedes en el Blackboard,
+[00:13:54.420 - 00:13:54.560] ¿no?
+[00:13:54.560 - 00:13:57.760] Del curso, nos dice desde la semana 1, ¿no?
+[00:13:57.760 - 00:14:02.200] Que la información es el mayor activo de la empresa,
+[00:14:02.420 - 00:14:04.480] como también nos decía aquí Iván, ¿no?
+[00:14:04.480 - 00:14:05.060] La información.
+[00:14:06.480 - 00:14:07.700] Es correcto, ¿no?
+[00:14:07.700 - 00:14:14.660] Pero, ojo, los datos son aplicaciones, ¿no?
+[00:14:14.700 - 00:14:17.860] Que prácticamente los captura, ¿sí?
+[00:14:18.520 - 00:14:20.620] O en todo caso, mejor para ser más claro,
+[00:14:20.740 - 00:14:23.820] los datos sin aplicaciones, ¿no?
+[00:14:25.240 - 00:14:29.020] No podrían ser capturados, ¿no?
+[00:14:29.140 - 00:14:33.260] Entonces, tiene que haber, son algo que se complementa, ¿no?
+[00:14:33.640 - 00:14:35.640] Igual cuando tengamos una aplicación,
+[00:14:35.640 - 00:14:38.720] va a tener que estar por detrás, ¿no?
+[00:14:38.980 - 00:14:40.040] Consumida por datos.
+[00:14:41.300 - 00:14:44.600] Por ejemplo, la vista 360 de un cliente, ¿no?
+[00:14:44.640 - 00:14:46.880] Necesito saber, para poderle vender algún producto a un
+[00:14:46.880 - 00:14:49.020] cliente, necesito saber cuál es su DNI,
+[00:14:49.140 - 00:14:50.460] cuántos productos tiene, ¿no?
+[00:14:50.540 - 00:14:54.040] Todos esos datos que tiene que pintarme la aplicación.
+[00:14:54.520 - 00:14:58.860] Entonces, se complementan para que finalmente la aplicación
+[00:14:58.860 - 00:14:59.460] tenga valor.
+[00:15:00.000 - 00:15:17.700] ¿OK? Entonces, eso es bastante importante, poder tener esa diferenciación. Y por eso Tobaf, ¿no? Trabaja ambos en la misma fase. Y en ese orden, ¿no? Primero los datos, después las aplicaciones. ¿OK?
+[00:15:17.700 - 00:15:22.020] Bien, entonces, vamos a empezar con el tema 5.
+[00:15:22.440 - 00:15:24.660] Vamos a proyectar la infografía.
+[00:15:25.880 - 00:15:26.720] Un segundito.
+[00:15:28.300 - 00:15:30.540] A ver, vamos al tema 5.
+[00:15:33.000 - 00:15:33.740] Ya está.
+[00:15:35.640 - 00:15:36.400] Muy bien.
+[00:15:39.320 - 00:15:40.760] Este es el tema 5.
+[00:15:41.200 - 00:15:41.900] Listo, así.
+[00:15:43.160 - 00:15:43.860] Arquitectura de datos.
+[00:15:43.860 - 00:15:45.780] Vamos a empezar primero por arquitectura de datos.
+[00:15:46.560 - 00:15:47.080] Bien.
+[00:15:47.700 - 00:15:57.220] ¿Qué es, no? ¿Qué es prácticamente la arquitectura de datos, no? Y a nivel conceptual, ¿no? Siempre empezamos unos minutos con lo conceptual para luego ir a los casos prácticos.
+[00:15:58.320 - 00:16:08.380] Entonces, a ver, la arquitectura de datos, ¿no? Se define como un modelo, modelo de políticas, reglas, estándares, ¿no?
+[00:16:08.380 - 00:16:19.760] Que nos indican de qu manera podemos almacenar organizar e integrar los datos Que pr recoge la compa
+[00:16:20.760 - 00:16:25.180] Y con el objetivo de que sean bastante aprovechables,
+[00:16:25.260 - 00:16:30.000] o sea, que se puedan utilizar para beneficio de la empresa, ¿no?
+[00:16:30.020 - 00:16:35.600] Para sus campañas, para poder brindarles algún mensaje personalizado a los clientes, ¿no?
+[00:16:35.600 - 00:16:39.980] Para, de alguna u otra manera, incrementar sus indicadores, ¿no?
+[00:16:40.000 - 00:16:42.000] Ya sea de venta o de satisfacción al cliente.
+[00:16:44.660 - 00:16:55.320] Entonces, y claro, hay que darle este punto de agregar en esta era del big data, ¿no?
+[00:16:55.540 - 00:16:58.480] Hay un adicional, un valor agregado, ¿no?
+[00:16:59.060 - 00:17:02.300] Y también hay que tener en cuenta lo que es la ciencia de datos.
+[00:17:02.560 - 00:17:08.020] Entonces, la arquitectura se vuelve fundamental en ese punto, ¿sí?
+[00:17:08.500 - 00:17:10.080] ¿Y por qué es tan importante?
+[00:17:10.800 - 00:17:15.700] Porque los datos mal diseñados son el origen prácticamente
+[00:17:15.700 - 00:17:19.180] silencioso de muchos problemas de negocio.
+[00:17:19.640 - 00:17:20.460] ¿Qué quiero decir?
+[00:17:21.160 - 00:17:51.580] Clientes duplicados reportes que no cuadran Y lo peor de todo Decisiones tomadas con cifras distintas en cada Es cr para qu nos sirve no Para que los datos se registren una sola vez Con calidad que se pueda que se sepa qui es el due y que lleguen a quien lo necesita de manera correcta
+[00:17:51.580 - 00:18:14.520] Y esto cómo se aplica en la realidad. Según el manual, ¿no? Que se hace en el Blackboard, en esta fase se determina la situación actual de los datos, se desarrolla, ¿no? La arquitectura destino considerando su gestión, migración y gobierno, ¿no? Y los roles también, como las competencias que se requieran, ¿no?
+[00:18:14.520 - 00:18:17.660] Entonces, se realiza el análisis de brechas, ¿sí?
+[00:18:17.900 - 00:18:22.800] Se definen componentes también para la hoja de ruta y se
+[00:18:22.800 - 00:18:27.220] organiza el repositorio de arquitectura, ¿sí?
+[00:18:27.720 - 00:18:31.960] En otras palabras, la misma lógica de la fase B,
+[00:18:32.680 - 00:18:37.220] pero aplicada a los datos en simple, ¿sí?
+[00:18:37.580 - 00:18:54.100] Entonces muchas empresas ya tienen lineamientos para poder mantener la calidad de los datos cuando se va a construir una nueva plataforma o cuando van a comprar no se va a comprar un nuevo que sea un nuevo vendor alguna
+[00:18:54.100 - 00:19:02.680] solución sí entonces en el manual también nos dice que se diseña la arquitectura de datos a
+[00:19:02.680 - 00:19:08.580] a nivel conceptual, basándose en procesos y operaciones del negocio, ¿no?
+[00:19:08.580 - 00:19:15.780] Porque los procesos deberían estar bastante impulsados por entidades de datos,
+[00:19:16.400 - 00:19:19.500] flujo de datos, reglas, ¿no?
+[00:19:19.580 - 00:19:23.020] Y aplicadas justamente a los datos.
+[00:19:23.300 - 00:19:29.480] Entonces, por eso, un arquitecto de datos necesita conocer profundamente
+[00:19:29.480 - 00:19:39.600] al negocio y al sector esa es la razón principal no puede ser de manera aislada no tiene que
+[00:19:40.780 - 00:19:47.280] tienen que estar bastante de la mano en ese en ese momento no con el negocio siempre
+[00:19:48.720 - 00:19:52.860] para poder como digo nuevamente este pintar claramente cuál va a ser esta arquitectura
+[00:19:52.860 - 00:20:00.000] conceptual bien entonces en este en este nivel
+[00:20:00.000 - 00:20:02.540] se planifican 8 áreas.
+[00:20:04.580 - 00:20:10.740] Estas 8 áreas las vamos a explicar con el caso de Gynfit,
+[00:20:10.840 - 00:20:13.060] porque todo el material multimedia nos habla de este caso,
+[00:20:13.580 - 00:20:16.280] para que se pueda entender cómo se aplica.
+[00:20:16.860 - 00:20:22.600] Entonces, en este caso de Gynfit, las entidades de datos centrales,
+[00:20:24.600 - 00:20:28.600] como clientes, productos y ventas,
+[00:20:28.600 - 00:20:46.220] ventas, ¿sí? Eso lo llamamos entidades de datos centrales. En GINFIT serían afiliados, ¿sí? Serían afiliados el plan o membresía, la sede, ¿no? El pago o la inscripción, ¿no? Sería el símil.
+[00:20:46.220 - 00:21:05.800] Los datos de salida que se necesitan, por ejemplo, el reporte de inscritos por sede, ¿no? Los datos de origen que se recopilarían, ¿no? Y transformarían, se van a transformar definitivamente para poder producir esas salidas, ¿no?
+[00:21:06.640 - 00:21:25.500] Como la ficha de registro y los comprobantes Ser ya lo de salida Entonces la propiedad de cada entidad y c se consume y distribuye Por ejemplo el due de datos del afiliado es el de atenci al cliente
+[00:21:26.760 - 00:21:33.500] Entonces, las políticas de seguridad de cada entidad que en el Perú debe representar,
+[00:21:34.160 - 00:21:37.940] y eso está bajo una ley de protección de datos, que es la 29.733,
+[00:21:37.940 - 00:21:42.980] Más aún si el gimnasio registra datos de salud, ¿no?
+[00:21:43.200 - 00:21:44.960] Que son datos sensibles.
+[00:21:45.340 - 00:21:47.420] Entonces, tiene que estar bajo sobre esta ley, ¿no?
+[00:21:47.860 - 00:21:52.240] Entonces, es importante que se sepa que existe una ley de protección de datos, ¿no?
+[00:21:52.780 - 00:21:57.020] Entonces, las relaciones entre entidades, ¿no?
+[00:21:57.080 - 00:22:01.640] Como la integridad referencial y las reglas de negocio, ¿no?
+[00:22:01.720 - 00:22:02.500] Es importante.
+[00:22:02.500 - 00:22:38.020] Por ejemplo que no pueda existir una inscripci sin un afiliado y un plan l La clasificaci est tambi se tiene que hacer para que los datos puedan tener esa homogeneidad Y los est de calidad definitivamente de los datos y la operaci De acuerdo a los niveles de servicio tambi tienen que ser bastante alineados al de operaci entonces todo lo que les acabo de decir esto significa que el nivel conceptual todav no
+[00:22:38.020 - 00:22:46.960] habla de tablas ni de base de datos no está habla específicamente del negocio expresado en datos es
+[00:22:46.960 - 00:22:54.640] un nivel que un gerente debería poder entender no a ese no debemos entrar a la profundidad técnica
+[00:22:54.640 - 00:22:58.040] Si no estamos hablando del mismo lenguaje que negocio.
+[00:22:58.920 - 00:23:07.780] Ahora, dicho esto, que es bastante teórico, vamos a entrar a los casos para que vean cómo se da en la vida real.
+[00:23:08.720 - 00:23:21.360] Por ejemplo, no sé si han escuchado, es como una tienda de artefactos que es Target, que es un caso global en Canadá.
+[00:23:21.360 - 00:23:23.540] Bueno, Target está en varios países, ¿no?
+[00:23:23.640 - 00:23:28.240] Es como que una tienda de electrodomésticos y varias cosas más para la casa, ¿no?
+[00:23:28.900 - 00:23:35.000] Este caso de Target Canadá y los datos que nadie validó, ¿no?
+[00:23:35.080 - 00:23:36.140] Prácticamente ese es el caso.
+[00:23:36.940 - 00:23:52.740] Y para darles contexto aqu que este caso Se menciona hoy porque vemos pr el detalle que es m como una cita
+[00:23:53.160 - 00:23:57.580] Aquí quiero decir, a ver, al abrir sus tiendas, o qué pasó, mejor dicho,
+[00:23:58.040 - 00:24:06.460] al abrir sus tiendas, el maestro de productos se cargó bastante con deprisa,
+[00:24:06.460 - 00:24:11.500] Se han hecho las cosas rápido y con muchos errores por detrás, ¿no?
+[00:24:11.740 - 00:24:14.400] Y errores con dimensiones importantes, ¿no?
+[00:24:14.900 - 00:24:17.760] Unidades por caja y códigos, ¿no?
+[00:24:17.760 - 00:24:19.980] Que también de alguna manera fueron impactados.
+[00:24:20.100 - 00:24:24.020] Entonces, el sistema de reposición, ¿sí?
+[00:24:24.100 - 00:24:26.840] Tomaba decisiones con esos datos.
+[00:24:26.840 - 00:24:30.540] Y por eso los anaqueles, ¿no?
+[00:24:30.980 - 00:24:34.940] Quedaban vacíos mientras los almacenes estaban llenos.
+[00:24:35.900 - 00:24:40.160] O sea, ¿cómo podía no abastecer, no tener stock en las tiendas?
+[00:24:40.680 - 00:24:43.180] Sin embargo, todos los almacenes estaban full, ¿no?
+[00:24:43.180 - 00:24:43.860] Estaban llenos.
+[00:24:44.600 - 00:24:47.520] Entonces, miren, una política de datos,
+[00:24:47.520 - 00:24:50.340] o bueno, la política de calidad de datos, ¿no?
+[00:24:50.860 - 00:24:54.260] Con un dueño claro, ¿no?
+[00:24:54.500 - 00:24:59.000] Y validaciones, tienen que haber validaciones antes de la carga,
+[00:24:59.420 - 00:25:00.000] ¿no?
+[00:25:00.000 - 00:25:03.880] es exactamente lo que el nivel conceptual pide definir.
+[00:25:05.580 - 00:25:05.760] ¿Sí?
+[00:25:06.400 - 00:25:08.560] Entonces, la empresa definitivamente,
+[00:25:08.760 - 00:25:09.540] ¿cuál fue el impacto aquí?
+[00:25:09.640 - 00:25:12.020] Es que pagó en millones, ¿no?
+[00:25:12.080 - 00:25:15.860] O sea, millones de, acabó una pérdida, ¿no?
+[00:25:17.020 - 00:25:21.280] Prácticamente, esta empresa casi desaparece, ¿no?
+[00:25:21.860 - 00:25:26.520] Justamente por no tener estas políticas de datos claras, ¿no?
+[00:25:26.520 - 00:25:29.960] Y tener bastante claro quién es el dueño responsable, ¿no?
+[00:25:30.000 - 00:25:32.220] de poder tomar estas decisiones.
+[00:25:32.980 - 00:25:38.540] Es como que tengas toda la producción en los almacenes sin salida.
+[00:25:40.720 - 00:25:44.160] Entonces hay que diseñar correctamente todo ese proceso.
+[00:25:44.580 - 00:25:45.660] Y es un caso real, ¿no?
+[00:25:46.140 - 00:25:49.520] Otro caso, por ejemplo, en Perú, la Reniet, ¿no?
+[00:25:49.920 - 00:25:53.600] Como fuente de verdad de la identidad.
+[00:25:53.960 - 00:25:56.580] Vamos a ver con este caso que ya es más relacionado a nuestro país.
+[00:25:56.580 - 00:26:03.980] en el Perú, bueno, muchas empresas validan la identidad de sus clientes contra la información
+[00:26:03.980 - 00:26:20.620] de la remia Es as Desde la arquitectura de datos Esto significa que una decisi conceptual Que pr me refiero a la entidad persona Tiene una fuente de verdad
+[00:26:20.620 - 00:26:23.580] externa por ciertos
+[00:26:23.580 - 00:26:24.860] atributos, ¿no?
+[00:26:24.940 - 00:26:27.020] Como nombre, fecha
+[00:26:27.020 - 00:26:28.880] de nacimiento, y la
+[00:26:28.880 - 00:26:31.220] empresa no debería
+[00:26:31.220 - 00:26:32.900] permitir que esos
+[00:26:32.900 - 00:26:34.820] datos se escriban
+[00:26:34.820 - 00:26:37.120] a mano, ¿no? De forma distinta.
+[00:26:38.380 - 00:26:39.800] Cuando un banco
+[00:26:39.800 - 00:26:43.580] o una aseguradora toma una decisión, o sea, toma esa decisión,
+[00:26:44.280 - 00:26:48.440] prácticamente elimina de raíz los errores de nombres mal escritos, ¿no?
+[00:26:48.620 - 00:26:50.200] Y los clientes duplicados.
+[00:26:51.280 - 00:26:56.220] Entonces, es importante que las empresas se conecten, ¿no?
+[00:26:56.220 - 00:27:01.340] De una manera segura a estos sistemas de la arnía.
+[00:27:01.380 - 00:27:02.400] Aunque sabemos, ¿no?
+[00:27:02.400 - 00:27:05.900] Muy bien que a veces tienen muchas vulnerabilidades, ¿no?
+[00:27:05.920 - 00:27:07.120] Ese es el riesgo también.
+[00:27:07.120 - 00:27:09.980] pero es la manera de cómo poder
+[00:27:09.980 - 00:27:11.660] resolver el tener la información
+[00:27:11.660 - 00:27:12.960] correcta, ¿no?
+[00:27:13.500 - 00:27:15.840] Este caso de la Reniet
+[00:27:15.840 - 00:27:17.780] es bastante sonado
+[00:27:17.780 - 00:27:19.920] porque justamente las
+[00:27:19.920 - 00:27:21.780] empresas al ver que
+[00:27:21.780 - 00:27:23.660] al conectarse a un sistema
+[00:27:23.660 - 00:27:35.720] p y no tener un retorno de informaci o ten un performance bastante bajo O sea nunca cargaba pues prefer ir por el tema
+[00:27:35.720 - 00:27:37.680] de manejarlo a mano, ¿no?
+[00:27:38.160 - 00:27:40.480] O ver los datos y descargarlos a mano.
+[00:27:41.060 - 00:27:44.200] Lo cual, como les decía, producía errores, ¿no?
+[00:27:44.240 - 00:27:45.980] ¿Y cuáles son los errores comunes?
+[00:27:45.980 - 00:27:50.000] Los nombres no son correctos, clientes duplicados
+[00:27:50.000 - 00:27:51.700] y otros errores más, ¿no?
+[00:27:51.700 - 00:28:01.580] Entonces, es por esa razón que es importante tener claridad de qué importante es la arquitectura de datos, tenerla súper clara, ¿no?
+[00:28:01.760 - 00:28:11.460] Con estas ocho fases que acabamos de mencionar también, que prácticamente se representan en estos casos que les estoy comentando, ¿no?
+[00:28:11.460 - 00:28:15.360] Que son casos que han vivido estas empresas, ¿no?
+[00:28:15.640 - 00:28:18.580] Igual también está el caso global de Netflix, ¿no?
+[00:28:18.620 - 00:28:20.940] Y los datos como centro del negocio, ¿no?
+[00:28:20.940 - 00:28:24.040] Saben que Netflix trabaja con los datos del cliente.
+[00:28:24.540 - 00:28:27.520] Entonces, Netflix suele explicar,
+[00:28:29.660 - 00:28:30.780] o claro, en este caso,
+[00:28:31.600 - 00:28:35.920] brinda una gran parte de toda su información
+[00:28:35.920 - 00:28:37.540] mediante los usuarios, ¿no?
+[00:28:38.240 - 00:28:50.400] Que de alguna u otra manera llegan por recomendaciones bajo su algoritmo Porque todas las campa que utiliza Netflix es en base a algoritmos y de alguna u otra manera llegan
+[00:28:50.400 - 00:28:52.040] de manera personalizada, ¿no?
+[00:28:52.520 - 00:28:53.040] Entonces,
+[00:28:53.400 - 00:28:56.140] para que esto funcione,
+[00:28:56.380 - 00:28:58.240] ¿no? Cada reproducción
+[00:28:58.240 - 00:29:00.380] de campaña, ya sea
+[00:29:00.380 - 00:29:01.000] pausa,
+[00:29:01.000 - 00:29:03.220] que generan
+[00:29:03.220 - 00:29:04.800] los usuarios cuando interactúan con
+[00:29:04.800 - 00:29:07.440] la plataforma, sus búsquedas
+[00:29:07.440 - 00:29:09.000] o el abandono también, ¿no?
+[00:29:09.000 - 00:29:11.060] Es un dato que se captura, ¿no?
+[00:29:11.120 - 00:29:12.000] Netflix lo captura.
+[00:29:12.840 - 00:29:16.040] Y se clasifica y se relaciona con el perfil del usuario, ¿no?
+[00:29:16.460 - 00:29:18.100] Y con el catálogo, ¿no?
+[00:29:18.100 - 00:29:22.580] Entonces, su arquitectura de datos define qué se registra,
+[00:29:23.480 - 00:29:28.060] dónde, en qué calidad y quién puede usar.
+[00:29:28.660 - 00:29:30.280] Esa es la definición de su arquitectura.
+[00:29:31.140 - 00:29:34.860] Entonces, para Netflix, los datos no son un subproducto del
+[00:29:34.860 - 00:29:35.400] negocio.
+[00:29:36.480 - 00:29:38.180] Son es un negocio propio, ¿no?
+[00:29:38.520 - 00:29:44.320] O sea, es prácticamente el negocio de Netflix basado en los datos del cliente.
+[00:29:44.440 - 00:29:44.600] ¿Sí?
+[00:29:46.700 - 00:29:58.200] Entonces, adaptándolo o prácticamente recomendan algunas recomendaciones en base a los proyectos que ustedes ya van desarrollando.
+[00:29:58.200 - 00:30:00.000] Por ejemplo.
+[00:30:00.000 - 00:30:24.120] Por ejemplo, en el proyecto de la Agrícola San Ricardo, ¿no? Las entidades centrales serían los fundos. Son ideas, ¿ah? A ver, serían los fundos, los lotes, las aplicaciones fitosanitarias, ¿no? Por ejemplo. También pueden considerar la cosecha, el control de calidad, ¿no? El reclamo que mencionaba, ¿no?
+[00:30:24.120 - 00:30:32.740] Entonces, la decisión conceptual más importante es que el lote sea la entidad que una todo.
+[00:30:34.080 - 00:30:39.560] Quiero decir, si cada lote conserva su historia, ¿no?
+[00:30:40.360 - 00:30:47.660] Desde el campo hasta el contenedor, entonces el problema de calidad podría anticiparse, ¿no?
+[00:30:47.660 - 00:31:03.440] También el dueño del dato de calidad sería el área de calidad o el área de control de calidad, ¿no? Para que lo tengan ahí como input para cuando desarrollen la actividad que tenemos para el día de hoy.
+[00:31:04.020 - 00:31:08.640] En caso de las tiendas tambo, podríamos decir que las
+[00:31:08.640 - 00:31:21.400] entidades ser las tiendas producto el stock por tienda Puede ser tambi la resecci De la mercader la venta tambi el contenido de
+[00:31:21.400 - 00:31:22.700] inventario, ¿sí?
+[00:31:22.780 - 00:31:23.880] Lo pueden considerar como entidades.
+[00:31:25.180 - 00:31:29.760] La política de calidad clave sería que todo ingreso de
+[00:31:29.760 - 00:31:33.340] mercadería se registre en el momento de la resección.
+[00:31:34.340 - 00:31:36.480] Porque ahí nace el desfase, ¿no?
+[00:31:36.880 - 00:31:39.460] Un poco lo que nos comentaba el grupo de Tambo.
+[00:31:40.000 - 00:31:59.140] En caso de Interbank, las entidades del dolor serían el canal, ¿no? Las incidentes, ¿sí? Las incidentes, el servicio también afectado, que nos mencionaba el grupo, el cliente impactado, ¿no? Y el tiempo de recuperación también.
+[00:31:59.140 - 00:32:35.220] Adem como el banco maneja datos personales y financieros cualquier propuesta debe respetar la ley De 29 que es la protecci de datos Y claro que de alguna u otra manera est dentro de las exigencias de seguridad De la SBS De todas maneras por ser banco ok muy bien espero que les haya servido estos inputs para que puedan tener una idea de c empezar la actividad 4 Bien
+[00:32:35.400 - 00:32:36.460] ¿Cómo vamos hasta aquí, clase?
+[00:32:36.640 - 00:32:39.780] A ver, vamos a preguntarles cómo vamos.
+[00:32:39.960 - 00:32:40.360] ¿Todo bien?
+[00:32:40.680 - 00:32:41.120] ¿Avanzando?
+[00:32:41.280 - 00:32:43.840] ¿Hay algo que tenga alguna pregunta?
+[00:32:44.280 - 00:32:45.380] A ver, cuando los leo.
+[00:32:45.900 - 00:32:46.500] ¿Qué es lo que se llama?
+[00:32:46.580 - 00:32:47.280] ¿Qué es una desnacha?
+[00:32:47.380 - 00:32:47.940] ¿La lectura?
+[00:32:48.240 - 00:32:48.980] ¿El arquitecto?
+[00:32:49.200 - 00:32:53.300] ¿Es un modelo o una interpretación arquitectónica?
+[00:32:53.300 - 00:32:54.180] ¿Ok?
+[00:32:54.180 - 00:32:58.100] De los modelos y necesidades de negocio.
+[00:32:59.300 - 00:33:00.840] Ok, vamos con tu primera pregunta.
+[00:33:05.180 - 00:33:07.160] La lectura del arquitecto.
+[00:33:07.380 - 00:33:12.940] En realidad, es una interpretación, ¿sí?
+[00:33:14.040 - 00:33:16.420] Es una interpretación, pero claro,
+[00:33:16.680 - 00:33:20.500] tiene que ser bastante adaptada a la empresa, ¿no?
+[00:33:20.500 - 00:33:25.960] a cómo se necesita tener como lectura de ese arquitecto, ¿no?
+[00:33:25.960 - 00:33:27.820] Porque todos los arquitectos de las diferentes empresas
+[00:33:27.820 - 00:33:31.700] prácticamente no son adaptados a su 100%.
+[00:33:31.700 - 00:33:34.520] Es en base a la necesidad, ¿no?
+[00:33:34.520 - 00:33:35.620] Como, por ejemplo, en banca,
+[00:33:36.020 - 00:33:39.580] la arquitectura es mucho más exigente,
+[00:33:39.700 - 00:33:50.060] mucho m robusta A diferencia que de alguna u otra manera tengamos que tener con una empresa m peque Y tambi pero los niveles de seguridad son los mismos para
+[00:33:50.060 - 00:33:51.780] todos, ¿no? De manera transversal.
+[00:33:53.520 - 00:33:53.900] La segunda
+[00:33:53.900 - 00:33:56.080] pregunta dice, ¿el nivel de modelado
+[00:33:56.080 - 00:33:58.020] de datos en arquitectura de datos
+[00:33:58.020 - 00:33:59.980] no sería también el modelo físico?
+[00:34:03.240 - 00:34:04.520] Modelo físico,
+[00:34:04.820 - 00:34:05.200] a ver,
+[00:34:05.200 - 00:34:10.340] podría estar relacionado
+[00:34:10.340 - 00:34:10.860] ¿sí?
+[00:34:14.500 - 00:34:16.360] porque la arquitectura, dependiendo
+[00:34:16.360 - 00:34:17.700] ¿no? o sea, si es que
+[00:34:17.700 - 00:34:20.440] la arquitectura es un premio, si te refieres
+[00:34:20.440 - 00:34:22.160] a eso, ¿verdad? y damos, entonces me corriges
+[00:34:22.160 - 00:34:23.480] o es una
+[00:34:23.480 - 00:34:26.020] arquitectura cloud
+[00:34:26.020 - 00:34:27.140] ¿no? si es en la nube
+[00:34:27.140 - 00:34:30.260] entonces también van a tener que definir
+[00:34:30.260 - 00:34:32.200] ¿no? dependiendo de la
+[00:34:32.200 - 00:34:33.800] plataforma que ustedes elijan
+[00:34:33.800 - 00:34:39.620] ahora mucho retoman como arquitecturas cloud, ¿no?
+[00:34:41.380 - 00:34:43.460] Me parece que alguien más tiene levantada su manito.
+[00:34:44.640 - 00:34:45.740] A ver, adelante.
+[00:34:50.540 - 00:34:51.780] ¿O no? A ver.
+[00:34:56.520 - 00:34:59.120] Bien, Iván, no sé si llegué a responderte, me avisas.
+[00:35:00.000 - 00:35:12.060] muy bien
+[00:35:12.060 - 00:35:13.640] cualquier duda que tengan
+[00:35:13.640 - 00:35:16.240] las comentan aquí en el chat, me avisan
+[00:35:16.240 - 00:35:18.420] sería lo que más que profundizar
+[00:35:18.420 - 00:35:20.180] también me pueden escribir directamente al Blackboard
+[00:35:20.180 - 00:35:23.280] para poderles dar algunos ejemplos
+[00:35:23.280 - 00:35:24.600] si lo requieren
+[00:35:24.600 - 00:35:27.480] muy bien, gracias Iván por la pregunta
+[00:35:27.480 - 00:35:29.500] genial, perfecto
+[00:35:30.000 - 00:35:30.320] OK.
+[00:35:31.120 - 00:35:33.020] Entonces, seguimos avanzando.
+[00:35:36.040 - 00:35:37.260] Seguimos avanzando.
+[00:35:37.700 - 00:35:42.180] A ver, en el siguiente bloque vamos a hablar del nivel
+[00:35:42.180 - 00:35:47.020] lógico de las fases de los datos y las brechas de datos, ¿sí?
+[00:35:47.400 - 00:35:49.300] Cuando hablamos del nivel lógico,
+[00:35:52.100 - 00:35:57.560] aquí nos referimos a que se llama al modelo de datos, ¿no?
+[00:35:57.560 - 00:36:09.000] porque ya se considera qué tipo de base de datos o formato se va a usar y qué conecta los requisitos
+[00:36:09.000 - 00:36:22.180] del negocio con las plataformas y los sistemas tecnol Hace adem una advertencia muy actual
+[00:36:22.420 - 00:36:23.660] también dentro del material multimedia,
+[00:36:23.860 - 00:36:26.460] donde nos dice que la mayoría de las organizaciones
+[00:36:26.460 - 00:36:31.920] tienen modelos de datos diseñados dentro de una sola base de datos o sistemas.
+[00:36:32.920 - 00:36:37.500] Por el trabajo aislado del modelador.
+[00:36:37.500 - 00:36:47.280] Lo correcto es que un enfoque integrado que considere los estándares de cada fase, ¿no?
+[00:36:47.720 - 00:36:53.340] Es lo que se requiere y que los flujos de datos estén entre sistemas, ¿sí?
+[00:36:55.480 - 00:37:00.100] Entonces, el diseño lógico, por ejemplo, de un marketplace, ¿no?
+[00:37:00.100 - 00:37:06.020] En este caso es un conjunto de tablas, cada una con su nombre, ¿no?
+[00:37:06.020 - 00:37:11.660] En la parte superior, como persona, producto, categoría,
+[00:37:12.560 - 00:37:16.760] venta, detalle de venta o calificación también, ¿no?
+[00:37:16.960 - 00:37:21.260] Y debajo sus campos con su tipo de datos, ¿no?
+[00:37:21.260 - 00:37:37.160] Por ejemplo el c de tipo de car o n y la indicaci de cu son estas llaves primarias Y cu no pueden ser tambi quedar nulos
+[00:37:37.420 - 00:37:40.920] Entonces, las líneas que de alguna u otra manera
+[00:37:40.920 - 00:37:44.580] tienen que quedar bastante representadas en relación,
+[00:37:44.860 - 00:37:46.980] siempre con relación entre ellas.
+[00:37:48.060 - 00:37:52.860] Entonces, también otro punto que nos menciona entre el manual
+[00:37:52.860 - 00:37:57.120] y usa, como ejemplo, el caso de GymFit, ¿no?
+[00:37:58.300 - 00:38:00.780] Si en caso han podido repasar el material multimedia,
+[00:38:02.080 - 00:38:03.400] nos comenta, ¿no?
+[00:38:03.400 - 00:38:06.300] Con tablas, como cliente, ¿no?
+[00:38:06.300 - 00:38:11.740] La rutina, la clase, el horario, el instructor, la asistencia,
+[00:38:12.580 - 00:38:13.520] el ejercicio, ¿no?
+[00:38:13.520 - 00:38:17.500] Que realizan, en este caso, las ventas también y el producto,
+[00:38:17.600 - 00:38:17.740] ¿no?
+[00:38:18.020 - 00:38:22.140] Cada una con su identificador y sus campos y las relaciones
+[00:38:22.140 - 00:38:22.780] entre ellas.
+[00:38:22.860 - 00:38:23.000] ¿no?
+[00:38:23.440 - 00:38:29.920] Por ejemplo, la tabla de clase relaciona al cliente, ¿no?
+[00:38:29.920 - 00:38:33.180] Con un horario y un instructor, lógicamente, ¿no?
+[00:38:34.240 - 00:38:51.720] Entonces ustedes que pr van a desarrollar esta actividad 4 Hay que tener en cuenta que justamente la base de datos va de alguna u otra manera a tener bastante enfocado
+[00:38:51.720 - 00:38:54.820] en el modelado de idea de relación, ¿no?
+[00:38:55.380 - 00:39:00.060] Lo que les pido es que lo miren con los ojos de arquitecto, ¿no?
+[00:39:00.160 - 00:39:06.260] Aquí la pregunta no es solo si el modelo está normalizado, ¿sí?
+[00:39:06.260 - 00:39:10.080] sino si soporta el proceso 2B.
+[00:39:10.780 - 00:39:12.360] Esa es la gran pregunta, ¿no?
+[00:39:12.560 - 00:39:19.340] Y si el 2B de GFIT permite inscribirse desde la web y pagar con tarjeta.
+[00:39:19.340 - 00:39:26.220] Entonces, el modelo lógico necesita una entidad de pago con su estado
+[00:39:26.220 - 00:39:28.480] y un vínculo con la inscripción.
+[00:39:28.480 - 00:39:38.680] Si no está, la brecha de datos de alguna u otra manera lo revelaría, ¿no?
+[00:39:38.880 - 00:39:42.920] Va a salir a la luz en base a la brecha, ¿no?
+[00:39:42.920 - 00:39:43.620] La brecha de datos.
+[00:39:45.160 - 00:39:49.080] Entonces, dentro de las fases de los datos, ¿sí?
+[00:39:50.960 - 00:39:54.980] Este es uno de los productos más prácticos, ¿sí?
+[00:39:54.980 - 00:39:56.260] Del curso, ¿no?
+[00:39:56.680 - 00:39:58.320] Justamente esta fase de datos.
+[00:39:58.480 - 00:40:00.000] ya
+[00:40:00.000 - 00:40:07.740] que en el material multimedia también lo representan como un cuadro de 5 columnas que
+[00:40:07.740 - 00:40:12.700] identifican las fases de los datos antes del proyecto.
+[00:40:13.520 - 00:40:20.320] Que vienen a ser las fuentes, la extracción, la transformación y la carga, ¿no?
+[00:40:20.320 - 00:40:25.980] Como también el almacenamiento y la visualización de esos datos, ¿no?
+[00:40:26.240 - 00:40:29.200] Entonces, es el recorrido del dato prácticamente.
+[00:40:30.000 - 00:40:35.360] Desde que nace hasta que alguien lo ve en un reporte.
+[00:40:35.460 - 00:40:36.160] Eso es, ¿no?
+[00:40:37.340 - 00:40:43.680] Entonces, y también dentro del manual, ¿no?
+[00:40:43.700 - 00:40:50.280] Ustedes tienen el Blackboard, nos dice que en las fuentes, ¿no?
+[00:40:50.380 - 00:40:56.680] Se incluyen todos los orígenes de estos datos que maneja hoy la
+[00:40:56.680 - 00:41:05.660] organización como archivos de texto excel es documentos físicos hechas técnicas los
+[00:41:05.660 - 00:41:22.100] comprobantes de pago no en extracci transformaci y carga no se colocan los procesos de que pr recopilan los datos y los transforman agrup o sum o calcul
+[00:41:22.100 - 00:41:22.380] También.
+[00:41:23.200 - 00:41:25.300] Y los cargan en un repositorio, ¿no?
+[00:41:26.480 - 00:41:28.560] Y el almacenamiento, ¿no?
+[00:41:28.720 - 00:41:30.640] Que prácticamente son los repositorios
+[00:41:30.640 - 00:41:33.720] que vienen a ser las bases de datos, ¿no?
+[00:41:33.720 - 00:41:35.700] Los sistemas que se archivan.
+[00:41:37.200 - 00:41:38.360] Y claro, aquí
+[00:41:38.360 - 00:41:44.080] se agrega hacia donde se dirige la información agrupada, ¿no?
+[00:41:44.080 - 00:41:51.100] Entonces, importante tener justamente esta línea del paso a paso
+[00:41:51.100 - 00:41:55.700] para tener estos reportes prácticamente claros, ¿no?
+[00:41:57.120 - 00:42:04.560] Dentro del cuadro o cuando ustedes han diseñado el flujo ASIS, ¿no?
+[00:42:04.560 - 00:42:38.280] Y claro ya enfocado tambi al caso de si retomamos el caso de GFIT las fuentes Cuando hablamos de fuentes son archivos posiblemente de Excel hablamos de boletas de comprobantes de pago Cuando hablamos de fuentes de archivos Comprobantes de pago registros tambi de la informaci fichas t y el registro tambi trimestral de matr donde todos los matriculados tambi se puede tomar como fuentes entonces la extracci incluye el registro de
+[00:42:38.280 - 00:42:48.100] clientes el informe de la interacción con el portal web también la cantidad de productos
+[00:42:48.100 - 00:42:51.200] que se venden y las ventas diarias,
+[00:42:51.480 - 00:42:53.320] no solamente diarias, semanales, mensuales.
+[00:42:54.060 - 00:42:56.060] Entonces, el almacenamiento,
+[00:42:57.480 - 00:43:00.800] que hay que tener de toda esa información,
+[00:43:01.520 - 00:43:06.120] que se usa para todas las áreas,
+[00:43:07.260 - 00:43:09.960] con la cantidad de inscritos,
+[00:43:11.220 - 00:43:14.400] si el informe es mensual también de las inscripciones,
+[00:43:14.400 - 00:43:17.360] hay que tenerlo también clasificado, ¿no?
+[00:43:18.100 - 00:43:33.760] Entonces, cuando nos referimos al mismo cuadro, pero en la versión 2B, ¿no? Nos preguntamos, ¿qué cambia? ¿Cuál es el cambio, no? Cuando hablamos del 2B.
+[00:43:34.520 - 00:43:38.380] En este caso aparecen como nuevas fuentes, ¿no?
+[00:43:38.420 - 00:43:56.560] Las redes sociales de la empresa posiblemente En extracciones seguramente se agregar el an de los servicios no los servicios menos tomados posiblemente no el almacenamiento si posiblemente pase por access
+[00:43:56.560 - 00:44:04.600] ahora ahora con él y en la visualización aparecerán nuevos reportes como la cantidad
+[00:44:04.600 - 00:44:06.880] de inscritos y el reporte de clientes,
+[00:44:06.960 - 00:44:07.700] posiblemente también.
+[00:44:08.020 - 00:44:09.960] Entonces, fíjense en la lógica, ¿no?
+[00:44:09.960 - 00:44:16.160] Cada cambio del to be responde a una pregunta del negocio.
+[00:44:16.780 - 00:44:19.180] Eso es lo que tenemos que tener en cuenta.
+[00:44:19.960 - 00:44:22.360] Por eso se trabaja bastante de la mano con el negocio, ¿no?
+[00:44:22.900 - 00:44:24.920] Entonces, si GimpFeeds, ¿no?
+[00:44:25.000 - 00:44:29.980] Quiere fidelizar, por ejemplo, un nuevo requerimiento de
+[00:44:29.980 - 00:44:30.520] negocio, ¿no?
+[00:44:30.680 - 00:44:35.180] Entonces, necesita saber qué servicios se usan menos.
+[00:44:36.900 - 00:44:39.920] Si quiere crecer en ventas digitales, ¿no?
+[00:44:41.080 - 00:44:43.080] Necesita datos de redes sociales.
+[00:44:44.880 - 00:44:47.500] Entonces, son datos que el negocio maneja.
+[00:44:47.720 - 00:44:50.940] Es por eso que tienen que trabajar bastante de la mano
+[00:44:50.940 - 00:44:53.340] con el área de negocio, ¿no?
+[00:44:53.340 - 00:44:54.540] Y hablar en simple, ¿no?
+[00:44:54.960 - 00:45:00.000] Hace poco estábamos en el proyecto, un proyecto que también
+[00:45:00.000 - 00:45:02.820] tenemos en el banco, ¿no? De una plataforma de gestión para los
+[00:45:02.820 - 00:45:03.480] ejecutivos.
+[00:45:04.120 - 00:45:07.880] Y el arquitecto le explicaba el diseño funcional,
+[00:45:08.180 - 00:45:09.980] pero de alguna otra manera.
+[00:45:10.260 - 00:45:14.280] En el banco trabajan con este framework de Vian, ¿no?
+[00:45:15.280 - 00:45:18.720] Y es bastante complejo poderle explicar de una manera sencilla
+[00:45:18.720 - 00:45:19.520] el negocio, ¿no?
+[00:45:20.180 - 00:45:22.780] Entonces, el negocio, claro, no entendía nada, pues,
+[00:45:22.780 - 00:45:26.880] en los términos tan técnicos que un arquitecto,
+[00:45:27.380 - 00:45:29.220] que para él era del día a día, ¿no?
+[00:45:29.220 - 00:45:54.240] Les cuento esta anécdota porque en algún momento tal vez pueda ser que les pase, ¿no? Y siempre hay que ponernos en los zapatos del forum en el cual estás, ¿no? Y ver la forma más sencilla de poder comunicarse. Y no solamente de decirlo, sino también de que lo vean, ¿no? Ese diseño funcional o los flujos así, si tú vi, tienen que ser súper simples, ¿no?
+[00:45:54.420 - 00:45:58.620] Tanto así que se pueda, sin explicarlo, ¿no?
+[00:45:58.660 - 00:45:59.540] Que se pueda entender.
+[00:46:00.880 - 00:46:04.140] Pues, complejo porque, claro, era todo un reto para el
+[00:46:04.140 - 00:46:05.940] arquitecto traducir, ¿no?
+[00:46:06.020 - 00:46:09.160] Todo su lenguaje técnico a algo mucho más natural, ¿no?
+[00:46:09.660 - 00:46:20.700] Entonces es algo de la vida real Estoy comentando un proyecto en vivo Entonces si les pase en alg momento pues vean que es algo que pasa en la vida real
+[00:46:20.940 - 00:46:23.640] Y que siempre hay que entender cómo, o pensar, ¿no?
+[00:46:23.640 - 00:46:27.000] Cómo poder llevar el mensaje de una manera más sencilla al
+[00:46:27.000 - 00:46:30.320] negocio, que no entiende nada de tecnología, ¿no?
+[00:46:30.820 - 00:46:31.440] A ese nivel.
+[00:46:31.760 - 00:46:35.640] Claro que algunos de negocios sí la rompen en algunos
+[00:46:35.640 - 00:46:37.940] tendencias tecnológicas y entienden, ¿no?
+[00:46:37.940 - 00:46:38.520] Pero no todos.
+[00:46:38.520 - 00:46:53.100] Entonces hay que estar bastante preparados, tecnología o arquitectura, para poder explicar de manera sencilla lo que quieren contar a nivel de propuesta en base a los requerimientos del negocio.
+[00:46:53.780 - 00:46:59.680] Crítico, es un momento crítico, pero solucionable hasta el viernes, que tenemos esa fecha.
+[00:46:59.680 - 00:47:18.360] Entonces, como les decía, una vez que ustedes tengan el ASIS y ya puedan tener claro cuál va a ser el TUBI, porque el TUBI viene a ser la evolución, ¿no? O la mejora que el negocio quiere tener sobre el fujo ASIS, ¿no? Sobre el fujo actual.
+[00:47:19.240 - 00:47:19.400] Entonces,
+[00:47:19.480 - 00:47:20.500] hay que tener bien clarita
+[00:47:20.500 - 00:47:22.060] la lógica,
+[00:47:22.080 - 00:47:22.220] ¿no?
+[00:47:22.220 - 00:47:23.380] Que se tiene para la SIS
+[00:47:23.380 - 00:47:37.380] y c evoluciona en el TUBI O las automatizaciones todo lo que son mejoras a nivel de lo que ya se tiene actualmente Entonces esto significa
+[00:47:37.460 - 00:47:43.280] Que la fase de datos es, en realidad, una radiografía, ¿no?
+[00:47:43.280 - 00:47:46.040] Siempre las analogías son buenas para decirlo en simple,
+[00:47:46.120 - 00:47:46.540] siempre, ¿no?
+[00:47:46.540 - 00:47:53.160] Es una radiografía de cómo la empresa convierte los datos en
+[00:47:53.160 - 00:47:53.940] decisiones.
+[00:47:55.000 - 00:48:12.860] ¿Sí? Cuando en el ASIS, ¿sí? En el ASIS, prácticamente es la visualización, ¿no? Que también dentro del material multimedia nos muestran en una tabla, en columnas, casi, está casi vacía, ¿no? El ASIS.
+[00:48:12.860 - 00:48:17.400] Bueno, la empresa está prácticamente, si es que es así, ¿no?
+[00:48:18.260 - 00:48:22.000] Si el ASIS está prácticamente sin información, pues,
+[00:48:22.120 - 00:48:24.640] ese es un síntoma no tan positivo, ¿no?
+[00:48:24.800 - 00:48:27.320] Porque la empresa que está haciendo,
+[00:48:28.020 - 00:48:30.000] se está decidiendo a ciegas, ¿no?
+[00:48:30.640 - 00:48:33.120] Y es por esa razón que se tienen que tener súper claros los
+[00:48:33.120 - 00:48:33.760] flujos ASIS.
+[00:48:34.840 - 00:48:38.100] Y si no los tiene la empresa, hay que empezar a diseñarlos.
+[00:48:38.100 - 00:48:49.700] Y eso es un punto un input bastante importante para arquitectura muchas veces va a pasar que van a pedir los flujos as y no existen Por el negocio pues hay que pintarlos
+[00:48:51.460 - 00:48:52.180] Muy bien.
+[00:48:53.280 - 00:48:56.540] Entonces, cuando hablamos del análisis de brechas de datos,
+[00:48:59.720 - 00:49:05.180] aquí nos referimos con la misma lógica,
+[00:49:05.260 - 00:49:07.400] como les decía, con la misma lógica de la fase B,
+[00:49:07.400 - 00:49:13.940] en donde las filas, cuando hablamos de la arquitectura SIS,
+[00:49:14.020 - 00:49:21.340] que vienen a ser las boletas, los afiliados en Excel, los correos,
+[00:49:22.680 - 00:49:26.220] los contactos que se generan para hacer las visitas,
+[00:49:27.140 - 00:49:33.720] y estas columnas, que también están en el método, bueno, es una tabla,
+[00:49:33.720 - 00:49:36.940] hablamos que la arquitectura
+[00:49:36.940 - 00:49:38.880] que vienen a ser
+[00:49:38.880 - 00:49:40.680] esas tablas
+[00:49:40.680 - 00:49:42.400] las tablas de boletas
+[00:49:42.400 - 00:49:45.220] tablas de afiliados, las tablas de contactos
+[00:49:45.220 - 00:49:47.060] todas las tablas de referidos
+[00:49:47.060 - 00:49:49.600] que de alguna otra manera
+[00:49:49.600 - 00:49:50.440] estas celdas
+[00:49:50.440 - 00:49:53.300] nos dicen que las boletas
+[00:49:53.300 - 00:49:55.300] se mejorarán al pasar
+[00:49:55.300 - 00:49:57.320] en tabla
+[00:49:57.320 - 00:50:00.000] y los afiliados
+[00:50:00.000 - 00:50:05.920] en Excel prácticamente se implementarán como tablas de afiliados.
+[00:50:06.600 - 00:50:14.760] Entonces, los correos y los contactos de visitas se implementarán con la tabla de contactos.
+[00:50:14.940 - 00:50:16.760] O sea, en tabla prácticamente.
+[00:50:17.660 - 00:50:24.520] Entonces, importante tener claridad cuando hagan el análisis de las brechas de datos.
+[00:50:25.000 - 00:50:27.000] ¿Cómo se pasa de la SIS al TUBI?
+[00:50:27.000 - 00:50:56.980] Y todo tiene que estar correctamente en tablas.
+[00:50:57.000 - 00:50:57.700] de datos.
+[00:50:58.800 - 00:51:01.680] Y esto lo que genera es que existan las demoras en la
+[00:51:01.680 - 00:51:03.620] actualización de los clientes inscritos.
+[00:51:04.700 - 00:51:05.800] Es un problema.
+[00:51:06.120 - 00:51:06.720] Ese es el asiste.
+[00:51:07.360 - 00:51:22.500] En el Tubi los sistemas deber soportar datos en este formato de UTF Y se estandarizar tambi en el formato de informaci
+[00:51:24.180 - 00:51:26.660] O sea, ya vamos al punto de estandarizar, ¿no?
+[00:51:26.660 - 00:51:32.880] Y el proyecto tecnológico sería implementar mejoras, ¿no?
+[00:51:32.920 - 00:51:36.900] En la actualización de datos de afiliados mediante un software,
+[00:51:37.020 - 00:51:37.480] ¿no?
+[00:51:37.520 - 00:51:38.780] De gestión de gimnasias.
+[00:51:38.780 - 00:51:43.980] para tener justamente la información disponible en todo momento.
+[00:51:45.320 - 00:51:48.560] Entonces, es como tendríamos que tener la visión del 2B.
+[00:51:50.140 - 00:51:54.680] Aquí una precisión con criterio bastante profesional.
+[00:51:56.520 - 00:52:04.220] Aquí notarán que en el ejemplo, justamente también que mencionaba dentro del material multimedia,
+[00:52:04.220 - 00:52:08.980] de las diapositivas habla justamente del access y del oracle,
+[00:52:09.480 - 00:52:15.420] donde mientras que el caso del manual, hay un caso en el manual, habla de MySQL,
+[00:52:16.300 - 00:52:20.060] no se, aquí ese punto no se confunda si en caso lo han leído, ¿no?
+[00:52:20.120 - 00:52:40.980] Son dos versiones del mismo ejercicio para ilustrar la t Y si no lo han le les invito todav a que puedan el manual donde les hace referencia a esta diferenciaci Entonces como les dec son dos versiones del mismo ejercicio para ilustrar justamente esta t que vamos a mencionar
+[00:52:41.060 - 00:52:43.200] Entonces, lo importante es el modelo, clase.
+[00:52:44.300 - 00:52:47.000] Identificar dónde vive cada dato hoy.
+[00:52:47.840 - 00:52:50.040] Esa es la gran tarea.
+[00:52:50.580 - 00:52:52.020] ¿Dónde vive el dato hoy?
+[00:52:52.020 - 00:52:56.700] y eso nos puede tomar hasta un mes posiblemente en averiguarlo
+[00:52:56.700 - 00:53:00.220] dependiendo de la complejidad de dónde está el dato
+[00:53:00.220 - 00:53:02.980] y peor aún si no sabemos dónde está el dato, ¿no?
+[00:53:02.980 - 00:53:07.220] O si este gobierno lo ha tenido negocio, peor aún, ¿no?
+[00:53:07.640 - 00:53:10.960] Es complejo y es un trabajo dormido que se tiene que hacer
+[00:53:10.960 - 00:53:17.760] pero lo importante, recuerden, es identificar dónde vive cada dato al día de hoy, ¿no?
+[00:53:17.760 - 00:53:19.260] Que eso prácticamente nos responde la CIS.
+[00:53:19.260 - 00:53:21.920] y claro
+[00:53:21.920 - 00:53:23.960] y una vez que identifiquen dónde vive
+[00:53:23.960 - 00:53:24.760] el dato hoy
+[00:53:24.760 - 00:53:27.420] deberíamos también saber dónde
+[00:53:27.420 - 00:53:28.960] debería vivir mañana
+[00:53:28.960 - 00:53:31.880] porque puede ser que hoy no esté en el lugar
+[00:53:31.880 - 00:53:33.960] correcto, tal vez lo tiene el negocio
+[00:53:33.960 - 00:53:36.000] pero no debería estar en el equipo
+[00:53:36.000 - 00:53:38.040] de negocio, debería estar con el gobierno de datos
+[00:53:38.040 - 00:53:39.260] o el área de datos
+[00:53:39.260 - 00:53:52.160] y que el proyecto tambi mueva el dato en un lugar a otro O sea que tambi las aplicaciones que vaya requiriendo el negocio se alimenten de ese mismo dato
+[00:53:52.220 - 00:53:56.160] Y que si no están construidas las APIs, se construyan, ¿no?
+[00:53:56.160 - 00:53:57.340] Para que se pueda automatizar.
+[00:53:58.440 - 00:53:59.920] Eso también es bastante importante.
+[00:54:02.180 - 00:54:08.020] Dicho esto, voy a comentarles algunos casos para ver lo que estamos entendiendo hasta ahora
+[00:54:08.020 - 00:54:10.180] en casos bastante prácticos.
+[00:54:12.420 - 00:54:14.840] A ver, vamos a ver algunos casos.
+[00:54:17.840 - 00:54:20.600] Tenemos, por ejemplo, aquí un caso peruano,
+[00:54:20.840 - 00:54:23.460] que son los supermercados y la tarjeta de puntos,
+[00:54:23.460 - 00:54:25.460] que seguramente alguno de ustedes ha podido experimentar.
+[00:54:26.160 - 00:54:29.400] A ver, los programas de puntos, ¿no?
+[00:54:29.560 - 00:54:33.300] De las grandes cadenas de retail aquí en Perú, ¿no?
+[00:54:34.720 - 00:54:36.960] Son, ante todo, ¿no?
+[00:54:36.960 - 00:54:37.940] Proyecto de datos.
+[00:54:38.020 - 00:54:38.460] ¿Sí?
+[00:54:39.460 - 00:54:41.400] Si en casa no lo tenían mapeado, ya.
+[00:54:41.600 - 00:54:44.020] Es proyecto de datos, todo lo que son los puntos, ¿no?
+[00:54:44.020 - 00:54:48.100] Por ejemplo, estos puntos bonus de metro, ¿no?
+[00:54:48.380 - 00:54:51.320] Son proyectos enfocados en datos.
+[00:54:52.660 - 00:55:00.000] Cada compra asociada a un DNI permite saber qué...
+[00:55:00.000 - 00:55:05.740] es qué ha comprado cada cliente, con qué frecuencia y en qué tienda.
+[00:55:08.080 - 00:55:19.260] Entonces, prácticamente son las fases de los datos que hay que tener con precisión,
+[00:55:19.260 - 00:55:28.260] que vienen, si hablamos de las fases de los datos, serían las fuentes que vienen a ser,
+[00:55:28.260 - 00:55:34.180] A ver, hablando de los retail, que son las cajas y el comercio electrónico.
+[00:55:35.940 - 00:55:39.580] La extracción consolidada de los tickets, ¿no?
+[00:55:39.880 - 00:55:43.520] Algunas veces, no sé si han comprado en Metro, dicen tickets virtuales o físicos, ¿no?
+[00:55:44.520 - 00:55:46.940] Entonces, tienen esas opciones.
+[00:55:48.020 - 00:55:51.440] El almacenamiento también es un repositorio central, ¿no?
+[00:55:51.500 - 00:55:53.960] Hay un repositorio donde centraliza toda esa información.
+[00:55:53.960 - 00:56:04.700] y también hacen de alguna u otra manera el agregar esta compra cruzada, ¿no?
+[00:56:04.760 - 00:56:06.080] También por perfil.
+[00:56:07.200 - 00:56:23.760] Y la visualizaci tambi alimenta promociones personalizadas Podemos personalizar Toda la exploraci de datos nos permite cada vez ofrecerle un producto servicio o beneficio a nuestros clientes de manera
+[00:56:23.760 - 00:56:25.880] uno a uno, se podría decir, ¿no?
+[00:56:25.880 - 00:56:27.280] Llegar a ese punto sería espectacular,
+[00:56:27.660 - 00:56:30.540] pero eso lo hacen bajo algoritmos, ¿no?
+[00:56:30.600 - 00:56:34.440] Que actúan de manera automática mediante reglas, ¿no?
+[00:56:34.800 - 00:56:37.740] Pero todo eso se hace en base a los datos, ¿no?
+[00:56:37.740 - 00:56:53.720] Sin esa arquitectura clara, ¿no? Prácticamente la tarjeta de puntos sería solo en plástico, ¿cierto? Vean la importancia, ¿no? El nivel de importancia de tener el nivel de profundidad de la arquitectura.
+[00:56:55.020 - 00:57:03.680] Y estamos hablando solamente de este proyecto de puntos, ¿no? Los supermercados que casi todos tienen este programa de puntos, ¿no? Que son beneficios para los clientes.
+[00:57:03.680 - 00:57:06.840] Otro caso
+[00:57:06.840 - 00:57:10.920] A ver, tal vez han escuchado de Walmart
+[00:57:10.920 - 00:57:13.200] Y el retailing
+[00:57:13.200 - 00:57:17.180] Walmart es una cadena también de supermercados
+[00:57:17.180 - 00:57:19.500] Es un caso global
+[00:57:19.500 - 00:57:22.060] Walmart
+[00:57:22.060 - 00:57:34.540] Comparte con sus proveedores datos de ventas qu datos comparten Las ventas por producto por tienda con sus proveedores
+[00:57:35.080 - 00:57:38.760] Y esto es a través de un sistema llamado retail link.
+[00:57:39.640 - 00:57:43.820] Entonces, los proveedores pueden ver qué se vende,
+[00:57:44.320 - 00:57:45.820] dónde, cuándo.
+[00:57:45.820 - 00:57:50.300] Y planificar justamente su producción y reposición.
+[00:57:50.440 - 00:57:51.600] Ese es el objetivo principal.
+[00:57:51.600 - 00:57:56.340] para estar atentos en qué momento se les va a acabar el stock.
+[00:57:57.880 - 00:58:04.020] Es un ejemplo bastante histórico que, de alguna u otra manera,
+[00:58:04.020 - 00:58:09.940] si lo vemos como una decisión de arquitectura a nivel de datos,
+[00:58:10.160 - 00:58:16.800] prácticamente, vemos, o sea, lo analizamos como compartir información
+[00:58:16.800 - 00:58:21.460] con stakeholders externos, complejo, pero siempre y cuando
+[00:58:21.460 - 00:58:24.400] existan reglas claras, ¿no?
+[00:58:24.420 - 00:58:29.220] Que todo esté bajo reglas bastante transparentes, ¿no?
+[00:58:29.580 - 00:58:30.640] Eso es importante.
+[00:58:30.760 - 00:58:34.020] Sí se puede hacer, pero hay que ver el nivel de,
+[00:58:34.200 - 00:58:35.280] porque son externos, ¿no?
+[00:58:35.460 - 00:58:37.600] A ver, qué información le podemos dar a un externo
+[00:58:37.600 - 00:58:37.900] también.
+[00:58:38.520 - 00:58:52.940] Entonces aqu lo que hizo Walmart es hacer reglas todo bajo reglas claras Entonces pr se convierte miren en una ventaja competitiva para toda la cadena
+[00:58:53.760 - 00:59:00.220] Clave, las reglas, todo tener bajo reglas súper detalladas,
+[00:59:00.320 - 00:59:00.480] ¿no?
+[00:59:00.600 - 00:59:04.300] Y esto es bajo la propuesta a nivel de arquitectura y también
+[00:59:04.300 - 00:59:06.580] de seguridad de los datos, ¿no?
+[00:59:07.200 - 00:59:09.440] Así es como viene trabajando Walmart.
+[00:59:10.000 - 00:59:22.860] Y eso también lo que hace es que la responsabilidad de llenarlos a naqueles, de saber que tienen stock, ya no viene tanto de Walmart, sino del proveedor.
+[00:59:23.680 - 00:59:25.600] Y también es para ellos ingresos, ventas.
+[00:59:26.120 - 00:59:27.480] Entonces son los más interesados.
+[00:59:28.260 - 00:59:30.000] Miren su estrategia de Walmart, ¿no?
+[00:59:30.320 - 00:59:34.780] Y prácticamente se convirtió en una ventaja competitiva versus a su competencia.
+[00:59:35.940 - 00:59:36.620] Muy bien.
+[00:59:36.900 - 00:59:37.900] ¿Hasta aquí cómo vamos clase?
+[00:59:37.900 - 00:59:38.500] ¿Vamos bien?
+[00:59:38.580 - 00:59:39.420] ¿Vamos entendiendo?
+[00:59:40.000 - 00:59:44.300] cómo se vienen operando estos temas conceptuales en los casos.
+[00:59:46.260 - 00:59:47.980] Va quedando claro con los casos.
+[00:59:48.160 - 00:59:49.340] A ver, me responden por aquí.
+[00:59:50.280 - 00:59:51.000] Los voy leyendo.
+[00:59:59.000 - 01:00:00.000] ¿Todo bien?
+[01:00:00.000 - 01:00:00.100] ¿Todo bien?
+[01:00:08.880 - 01:00:10.180] ¿Todos me logran escuchar?
+[01:00:10.700 - 01:00:10.980] ¿Clase?
+[01:00:11.700 - 01:00:13.000] Tal vez este no...
+[01:00:14.420 - 01:00:16.000] ¿Sí? Ah, ya, ok. Perfecto.
+[01:00:16.520 - 01:00:17.760] Seguramente es mi internet, ¿no?
+[01:00:18.340 - 01:00:19.800] Demoró un poquito. Listo.
+[01:00:19.940 - 01:00:21.400] Muchísimas gracias a todos por confirmar.
+[01:00:21.840 - 01:00:23.200] Muy bien. Ok.
+[01:00:23.880 - 01:00:25.620] Entonces, les hago una pregunta.
+[01:00:26.260 - 01:00:26.660] A ver.
+[01:00:26.660 - 01:00:28.800] Vamos con las preguntas.
+[01:00:30.000 - 01:00:35.100] si han podido leer el caso de la cafetería de Manolo,
+[01:00:35.340 - 01:00:36.140] que espero que sí,
+[01:00:37.320 - 01:00:39.100] y los que me van a responder es quienes han leído,
+[01:00:39.680 - 01:00:41.240] y los que no, los invito a leerlo,
+[01:00:41.380 - 01:00:43.040] para la siguiente clase habrán más preguntas.
+[01:00:44.260 - 01:00:45.360] A ver, la pregunta va,
+[01:00:45.580 - 01:00:48.740] ¿cuáles serían las entidades de datos centrales
+[01:00:48.740 - 01:00:50.360] del proceso de pedidos?
+[01:00:51.660 - 01:00:55.400] ¿Y qué dato hoy no existe en ningún lado?
+[01:00:56.400 - 01:00:57.940] De la cafetería de Manolo,
+[01:00:58.120 - 01:00:59.440] que también está dentro del material multimedia,
+[01:00:59.440 - 01:01:01.880] les hago la pregunta nuevamente
+[01:01:01.880 - 01:01:04.520] ¿cuáles serían las entidades de datos?
+[01:01:04.700 - 01:01:06.540] hemos dado muchos ejemplos
+[01:01:06.540 - 01:01:08.320] de cómo serían las entidades de datos
+[01:01:08.320 - 01:01:19.620] estas entidades de datos centrales en la que es central coraz del proceso de pedido qu dato hoy no existe en ning lado del caso
+[01:01:21.260 - 01:01:24.640] A ver, si no han leído, por aquí los espero que me puedan comentar en el chat.
+[01:01:26.020 - 01:01:28.880] Y si algunos están pensando, algunos me dirán,
+[01:01:28.880 - 01:01:35.160] las entidades centrales, posiblemente me dirán ustedes, sería la mesa, ¿no?
+[01:01:35.200 - 01:01:39.960] El pedido, detalle del pedido, según los ejemplos que hemos venido conversando.
+[01:01:40.000 - 01:01:42.600] productos, o los platos también, ¿no?
+[01:01:42.600 - 01:01:44.620] El mesero, el comprobante de pago, ¿no?
+[01:01:45.180 - 01:01:48.340] Se vuelven a medir, pensarán por ahí por los ejemplos que hemos
+[01:01:48.340 - 01:01:48.560] dado.
+[01:01:48.740 - 01:01:51.660] Entonces, efectivamente, ¿no?
+[01:01:51.800 - 01:01:53.100] Esas serían las entidades.
+[01:01:53.100 - 01:01:56.300] La relación clave, ¿no?
+[01:01:56.480 - 01:02:01.240] Es que un pedido pertenece a una mesa, definitivamente, ¿no?
+[01:02:02.140 - 01:02:06.180] Entonces, lo toma un mesero, ¿no?
+[01:02:06.540 - 01:02:09.980] Y tiene varios detalles, ¿no?
+[01:02:10.160 - 01:02:14.560] Cada uno con un producto y la cantidad, ¿no?
+[01:02:14.900 - 01:02:18.300] Imagina que en algunas mesas habrá dos comensales, tres comensales,
+[01:02:18.360 - 01:02:20.580] de acuerdo a la cantidad de comensales, ¿no?
+[01:02:20.940 - 01:02:36.200] Entonces el dato que hoy no existe en ese estado y la hora de cada pedido Que quiero decir que cuando se tom cuando lleg a la cocina
+[01:02:36.300 - 01:02:37.280] o sea, ¿cuándo, no?
+[01:02:37.760 - 01:02:38.560] El tiempo, ¿no?
+[01:02:38.600 - 01:02:39.220] ¿En qué momento?
+[01:02:39.560 - 01:02:40.720] ¿Cuándo llegó a la cocina?
+[01:02:41.160 - 01:02:42.240] ¿Cuándo salió?
+[01:02:42.720 - 01:02:44.180] ¿Y cuándo se entregó?
+[01:02:44.720 - 01:02:46.660] ¿Cuánto tiempo demoró todo ese ciclo?
+[01:02:47.600 - 01:02:53.200] Ese dato es justamente el que permitiría medir el tiempo de
+[01:02:53.200 - 01:02:55.000] atención en el almuerzo, ¿cierto?
+[01:02:56.460 - 01:02:58.800] Que es justamente el objetivo, ¿no?
+[01:02:58.880 - 01:02:59.900] Del negocio.
+[01:03:01.020 - 01:03:04.600] Que de alguna u otra manera se ha tenido que definir,
+[01:03:04.960 - 01:03:06.700] como también ustedes han definido sus proyectos en la
+[01:03:06.700 - 01:03:07.360] fase A, ¿no?
+[01:03:08.720 - 01:03:12.280] Por eso es clave entender que muchas veces el dato más
+[01:03:12.280 - 01:03:20.900] importante del to be es uno que prácticamente está en el asís.
+[01:03:23.200 - 01:03:24.840] ¿no?
+[01:03:24.940 - 01:03:27.580] que posiblemente no lo hayamos mapeado
+[01:03:27.580 - 01:03:29.580] es así
+[01:03:29.580 - 01:03:31.120] por eso cuando ustedes hagan los análisis
+[01:03:31.120 - 01:03:32.680] siempre vean el así y el tubi
+[01:03:32.680 - 01:03:35.280] y van a ver que van a encontrar datos que
+[01:03:35.280 - 01:03:37.360] tal vez se nos haya pasado, no registrado
+[01:03:37.360 - 01:03:39.300] y esa es la idea, revisar el así y
+[01:03:39.300 - 01:03:39.980] revisar el tubi
+[01:03:39.980 - 01:03:53.840] en caso de los proyectos que vienen ustedes desarrollando por ejemplo el de Alicor y tenemos dos proyectos de Alicor ahora que recuerdo
+[01:03:53.840 - 01:04:12.660] Sí. Este proyecto de la logística de salida, ¿sí? En el ASIS, las fuentes serían los pedidos de la plataforma digital, el stock, el stock del almacén también y las rutas de los distribuidores.
+[01:04:12.660 - 01:04:30.900] Entonces, cada uno en un sistema distinto, ¿no? Entonces, la brecha principal estaría en la agregación, quiero decir, no existe hoy una vista consolidada del stock disponible para cada pedido.
+[01:04:30.900 - 01:04:36.340] Entonces, en el 2B, esa vista se implementa, ¿no?
+[01:04:36.420 - 01:04:45.360] Y se alimenta bajo un reporte de pedidos que son prácticamente entregados completos y a tiempo, ¿no?
+[01:04:46.560 - 01:04:50.140] Entonces, lo pueden tomar como input, ¿sí?
+[01:04:50.580 - 01:04:57.500] En caso de Cineplanet, el dato que hoy falta, ¿sí?
+[01:04:57.500 - 01:04:59.860] y que el equipo necesita...
+[01:05:00.000 - 01:05:03.020] para medir su objetivo, ¿no?
+[01:05:03.240 - 01:05:08.480] Es el registro de cada intento de compra durante la preventa,
+[01:05:09.140 - 01:05:10.220] el intento de compra.
+[01:05:11.380 - 01:05:14.640] Quiero decir, ¿cuándo empezó?
+[01:05:15.060 - 01:05:16.880] ¿En qué paso se cayó?
+[01:05:16.880 - 01:05:19.760] Y si el pago se confirmó.
+[01:05:20.400 - 01:05:22.260] El tiempo que demoró prácticamente, ¿no?
+[01:05:22.600 - 01:05:26.200] Sin ese dato, no se puede calcular cuántas compras se
+[01:05:26.200 - 01:05:27.640] perdieron, ¿no?
+[01:05:27.700 - 01:05:28.640] En el extremo.
+[01:05:28.640 - 01:05:32.440] Le dejo ahí como un dato, ¿no? Un input.
+[01:05:34.080 - 01:05:41.140] En caso del proyecto de TINSA Perú, en la visualización de la CIS, ¿no?
+[01:05:41.440 - 01:05:47.760] Probablemente no exista un reporte del tiempo de cada etapa de la tasación, ¿cierto?
+[01:05:48.060 - 01:05:50.500] Seguramente, me preocupa estar atento.
+[01:05:52.720 - 01:05:57.640] Implementarlo permitiría saber si la demora está en la visita.
+[01:05:58.640 - 01:06:02.080] o en la elaboración o en la realización.
+[01:06:03.360 - 01:06:05.620] Y esa sería su línea base, ¿no?
+[01:06:05.840 - 01:06:06.460] Una métrica.
+[01:06:07.680 - 01:06:09.620] Podrían tomarlo en cuenta como impulsivo.
+[01:06:10.400 - 01:06:21.960] Bien Entonces dicho esto vamos con la pregunta A ver vamos a ver c vamos Ya sabemos qu datos necesita Gimp Fit
+[01:06:22.040 - 01:06:24.240] porque hemos hablado prácticamente del caso de Gimp Fit
+[01:06:24.240 - 01:06:26.840] en estos 3 primeros bloques.
+[01:06:26.840 - 01:06:32.240] Y dónde prácticamente vivirán estos datos.
+[01:06:33.540 - 01:06:38.560] Entonces, les pregunto, ¿quién crea?
+[01:06:40.000 - 01:06:43.620] ¿Quién consulta y quién actualiza esos datos?
+[01:06:45.020 - 01:06:45.920] ¿Qué piensan ustedes?
+[01:06:47.120 - 01:06:50.460] ¿Quién es el encargado de crearlos?
+[01:06:51.540 - 01:06:55.380] De hacer estas consultas y que actualicen estos datos
+[01:06:55.380 - 01:06:56.440] mediante las aplicaciones.
+[01:07:02.020 - 01:07:08.660] Mientras van pensando, algunos me dirán que los crean,
+[01:07:08.660 - 01:07:13.120] tanto consultan y actualizan las aplicaciones, ¿no?
+[01:07:15.540 - 01:07:18.480] Usadas posiblemente por actores del negocio.
+[01:07:19.040 - 01:07:20.920] Algunos me responderán posiblemente, ¿no?
+[01:07:21.940 - 01:07:34.860] En caso de Jim Fit ser la recepcionista Que registra al afiliado en una aplicaci Definitivamente hay una aplicaci hay un front hay un front definitivamente y hay un backend tambi
+[01:07:35.780 - 01:07:39.820] Entonces, claro, la recepcionista registra al afiliado
+[01:07:39.820 - 01:07:47.200] en la aplicación, el cliente se inscribe desde otro punto de inicio,
+[01:07:48.060 - 01:07:53.280] el supervisor consulta el reporte en un tercer punto.
+[01:07:53.280 - 01:08:01.980] Por eso, después de la arquitectura de datos, viene la arquitectura de aplicación.
+[01:08:02.960 - 01:08:16.540] Entonces, por esa razón, necesitamos saber qué aplicaciones existen hoy, cuáles faltan y cómo se conectan con los datos y con el proceso.
+[01:08:16.540 - 01:08:27.700] Con esta apertura de esta pregunta y esta profundidad de análisis, pasamos al tema 6, que es la arquitectura de aplicaciones.
+[01:08:28.400 - 01:08:28.500] ¿Ok?
+[01:08:29.900 - 01:08:30.720] Muy bien.
+[01:08:31.060 - 01:08:32.620] Entonces pasamos al tema 6.
+[01:08:35.080 - 01:08:37.320] Vamos a proyectar la laminita que tengo por aquí.
+[01:08:37.940 - 01:08:50.640] Parte de la infograf que tambi ustedes tienen en el blackboard Bueno esta infograf en realidad las he creado para ustedes no s en el Blackboard ahora que recuerdo pero las pueden descargar de esta sesi
+[01:08:52.180 - 01:08:53.580] Para que la tengan como
+[01:08:53.580 - 01:08:54.500] línea base.
+[01:08:55.980 - 01:08:57.680] Ok. Entonces.
+[01:08:59.140 - 01:09:00.080] Un segundo.
+[01:09:07.080 - 01:09:09.140] Me ha escrito el área académica.
+[01:09:10.000 - 01:09:16.900] Muy bien.
+[01:09:17.280 - 01:09:17.540] Listo.
+[01:09:17.860 - 01:09:18.380] Respondido.
+[01:09:18.960 - 01:09:19.140] OK.
+[01:09:19.480 - 01:09:21.900] Entonces, el tema 6, ¿sí?
+[01:09:22.020 - 01:09:23.740] Hablamos de la arquitectura de aplicación.
+[01:09:23.820 - 01:09:25.280] Ya hemos hablado de arquitectura de datos.
+[01:09:26.420 - 01:09:30.460] Ahora pasamos a este último tema de la sesión de ahora.
+[01:09:31.880 - 01:09:36.120] Vamos a hablar de objetivos, pasos, entradas, salidas y
+[01:09:36.120 - 01:09:37.780] componentes, ¿sí?
+[01:09:37.780 - 01:09:44.640] La arquitectura de aplicación, vamos a entrar siempre en los temas teóricos en esta primera parte.
+[01:09:45.780 - 01:09:56.300] Cuando hablamos de arquitectura de aplicación, describe patrones y técnicas que se usan justamente para diseñar y desarrollar aplicaciones, ¿sí?
+[01:09:57.120 - 01:10:00.000] Y que de alguna u otra manera proporcionan...
+[01:10:00.000 - 01:10:08.740] un plan y prácticas bastante recomendadas para que la aplicación esté bien estructurada.
+[01:10:08.740 - 01:10:10.220] Ese es el objetivo principal.
+[01:10:11.620 - 01:10:19.000] Entonces, dentro del manual que ustedes también tienen del curso en el Blackboard,
+[01:10:19.000 - 01:10:46.200] Menciona dos patrones de diseño, que son soluciones replicables a problemas conocidos y distingue el frontend, que es la experiencia del usuario con la aplicación, es la parte bonita, y del backend, que da el acceso a los datos.
+[01:10:46.200 - 01:10:50.100] Mediante el backend vamos a poder visualizar esos datos.
+[01:10:52.340 - 01:11:02.180] Entonces, y no solamente vamos a tener acceso a los datos, sino también a los servicios y a otros sistemas más que podamos integrarnos mediante el backend.
+[01:11:03.700 - 01:11:24.000] Entonces ahora TOGAF nos dice la arquitectura de aplicaci tiene una mirada m amplia que el dise de un solo software Entonces recuerden lo que mencionamos en la semana 1
+[01:11:24.000 - 01:11:28.360] Las aplicaciones no se describen como un software complejo,
+[01:11:28.720 - 01:11:34.800] sino como grupos lógicos de capacidades y servicios que realmente sirven
+[01:11:34.800 - 01:11:37.440] para cumplir objetivos en voz.
+[01:11:37.440 - 01:12:02.520] Esa es la razón de ser, ¿sí? Entonces, el arquitecto empresarial se pregunta, ¿no? Tiene que preguntarse, ¿no? ¿Qué aplicaciones existen? ¿No? ¿Qué proceso soporta cada una de ellas? ¿Cómo se comunican entre sí? Y, claro, ¿con qué datos? ¿Cierto?
+[01:12:02.520 - 01:12:36.240] qu falta para soportar el tubi Esas son las preguntas claves del arquitecto por qu es importante saber estas preguntas claves Porque como vimos En la arquitectura la semana anterior que justamente tambi habl el desorden de aplicaciones Es uno de los mayores costos ocultos de una organizaci y peor a si no hay gobierno de las aplicaciones Porque normalmente a veces el negocio se llena de aplicaciones
+[01:12:36.240 - 01:12:39.540] que nunca han sido gobernadas por tecnología.
+[01:12:40.200 - 01:12:41.160] Peor aún, ¿no?
+[01:12:42.700 - 01:12:45.940] ¿Y por qué sirve? ¿Para qué sirve identificar y saberlo?
+[01:12:46.860 - 01:12:50.760] Según el manual, también nos dice que sus objetivos son dos.
+[01:12:50.760 - 01:12:56.160] que son desarrollar una arquitectura de aplicación de destino
+[01:12:56.160 - 01:12:58.680] que sea funcional, ¿no?
+[01:12:58.720 - 01:13:00.560] La arquitectura de negocio funcional,
+[01:13:01.020 - 01:13:03.400] porque al negocio le interesa que sea funcional, ¿no?
+[01:13:03.400 - 01:13:04.480] La parte del front-end.
+[01:13:04.860 - 01:13:07.020] Y que obviamente se vean los datos que ellos necesitan.
+[01:13:08.180 - 01:13:09.900] Entonces, ¿no?
+[01:13:10.380 - 01:13:15.020] Hablábamos que justamente sus objetivos son dos,
+[01:13:15.020 - 01:13:15.760] como les decía,
+[01:13:16.440 - 01:13:20.500] que es justamente desarrollar esta arquitectura de aplicaciones,
+[01:13:20.500 - 01:13:21.960] de destino, ¿no?
+[01:13:22.300 - 01:13:23.660] Se ha enfocado en
+[01:13:23.660 - 01:13:25.140] foco funcional
+[01:13:25.140 - 01:13:28.360] de cara a negocio,
+[01:13:28.400 - 01:13:30.440] ¿no? Como también identificar
+[01:13:30.440 - 01:13:31.720] estos componentes
+[01:13:31.720 - 01:13:34.300] que vienen a ser los candidatos para la
+[01:13:34.300 - 01:13:36.240] nueva arquitectura, ¿no? Basándose
+[01:13:36.240 - 01:13:38.000] justamente en el análisis de brechas.
+[01:13:38.180 - 01:13:52.760] Por eso es muy importante el an de brechas que ustedes han hecho han realizado esos proyectos Entonces los pasos a realizar ser Primero realizar el an de brechas
+[01:13:53.500 - 01:13:57.960] Definir los componentes que conforman el plan del itinerario, ¿no?
+[01:13:58.740 - 01:14:01.240] Resolver impactos, ¿no?
+[01:14:01.380 - 01:14:04.840] Si es que hay impactos en lo que va del panorama de arquitectura.
+[01:14:05.720 - 01:14:08.720] Hacer una revisión formal con los stakeholders, ¿no?
+[01:14:08.720 - 01:14:10.560] Un equipo de negocio, definitivamente.
+[01:14:12.080 - 01:14:17.080] Finalizar la arquitectura de aplicaciones y crear el documento de arquitectura, finalmente, ¿no?
+[01:14:17.080 - 01:14:23.420] Entonces, sus entradas incluyen la petición, ¿sí?
+[01:14:23.500 - 01:14:30.780] Del trabajo de arquitectura, prácticamente, que está enfocado en la evaluación de capacidades, ¿no?
+[01:14:30.820 - 01:14:35.440] En el plan de comunicación, el modelo organizacional también de la empresa,
+[01:14:36.440 - 01:14:39.760] el marco referencial que tiene que estar adaptado, ¿no?
+[01:14:40.520 - 01:14:43.420] Los principios de aplicación, tienen que saberlos,
+[01:14:44.000 - 01:14:46.000] la visión de arquitectura, ¿no?
+[01:14:46.000 - 01:14:49.120] Y los repositorios, ¿cuántos repositorios tiene la empresa?
+[01:14:51.080 - 01:14:53.520] ¿No? Y sus salidas también, ¿no?
+[01:14:53.600 - 01:14:56.800] Que son la declaración del trabajo de arquitectura,
+[01:14:57.320 - 01:15:00.000] prácticamente las propuestas, ¿no?
+[01:15:00.000 - 01:15:06.300] de aplicación validados también no el documento preliminar también que es que de definición de
+[01:15:06.300 - 01:15:11.320] la arquitectura y que se pueda actualizar en el tiempo y los resultados definitivamente
+[01:15:11.320 - 01:15:18.240] del análisis de brechas que sí o sí se tiene que tener documentado entonces estos componentes de
+[01:15:18.240 - 01:15:23.880] aplicación sino cuando nos referimos a estos componentes de aplicación el primer producto
+[01:15:23.880 - 01:15:28.880] práctico es el inventario cuando hablamos de componentes de aplicación nos referimos al
+[01:15:28.880 - 01:15:35.780] el inventario. Dentro del manual indica que se debe listar todas las aplicaciones y detallar
+[01:15:35.780 - 01:15:46.960] cada componente con su descripción y su código único. ¿Sí? Su ejemplo dentro del material nos
+[01:15:46.960 - 01:15:53.000] dice que de una empresa comercial, ¿sí? La empresa comercial tiene cuatro componentes.
+[01:15:53.000 - 01:15:59.640] ¿Sí? Nos hace referencia a Excel, ¿sí?
+[01:16:00.380 - 01:16:03.860] Usado para toda la gestión comercial, ¿no?
+[01:16:03.880 - 01:16:06.740] Porque todo el frente comercial lo utiliza Excel.
+[01:16:08.320 - 01:16:27.860] Enfocado tambi para poder tener los prospectos tambi ayuda a ordenar los pedidos y facturaci no luego est tambi otro componente que es el power point no estaba justamente como repositorio de informaci de
+[01:16:27.860 - 01:16:36.840] productos y para generar cotizaciones luego está el google drive que la mayoría lo conoce
+[01:16:36.840 - 01:16:48.540] Usado para respaldos y para todo lo que son las gestiones o los gestores de accesos a los archivos desde cualquier lugar que podamos compartir o en privado también.
+[01:16:48.540 - 01:17:06.100] Y luego está como cuarto componente, ¿no? Es las aplicaciones de comunicación como WhatsApp, ¿no? Ya sea también el Skype y otros medios de comunicación que se puedan usar en la empresa.
+[01:17:07.100 - 01:17:09.760] Entonces, eso cuando hablamos de componentes de aplicación,
+[01:17:09.840 - 01:17:11.560] nos referimos a estos 4 componentes.
+[01:17:12.540 - 01:17:15.160] En el caso de GymFit, ¿sí?
+[01:17:15.260 - 01:17:17.340] A ver, vamos a aterrizarlo con el caso de GymFit.
+[01:17:17.780 - 01:17:19.480] El inventario, así es, ¿no?
+[01:17:19.620 - 01:17:21.760] Como hablábamos, y el caso lo dice, ¿no?
+[01:17:21.760 - 01:17:23.640] Tiene MySQL como base de datos.
+[01:17:24.420 - 01:17:37.220] El Excel para toda la gesti de atenci al cliente Nos dice que utilizan el Excel el Dropbox para almacenar los archivos En internet y aplicaciones de comunicaci como Gmail
+[01:17:37.960 - 01:17:39.940] el Outlook, WhatsApp, ¿no?
+[01:17:39.940 - 01:17:40.900] Y también utilizan Zoom.
+[01:17:43.580 - 01:17:48.520] Entonces, ese es el caso para darles el ejemplo con GymFit, ¿no?
+[01:17:48.520 - 01:17:55.780] Entonces, ¿qué nos dice sobre, cuando hablamos del inventario, no?
+[01:17:56.100 - 01:17:59.860] A ver, en caso de GFIT, no tiene una aplicación diseñada, ¿no?
+[01:17:59.900 - 01:18:04.600] Para su proceso de inscripción, como bien lo habíamos relatado en semanas anteriores.
+[01:18:05.140 - 01:18:08.800] Lo hace con una herramienta de oficina, ¿no?
+[01:18:08.840 - 01:18:09.720] Y de comunicación.
+[01:18:10.980 - 01:18:16.980] Entonces, esto es muy común en empresas medianas del Perú, ¿sí?
+[01:18:16.980 - 01:18:51.140] Y no estamos hablando que est mal En s El problema es que esas herramientas no garantizan la trazabilidad Ese es el principal problema Ni la integridad de los datos Eso es el punto de quiebre Y obligan a copiar informaci de un lado a otro Y ah es donde se producen errores en cuanto a los datos Que hablamos de los datos duplicados por ejemplo ya y a los casos por ejemplo ac en Per uno de los casos
+[01:18:51.140 - 01:18:52.700] que quiero comentarles es la empresa
+[01:18:52.700 - 01:18:55.140] que vive en
+[01:18:55.140 - 01:18:57.140] bueno, las empresas mejor dicho porque la mayoría vive
+[01:18:57.140 - 01:18:58.640] en Excel y WhatsApp
+[01:18:58.640 - 01:18:59.660] hoy en día
+[01:18:59.660 - 01:19:03.440] y esto está bastante enfocado en muchas pymes
+[01:19:03.440 - 01:19:05.360] y es normal
+[01:19:05.360 - 01:19:06.860] entonces
+[01:19:06.860 - 01:19:08.820] bueno, las pymes y también
+[01:19:08.820 - 01:19:12.540] empresas medianas, ¿no? Medianas aquí en Perú, que gestionan
+[01:19:12.540 - 01:19:16.780] justamente sus ventas con un Excel compartido. Es así, esa
+[01:19:16.780 - 01:19:20.060] es la vida real, ¿no? Y coordinan sus pedidos por grupos
+[01:19:20.060 - 01:19:23.320] en WhatsApp, ¿no? En WhatsApp Business, ¿no? Entonces,
+[01:19:23.860 - 01:19:27.160] funciona mientras la empresa sea pequeña. Entonces, los que
+[01:19:27.160 - 01:19:31.500] están trabajando en PyMEs, ok, avancemos ahí, pero también
+[01:19:31.500 - 01:19:34.940] pueden proponer, ¿no? Este, su evolución. Eso sería bueno.
+[01:19:35.820 - 01:19:37.880] Entonces, ¿qué pasa?
+[01:19:38.040 - 01:19:40.940] OK, cuando es una empresa pequeña, bien, todo fluye.
+[01:19:42.000 - 01:19:46.480] Pero cuando crece, aparecen justamente estas versiones
+[01:19:46.480 - 01:19:47.340] distintas, ¿no?
+[01:19:47.340 - 01:19:52.180] Del mismo archivo, pedidos que se pierden en el chat y nadie
+[01:19:52.180 - 01:19:54.240] sabe cuál es el dato correcto, ¿no?
+[01:19:54.660 - 01:19:55.500] Es lo peor.
+[01:19:57.080 - 01:20:00.000] Entonces, el primer paso para salir, ¿no?
+[01:20:00.000 - 01:20:08.600] De este punto, no es comprar un RP, sino ¿qué piensan ustedes, clase?
+[01:20:09.300 - 01:20:11.320] ¿Creen ustedes que es hacer ese?
+[01:20:11.540 - 01:20:14.060] ¿Qué hizo en este caso de las empresas, no?
+[01:20:14.240 - 01:20:17.140] Que estamos hablando de lo que realmente pasa hoy en día.
+[01:20:17.980 - 01:20:22.920] ¿Creen ustedes que, claro, la solución no es comprar un RP porque es carísimo, no?
+[01:20:22.980 - 01:20:27.380] Y peor si tenemos una empresa pequeña, no va a gastar tanto dinero en esa plataforma.
+[01:20:27.380 - 01:20:33.400] Pero lo primero que tiene que hacer es, de verdad, enfocarse en el inventario de componentes, ¿cierto?
+[01:20:33.800 - 01:20:35.820] ¿Están de acuerdo con esa premisa?
+[01:20:37.120 - 01:20:38.560] ¿La hacen? A ver, los leo por aquí.
+[01:20:40.740 - 01:20:44.380] Vean la importancia del inventario de componentes.
+[01:20:46.780 - 01:20:48.160] Y preguntarse, ¿no?
+[01:20:49.460 - 01:20:54.460] Para cada uno del proceso, ¿no?
+[01:20:54.460 - 01:20:57.620] qué proceso soporta y qué datos maneja.
+[01:20:59.220 - 01:21:00.520] Trabajar en ese inventario.
+[01:21:01.820 - 01:21:02.540] Eso es lo principal.
+[01:21:02.800 - 01:21:04.780] Antes de irse a la solución, ¿no?
+[01:21:04.780 - 01:21:20.360] Porque siempre lo que normalmente pasa es que no profundizamos en el an No sabemos cu es el inventario ni lo hemos pedido qu estamos pensando En la soluci en un ERP pero no saben cu cuesta Millones
+[01:21:21.480 - 01:21:24.600] Entonces, inteligentemente, ustedes que están llevando este curso,
+[01:21:24.600 - 01:21:28.100] tienen que pensar siempre en el inventario de componentes.
+[01:21:29.240 - 01:21:29.340] ¿Sí?
+[01:21:31.060 - 01:21:32.220] ¿Ya están de acuerdo con ello?
+[01:21:32.480 - 01:21:33.000] ¿Está claro?
+[01:21:33.180 - 01:21:33.900] ¿Clase hasta ahora?
+[01:21:34.740 - 01:21:35.920] A ver, los veo por aquí en el chat.
+[01:21:36.560 - 01:21:36.760] ¿Sí?
+[01:21:36.940 - 01:21:37.380] ¿Lis Arturo?
+[01:21:37.620 - 01:21:38.060] Muy bien.
+[01:21:38.280 - 01:21:38.660] Excelente.
+[01:21:38.660 - 01:21:40.520] Perfecto
+[01:21:40.520 - 01:21:42.760] Bien, no van a salir capos ustedes
+[01:21:42.760 - 01:21:43.780] De este curso
+[01:21:43.780 - 01:21:46.840] Ok, muy bien, entonces
+[01:21:46.840 - 01:21:48.180] Dicho eso
+[01:21:48.180 - 01:21:50.560] Que quede bastante claro
+[01:21:50.560 - 01:21:52.840] ¿Cómo lo podrían
+[01:21:52.840 - 01:21:54.860] ¿Cómo ustedes podrían aplicar este input
+[01:21:54.860 - 01:21:56.740] Que les acabo de dar en sus proyectos?
+[01:21:56.920 - 01:21:57.820] Vamos a tocar a ver
+[01:21:57.820 - 01:21:59.920] Algunos de los proyectos
+[01:21:59.920 - 01:22:04.400] A ver
+[01:22:04.400 - 01:22:07.280] Estoy acá sorteando los proyectos
+[01:22:07.280 - 01:22:14.140] Ok, vamos a tocar el proyecto de la agrícola Don Ricardo.
+[01:22:14.480 - 01:22:14.620] Ok.
+[01:22:16.380 - 01:22:22.160] Es probable, sí, que el ASIS tenga herramientas de seguimiento de campo, ¿no?
+[01:22:22.520 - 01:22:35.560] Sistemas de riesgos y registros de calidad en planta Que no se comuniquen seguramente Entonces tendr que inventariarlos
+[01:22:35.560 - 01:22:38.560] Con su código, con el primer paso,
+[01:22:39.100 - 01:22:40.800] para decidir, ¿no?
+[01:22:40.880 - 01:22:43.940] Cuál se mantiene, cuál se integra
+[01:22:43.940 - 01:22:46.140] y cuál se reemplaza, ¿cierto?
+[01:22:47.180 - 01:22:48.880] Eso sería lo primero que haríamos,
+[01:22:49.100 - 01:22:51.100] pensando siempre en el inventario, ¿no?
+[01:22:51.100 - 01:23:15.100] En caso de la minera Las Bambas, que también es un proyecto que me habían compartido, ¿no? El inventario incluiría el centro de operaciones remoto, ¿no? Y el monitoreo en línea, ¿no? Que justamente mencionaron en su cadena de valor. Entonces, junto con los sistemas de despacho y de comercialización.
+[01:23:15.100 - 01:23:36.100] Entonces, la pregunta de arquitectura sería si esas aplicaciones comparten hoy la información, ¿no? Del concentrado, ¿no? Que está acumulado, ¿no? O si cada área la lleva por separado. Eso sería lo primero a responder, ¿sí? Para poder avanzar con esta actividad.
+[01:23:36.600 - 01:23:38.120] En el caso de las tiendas más, ¿no?
+[01:23:38.120 - 01:23:54.660] El inventario ASIS incluir el sistema de punto de venta El RP y el control de inventarios centralizados Con el equipo claro que ya se mencion
+[01:23:55.620 - 01:24:00.240] Además que las herramientas de comunicación entre tiendas y supervisión, ¿no?
+[01:24:00.240 - 01:24:01.160] Que hay que tener en cuenta.
+[01:24:01.900 - 01:24:08.740] Y si el 2B contempla programar al personal según la fluencia por hora,
+[01:24:08.740 - 01:24:12.340] aparecerá seguramente una aplicación nueva.
+[01:24:13.860 - 01:24:16.440] Está enfocado tal vez a la planificación de turnos,
+[01:24:16.540 - 01:24:17.400] posiblemente, ¿no?
+[01:24:18.560 - 01:24:21.640] Entonces, ahí tienen ideas para que puedan seguir avanzando
+[01:24:21.640 - 01:24:24.300] con lo que estamos aprendiendo el día de hoy, ¿no?
+[01:24:26.280 - 01:24:27.920] El siguiente bloque que tenemos
+[01:24:27.920 - 01:24:33.380] para poder avanzar con el tema
+[01:24:33.380 - 01:24:35.780] y darnos este espacio para desarrollar la actividad,
+[01:24:35.780 - 01:24:40.780] Vamos a darle la capa de una aplicación, ¿sí?
+[01:24:41.720 - 01:24:45.380] Y luego tenemos el diagrama de casos de uso.
+[01:24:47.040 - 01:24:50.780] Vamos a hablar también un poquito del análisis de brechas de las aplicaciones.
+[01:24:52.760 - 01:24:55.940] Y con ello terminamos, ¿sí?
+[01:24:56.000 - 01:24:57.020] Para entrar a la actividad.
+[01:24:58.380 - 01:24:58.660] A ver.
+[01:24:58.660 - 01:24:58.760] A ver.
+[01:25:00.000 - 01:25:07.420] Entonces, cuando hablamos de las capas de una aplicación,
+[01:25:07.900 - 01:25:13.100] dentro del manual describe 3 capas.
+[01:25:13.680 - 01:25:16.300] La capa de presentación, que seguramente ustedes ya la
+[01:25:16.300 - 01:25:21.860] conocen, capa de presentación, que está justamente enfocada en
+[01:25:21.860 - 01:25:24.120] la parte de, en el cliente, ¿no?
+[01:25:24.120 - 01:25:28.080] Y también en la parte del servidor, ¿sí?
+[01:25:28.080 - 01:25:34.160] Lo que quiero decir es que recoge la información del usuario y lo envía, ¿no?
+[01:25:34.240 - 01:25:43.620] Manda la información a la capa de proceso, recibe los resultados, genera la presentación y la muestra al usuario.
+[01:25:45.160 - 01:25:45.440] ¿Sí?
+[01:25:46.240 - 01:25:50.880] La capa de proceso, que es el servidor web, ¿no?
+[01:25:50.960 - 01:25:55.080] Quiero decir, recibe los datos de la capa de presentación.
+[01:25:55.080 - 01:26:05.920] luego interactúa con la capa de datos y devuelve los resultados procesados. Y la tercera capa,
+[01:26:06.020 - 01:26:24.280] que es la capa de datos Que es el servidor de datos Que almacena recupera y mantiene los datos y tambi los asegura Y que est correctamente integrados Entonces tenemos esas 3 capas Cuando hablamos de las capas de aplicaci vienen a ser esas 3
+[01:26:24.280 - 01:26:51.980] En caso de, a ver, si utilizamos la lógica, esta lógica con GFIT, ¿sí? Está el cliente, ¿no? Con el navegador, ¿no? Que envía una petición al servidor de internet, ese servidor se conecta con una página web, posiblemente PHP, con un servidor web, ¿no? Apache posiblemente.
+[01:26:51.980 - 01:26:55.640] y con un servidor de base de datos, seguramente MySuite, ¿no?
+[01:26:56.480 - 01:27:02.100] Entonces, administrado posiblemente por un admin, ¿no?
+[01:27:02.100 - 01:27:06.920] Y el resultado devuelve al cliente un HTML, ¿no?
+[01:27:06.960 - 01:27:09.520] Con un JavaScript para la interacción.
+[01:27:10.680 - 01:27:13.480] Esto es haciendo el ejemplo con Gimp Fit, ¿no?
+[01:27:13.640 - 01:27:17.900] Entonces, me preguntarán, ¿no, Mí?
+[01:27:17.980 - 01:27:19.780] ¿Por qué separamos en capas?
+[01:27:19.780 - 01:27:35.180] Bueno lo separamos en capas porque cada capa puede cambiar si romper a la otra capa Si ma Jim Fit quiere una aplicaci m
+[01:27:35.580 - 01:27:40.600] puede crear una nueva capa de presentación
+[01:27:40.600 - 01:27:46.000] que use la misma capa de proceso y los mismos datos.
+[01:27:47.500 - 01:27:50.420] Esto significa que la arquitectura por capas
+[01:27:50.420 - 01:27:52.520] es la base técnica, ¿no?
+[01:27:52.620 - 01:27:55.740] Del principio de reutilización.
+[01:27:57.120 - 01:28:00.540] Quiero decir, el mismo servicio, los mismos canales.
+[01:28:01.960 - 01:28:05.260] Esa es la razón para por qué tenemos que verlo por capas, ¿no?
+[01:28:07.540 - 01:28:10.060] Cuando hablamos del diagrama de casos de uso,
+[01:28:10.180 - 01:28:12.280] de arquitectura, de aplicaciones,
+[01:28:14.160 - 01:28:16.740] la semana pasada hicimos casos, bueno,
+[01:28:16.760 - 01:28:18.600] hablamos de los casos de uso, ustedes lo han hecho,
+[01:28:18.600 - 01:28:26.940] su actividad, ahora los hacemos de las aplicaciones, ¿no?
+[01:28:26.940 - 01:28:32.240] Entonces, en el manual también hay un diagrama,
+[01:28:32.300 - 01:28:33.060] hay una figura, ¿no?
+[01:28:33.360 - 01:28:35.140] Donde muestra 2 actores, ¿no?
+[01:28:35.540 - 01:28:37.720] Bueno, con el caso de Gimp Fit, ¿no?
+[01:28:38.000 - 01:28:39.480] La recepcionista, ¿no?
+[01:28:39.580 - 01:28:58.460] Con los casos de uso que pr es filtrarles prospecto prospecto El cliente de la base de datos Por ingreso futuro del mismo cliente o por correo tambi puede ser Y crea un nuevo archivo actualizado De afiliados
+[01:28:58.460 - 01:29:18.420] Entonces, y el otro actor es el consultor. Con los casos de uso, que viene a ser compartir la información de la base de datos, ¿sí? Como la relación de afiliados y matriculados. Y también auditar la ejecución del proyecto de software, ¿no? Ese es el rol de auditor.
+[01:29:18.420 - 01:29:46.120] Entonces, la diferencia, porque les he contado estos 2 actores, la diferencia son los casos de uso del negocio, ¿no? Es que aquí el resultado lo produce una aplicación. En el negocio, la recepcionista atiende al cliente. En la aplicación, la recepcionista registra al afiliado en el sistema.
+[01:29:46.120 - 01:29:47.720] ¿Sí?
+[01:29:48.240 - 01:29:57.100] Ese paso del negocio a la aplicación es el que convierte los procesos en requerimientos de software.
+[01:29:58.300 - 01:29:59.140] ¿Sí?
+[01:30:00.000 - 01:30:04.140] Eso es, en temas simples, ¿ok?
+[01:30:06.300 - 01:30:13.380] Luego, cuando hablamos de casos de uso, y siempre es importante cuando ustedes empiezan a diseñar ya la arquitectura,
+[01:30:16.140 - 01:30:20.680] tener siempre, bueno, que nos pide siempre arquitectura es tener un caso de uso, ¿no?
+[01:30:21.040 - 01:30:26.320] Como que prácticamente es un flujo, un caso de uso que viene a ser relacionado a la SIS, ¿no?
+[01:30:26.320 - 01:30:31.400] Cómo actualmente es el registro de inscripciones,
+[01:30:31.520 - 01:30:33.580] como les acabo de comentar, de la gestionista, ¿no?
+[01:30:34.260 - 01:30:35.940] Entonces, en base a ese caso de uso,
+[01:30:36.300 - 01:30:41.120] arquitectura puede plantear cuál es el ASIS, ¿no?
+[01:30:41.120 - 01:30:43.780] Y cuál podría ser el TUBI, ¿no?
+[01:30:44.240 - 01:30:47.280] Siempre parte por recomendación, por un caso de uso.
+[01:30:49.100 - 01:30:49.340] ¿OK?
+[01:30:49.800 - 01:30:50.080] Bien.
+[01:30:50.400 - 01:30:54.380] Entonces, cuando hablamos del análisis de brechas de
+[01:30:54.380 - 01:30:56.120] aplicaciones, ¿no?
+[01:30:56.320 - 01:31:04.300] Dentro del manual presenta las brechas con tres textos y una matriz.
+[01:31:05.120 - 01:31:21.820] En la CIS mencionan a la CIS como no tener una aplicaci dise para el proceso de inscripci si es el caso lo ponemos como caso incrementa Habr un incremento importante del tiempo de atenci
+[01:31:22.060 - 01:31:24.080] como lo hablábamos hace varias semanas, ¿no?
+[01:31:24.580 - 01:31:27.380] Entonces, no permite, ¿no?
+[01:31:27.420 - 01:31:29.360] Garantizar la trazabilidad de la información.
+[01:31:29.360 - 01:31:35.580] Y obliga a usar múltiples formas de comunicación, ¿no?
+[01:31:35.660 - 01:31:38.720] Y de información hacia el cliente, entre áreas, ¿no?
+[01:31:38.720 - 01:31:56.460] Entonces, el 2B, ¿no? En el proceso de inscripción, se actualizaría, ¿no? Se actualiza o se actualizaría justamente la información en un software. En este software que hablábamos que era de gestión de gimnasios, ¿no?
+[01:31:56.460 - 01:32:07.240] Que se sincroniza con otros software especializados en la inscripción de afiliados, ¿no? Con pagos con tarjeta de crédito y otro tipo de pagos, ¿no? Otras billeteras digitales.
+[01:32:07.240 - 01:32:15.760] Y el proyecto tecnológico registra la información de los clientes inscritos en el software de inscripción
+[01:32:15.760 - 01:32:24.860] y unificaría en el software de gestión que prácticamente almacena los datos.
+[01:32:25.320 - 01:32:42.760] Ese es el principal punto en caso del tubing Entonces dentro de la matriz que tambi menciona el material se tiene pintado las filas de las aplicaciones de este flujo ASIS
+[01:32:42.760 - 01:33:02.900] Por ejemplo, se tienen los módulos de precios, ¿no? Precios, están los módulos de venta, la aplicación del sector también de barras, ¿no? La aplicación de descuentos. También está pintado el Windows, el antivirus y la aplicación de impresión.
+[01:33:02.900 - 01:33:08.620] Entonces, también nos pinta el to be, bueno, y las columnas como aplicaciones.
+[01:33:08.800 - 01:33:14.420] Y el to be aparecen los mismos verbos, ¿no?
+[01:33:14.880 - 01:33:20.240] Quiero decir, se maneja el módulo de precios, se maneja el módulo de ventas,
+[01:33:20.600 - 01:33:23.920] se mantiene el lector de barras, los descuentos, ¿no?
+[01:33:24.180 - 01:33:25.780] Se cambia todo lo que acabo de mencionar.
+[01:33:25.780 - 01:33:30.500] Pero fíjense en algo muy real, ¿no?
+[01:33:30.500 - 01:33:35.740] Que la mayor parte de las aplicaciones se mantienen, ¿no?
+[01:33:36.240 - 01:33:39.840] Entonces, una buena arquitectura no reemplaza todo.
+[01:33:42.360 - 01:33:51.960] Cambia solo lo que realmente se necesita o es necesario para cerrar la brecha
+[01:33:53.440 - 01:33:53.560] ¿Sí?
+[01:33:54.360 - 01:33:55.980] Eso es importantísimo, ¿no?
+[01:33:55.980 - 01:33:58.900] Por eso cuando se realizan los casos de uso,
+[01:33:59.160 - 01:34:02.420] se mapean siempre las aplicaciones que utilizan para
+[01:34:02.420 - 01:34:05.640] llevar a cabo ese caso de uso que es un flujo posiblemente
+[01:34:05.640 - 01:34:06.040] asís.
+[01:34:07.360 - 01:34:07.480] ¿No?
+[01:34:07.480 - 01:34:10.960] Y no quiere decirle que vamos a cambiar todas las aplicaciones, ¿no?
+[01:34:11.200 - 01:34:13.060] Si no es prácticamente un proyecto sin fin.
+[01:34:14.240 - 01:34:16.940] Si no hay que evaluar correctamente con cuál se conectan,
+[01:34:17.460 - 01:34:22.360] con cuál podrían descartarse o cuáles son nuevas también de conectarse, ¿no?
+[01:34:22.640 - 01:34:27.620] Por eso es muy importante pintar correctamente la SIS
+[01:34:27.620 - 01:34:33.780] y también saber qué aplicaciones utilizan al día de hoy para poder desarrollar esa SIS, ¿no?
+[01:34:33.780 - 01:34:36.900] Y en el Tubi posiblemente se automatizarán cosas, ¿no?
+[01:34:36.900 - 01:34:45.420] de esas aplicaciones o tal vez no dependiendo de la complejidad si vamos con uno de los casos por
+[01:34:45.420 - 01:34:51.720] ejemplo en perú todos conocemos ya que utilizamos ya pe y la arquitectura arquitectura no de
+[01:34:51.720 - 01:35:00.000] aplicaciones en un banco cuando el bcp no esté creo ya que tomó una decisión de arquitectura de aplicar
+[01:35:00.000 - 01:35:02.560] aplicación muy clara.
+[01:35:03.440 - 01:35:04.160] ¿Cuál fue?
+[01:35:04.960 - 01:35:06.980] Construir una aplicación nueva.
+[01:35:07.760 - 01:35:09.620] Eso fue lo que dijo, nueva, ¿no?
+[01:35:09.780 - 01:35:14.500] Con su propio equipo, con su propia capa de presentación y
+[01:35:14.500 - 01:35:15.660] de proceso, ¿no?
+[01:35:15.760 - 01:35:18.340] Y que de alguna u otra manera se conectara con los sistemas
+[01:35:18.340 - 01:35:22.540] centrales del banco mediante servicios controlados.
+[01:35:23.140 - 01:35:24.040] Importante, ¿no?
+[01:35:24.840 - 01:35:26.420] Manejar el control, la seguridad.
+[01:35:26.420 - 01:35:48.000] Entonces, esa separación, ¿sí? Les permitió lanzar funcionalidades con una velocidad que el core bancario por sí solo no hubiera permitido. ¿Saben lo complejo que es, no? Conectarse con el core bancario, por ejemplo, los que están haciendo el caso de Interbank, ¿no? Es complejo.
+[01:35:48.000 - 01:36:02.520] Y, claro, tomar estas decisiones a nivel de arquitectura, miren la velocidad que les brinda, ¿no? Y el éxito que viene prácticamente ya cantado en el proyecto, como ya te, ¿no? Ya está en varios países.
+[01:36:03.740 - 01:36:21.080] Pero siempre teniendo claridad en que bajo servicios controlados eso tambi es clave entonces es la l y aqu lo recalco mucho Es la l de las capas
+[01:36:21.140 - 01:36:24.900] Que prácticamente han sido llevadas a escala, ¿no?
+[01:36:25.740 - 01:36:29.020] Un buen canal, o bueno, un canal nuevo, ¿sí?
+[01:36:29.060 - 01:36:33.000] Es un canal nuevo y nuevos servidores también, ¿no?
+[01:36:34.200 - 01:36:37.680] Apoyados justamente en datos que ya existían, ¿no?
+[01:36:37.680 - 01:36:38.960] Porque no eran datos nuevos,
+[01:36:38.960 - 01:36:42.220] eran datos de los clientes que ya se tenían,
+[01:36:42.460 - 01:36:47.240] pero que no los volvían como clientes potenciales, ¿no?
+[01:36:47.440 - 01:36:48.840] ¿Y qué es lo que hicieron con YAPE?
+[01:36:49.940 - 01:36:54.460] Transformar a esos clientes que prácticamente estaban como que
+[01:36:54.460 - 01:36:55.500] en una lista, ¿no?
+[01:36:55.500 - 01:36:56.860] En clientes potenciales.
+[01:36:57.380 - 01:36:57.900] Eso es.
+[01:36:59.240 - 01:36:59.440] ¿OK?
+[01:37:01.260 - 01:37:01.820] OK.
+[01:37:02.160 - 01:37:02.420] Bien.
+[01:37:02.800 - 01:37:08.460] Entonces, dicho esto, vamos con la última pregunta.
+[01:37:08.960 - 01:37:10.760] Una pregunta para reflexionar todos.
+[01:37:12.680 - 01:37:18.400] ¿Por qué creen que TOGAF trabaja datos y aplicaciones en la misma
+[01:37:18.400 - 01:37:19.340] fase C?
+[01:37:20.540 - 01:37:36.380] por qu el orden el orden Que habl justamente de datos datos luego aplicaci Es recomendado Hacer primero Que habl que justamente eran los datos
+[01:37:36.540 - 01:37:36.840] ¿Por qué?
+[01:37:37.700 - 01:37:38.640] Porque creen clase.
+[01:37:39.120 - 01:37:40.680] Todas las respuestas son correctas.
+[01:37:41.360 - 01:37:44.180] Igual vamos a complementar lo que ustedes nos puedan aportar.
+[01:37:46.320 - 01:37:50.540] Mientras van pensando y van escribiendo aquí en el chat lo que piensan.
+[01:37:53.540 - 01:37:54.980] En base a la pregunta, ¿no?
+[01:37:54.980 - 01:38:01.660] Que decíamos, ¿por qué creen que TODA trabaja datos y aplicaciones en la misma fase C?
+[01:38:02.960 - 01:38:03.220] ¿No?
+[01:38:03.580 - 01:38:05.260] ¿Y por qué en ese orden, no?
+[01:38:05.380 - 01:38:08.300] Que esa recomendación, que primero sean los datos.
+[01:38:10.460 - 01:38:20.020] Pues seguramente algunos pensarán, porque datos y aplicaciones son inseparables, me dirán algunos, ¿no?
+[01:38:20.520 - 01:38:21.080] Posiblemente.
+[01:38:21.080 - 01:38:25.940] Pues, una aplicación existe, ¿no?
+[01:38:26.140 - 01:38:32.220] Existe para capturar, transformar y mostrar datos, ¿no?
+[01:38:34.220 - 01:38:52.380] Entonces y los datos solo se crean y se usan A trav de aplicaciones Por eso forman juntos los sistemas de informaci
+[01:38:54.240 - 01:39:07.140] Y ahora, el orden, ¿no? Porque ese orden y ese orden que lo recomienda, primero los datos, pues responde a que los datos son más estables, ¿no?
+[01:39:07.140 - 01:39:08.620] Como bien lo habíamos definido.
+[01:39:09.060 - 01:39:10.560] Y duradero, también les mencioné, ¿no?
+[01:39:10.980 - 01:39:11.960] Que las aplicaciones.
+[01:39:13.300 - 01:39:16.620] Si primero elegimos la aplicación,
+[01:39:18.440 - 01:39:20.760] prácticamente se determina,
+[01:39:21.120 - 01:39:24.180] o prácticamente se determina adaptando, ¿no?
+[01:39:24.180 - 01:39:25.900] Al modelo de datos de la empresa.
+[01:39:27.500 - 01:39:29.220] Prácticamente a lo que el software trae.
+[01:39:30.980 - 01:39:33.660] Y realmente lo que produce es que se pierde control
+[01:39:33.660 - 01:39:35.800] sobre el activo más valioso, ¿no?
+[01:39:37.140 - 01:39:44.500] y si primero se define qué datos necesita el negocio la aplicación se
+[01:39:44.500 - 01:39:52.320] elige o se construye para servir a esos datos no creen que eso tiene más lógica
+[01:39:52.320 - 01:40:00.000] y me son ustedes clase somos 36 conectados muy bien un buen número
+[01:40:00.000 - 01:40:05.400] ustedes clases están de acuerdo con esta respuesta
+[01:40:05.400 - 01:40:11.420] tienen algún comentario están preparados para su actividad
+[01:40:12.180 - 01:40:15.920] están ansiosos por desarrollar su actividad
+[01:40:15.920 - 01:40:22.140] pero si tenemos justo tenemos el tiempo perfecto para poder avanzar
+[01:40:22.340 - 01:40:27.660] mientras van pensando y espero sus respuestas aquí en el chat
+[01:40:27.660 - 01:40:47.740] Este último bloque, si comentamos algún input para los proyectos que están avanzando, por ejemplo, en caso de Cineplanet, la separación por capas, ¿no? Explica muy bien su dolor. ¿Qué quiero decir?
+[01:40:47.740 - 01:40:53.660] O sea, la capa de presentación que viene a ser a la web o el app,
+[01:40:53.800 - 01:40:58.240] y el app, mejor dicho, que recibe el pico de usuarios, ¿no?
+[01:40:59.860 - 01:41:08.100] La capa de proceso valida a cientos y pagos prácticamente, ¿no?
+[01:41:08.600 - 01:41:26.700] Y la capa de datos registra la venta entonces identificar cu capa se satura en esa preventa Ser clave para su proceso de tuite Ah les doy ese input
+[01:41:26.700 - 01:41:46.680] En caso de Interbank, como varios canales fallaron al mismo tiempo, como nos contaba el grupo, la brecha de aplicaciones posiblemente debe revisar qué servicios comparten, ¿no? Comparte la app.
+[01:41:46.680 - 01:41:52.600] la banca por internet, los cajeros y la billetera.
+[01:41:52.600 - 01:41:58.880] Si todos dependen de un mismo servicio de la capa de proceso,
+[01:42:00.520 - 01:42:06.100] ese servicio es el punto crítico de la arquitectura, posiblemente.
+[01:42:08.000 - 01:42:09.380] Ahí les dejo también ese input.
+[01:42:12.220 - 01:42:12.480] ¿Ok?
+[01:42:13.300 - 01:42:13.840] Entonces,
+[01:42:15.040 - 01:42:16.660] son los grupos sorteados.
+[01:42:18.320 - 01:42:18.920] Ahora, clase,
+[01:42:19.040 - 01:42:20.300] ¿hasta aquí cómo vamos? A ver,
+[01:42:20.580 - 01:42:22.580] ¿los leo aquí? ¿Vamos bien? ¿Sí? ¿No?
+[01:42:22.800 - 01:42:24.680] ¿Tienen preguntas? Háblanos aquí en el chat.
+[01:42:26.820 - 01:42:37.420] Tengo pocas interacciones de los 36 conectados Me preocupa Pero yo s que esta actividad la n 4 va a estar muy bien como las que he venido recibiendo
+[01:42:38.140 - 01:42:39.300] ¿Todo bien hasta aquí clase?
+[01:42:39.580 - 01:42:40.900] A ver, los leo por aquí en el chat.
+[01:42:44.300 - 01:42:47.000] Sí, nuestra compañera Chávez, muy bien.
+[01:42:47.180 - 01:42:48.360] Dice sí, que todo está bien.
+[01:42:49.320 - 01:42:51.060] Ansioso de desarrollar su actividad 4.
+[01:42:51.060 - 01:42:56.860] Ok, bien, voy a proyectar la actividad que tenemos para el día de hoy.
+[01:42:58.280 - 01:43:00.300] Bien, Marcelino, todo bien, nos dicen.
+[01:43:01.060 - 01:43:01.500] Perfecto.
+[01:43:02.240 - 01:43:07.700] Ok, bueno, como saben, cada actividad trata de los temas que estamos aprendiendo en sesión.
+[01:43:09.640 - 01:43:13.480] Hay que tener claridad de la arquitectura de datos, ¿no?
+[01:43:14.940 - 01:43:17.100] El diagrama, como os he hablado, de los datos.
+[01:43:18.320 - 01:43:19.920] Acá también está el tema de las fases.
+[01:43:19.920 - 01:43:23.200] el análisis de brechas, que también hemos conversado,
+[01:43:24.040 - 01:43:25.820] la arquitectura de aplicaciones, ¿no?
+[01:43:25.820 - 01:43:28.640] Cuáles son estos componentes y la importancia de los componentes
+[01:43:28.640 - 01:43:30.300] que hoy día también hemos profundizado.
+[01:43:31.740 - 01:43:34.820] El diagrama de arquitectura de aplicaciones, los casos de uso, ¿no?
+[01:43:34.920 - 01:43:38.400] Que en realidad, en algunos grupos ya los tienen.
+[01:43:38.820 - 01:43:50.040] Entonces simplemente es complementar Y el an de brechas Entonces eso es lo que trata la actividad de ahora es complementar lo que ustedes ya han avanzado tienen un muy buen avance algunos grupos
+[01:43:50.360 - 01:43:52.200] bueno, casi todos. Entonces,
+[01:43:52.260 - 01:43:54.340] no se les va a ser nada difícil poder desarrollar
+[01:43:54.340 - 01:43:56.520] esta actividad. Lo que sí voy a hacer
+[01:43:56.520 - 01:43:57.980] es crear los grupos
+[01:43:57.980 - 01:44:00.560] para que ustedes puedan aprovechar
+[01:44:00.560 - 01:44:02.400] ese tiempo de la clase, que es lo ideal
+[01:44:02.400 - 01:44:03.760] para que no se lleven tarea a casa,
+[01:44:04.360 - 01:44:06.320] y avanzar, avanzar la actividad, ¿sí?
+[01:44:06.840 - 01:44:07.700] Son las 8.48,
+[01:44:07.700 - 01:44:12.120] la actividad va a durar hasta las 9 y cuarto, ¿sí?
+[01:44:12.320 - 01:44:13.680] Y regresamos a sala principal.
+[01:44:14.860 - 01:44:17.020] Muy bien, vamos a crear los grupos.
+[01:44:17.440 - 01:44:21.060] Un segundo para crear los grupos.
+[01:44:21.600 - 01:44:26.480] Tenemos, son nueve grupos.
+[01:44:31.700 - 01:44:33.100] Nueve grupos.
+[01:44:33.100 - 01:44:35.420] ok
+[01:44:35.420 - 01:44:37.600] ¿los participantes se elijan?
+[01:44:37.740 - 01:44:38.000] sí
+[01:44:38.000 - 01:44:41.140] ya está
+[01:44:41.140 - 01:44:43.680] voy a crear en este momento y por favor
+[01:44:43.680 - 01:44:45.820] pasan ustedes a sus grupos
+[01:44:45.820 - 01:44:47.180] ya determinados
+[01:44:47.180 - 01:44:48.400] voy a crear las salas
+[01:44:48.400 - 01:44:49.580] un segundo por favor
+[01:44:49.580 - 01:44:57.040] listo
+[01:44:57.040 - 01:44:58.880] ya están creadas las salas
+[01:45:00.000 - 01:45:07.340] pueden ingresar a sus grupos para que puedan avanzar con la
+[01:45:07.340 - 01:45:09.680] actividad número 4 que está publicada también en el
+[01:45:09.680 - 01:45:15.180] Blackboard, en la unidad 2, dentro del tema 6.
+[01:45:30.000 - 01:45:38.260] Muy bien, retornamos a las 9 y 15.
+[01:45:38.660 - 01:45:39.940] Voy a poner las cosas aquí en el chat.
+[01:45:53.260 - 01:45:55.180] Muy bien, avancemos.
+[01:46:00.000 - 01:46:01.000] Gracias.
+[01:46:10.000 - 01:46:11.000] Gracias.
+[01:46:40.000 - 01:46:41.000] Gracias.
+[01:47:10.000 - 01:47:11.000] Gracias.
+[01:47:25.000 - 01:47:26.000] Gracias.
+[01:47:55.000 - 01:47:56.000] Gracias.
+[01:48:25.000 - 01:48:26.000] Gracias.
+[01:48:40.000 - 01:48:41.000] Gracias.
+[01:49:10.000 - 01:49:11.000] Gracias.
+[01:49:40.000 - 01:49:41.000] Gracias.
+[01:50:00.000 - 01:50:01.000] Gracias.
+[01:50:30.000 - 01:50:31.000] Gracias.
+[01:51:00.000 - 01:51:01.000] Gracias.
+[01:51:10.000 - 01:51:11.000] Gracias.
+[01:51:40.000 - 01:51:41.000] Gracias.
+[01:52:10.000 - 01:52:11.000] Gracias.
+[01:52:25.000 - 01:52:26.000] Gracias.
+[01:52:55.000 - 01:52:56.000] Gracias.
+[01:53:25.000 - 01:53:26.000] Gracias.
+[01:53:40.000 - 01:53:41.000] Gracias.
+[01:54:10.000 - 01:54:11.000] Gracias.
+[01:54:40.000 - 01:54:41.000] Gracias.
+[01:55:00.000 - 01:55:01.000] Gracias.
+[01:55:30.000 - 01:55:31.000] Gracias.
+[01:56:00.000 - 01:56:01.000] Gracias.
+[01:56:10.000 - 01:56:11.000] Gracias.
+[01:56:40.000 - 01:56:41.000] Gracias.
+[01:57:10.000 - 01:57:11.000] Gracias.
+[01:57:25.000 - 01:57:26.000] Gracias.
+[01:57:55.000 - 01:57:56.000] Gracias.
+[01:58:25.000 - 01:58:54.880] Buenas profesora Liliana una duda S adelante Si un segundo unirse a nuestro grupo a nuestra sala del grupo 3
+[01:58:54.880 - 01:58:57.320] Es que tenemos una duda, unos compañeros.
+[01:58:57.320 - 01:59:00.760] Sí, claro, grupo 3, ok, ahí voy.
+[01:59:00.760 - 01:59:01.760] Sí, gracias.
+[01:59:01.760 - 01:59:02.760] Listo.
+[01:59:10.000 - 01:59:11.000] Gracias.
+[01:59:40.000 - 01:59:41.000] Gracias.
+[02:00:00.000 - 02:00:01.000] Gracias.
+[02:00:30.000 - 02:00:31.000] Gracias.
+[02:01:00.000 - 02:01:01.000] Gracias.
+[02:01:10.000 - 02:01:11.000] Gracias.
+[02:01:40.000 - 02:01:41.000] Gracias.
+[02:02:10.000 - 02:02:11.000] Gracias.
+[02:02:25.000 - 02:02:26.000] Gracias.
+[02:02:55.000 - 02:02:56.000] Gracias.
+[02:03:25.000 - 02:03:26.000] Gracias.
+[02:03:40.000 - 02:03:41.000] Gracias.
+[02:04:10.000 - 02:04:11.000] Gracias.
+[02:04:40.000 - 02:04:41.000] Gracias.
+[02:05:00.000 - 02:05:01.000] Gracias.
+[02:05:30.000 - 02:05:31.000] Gracias.
+[02:06:00.000 - 02:06:01.000] Gracias.
+[02:06:10.000 - 02:06:11.000] Gracias.
+[02:06:40.000 - 02:06:41.000] Gracias.
+[02:07:10.000 - 02:07:11.000] Gracias.
+[02:07:25.000 - 02:07:26.000] Gracias.
+[02:07:55.000 - 02:07:56.000] Gracias.
+[02:08:25.000 - 02:08:26.000] Gracias.
+[02:08:40.000 - 02:08:41.000] Gracias.
+[02:09:10.000 - 02:09:11.000] Gracias.
+[02:09:40.000 - 02:09:41.000] Gracias.
+[02:10:00.000 - 02:10:01.000] Gracias.
+[02:10:30.000 - 02:10:31.000] Gracias.
+[02:11:00.000 - 02:11:21.640] Muy bien hemos vuelto todos a sala principal Espero que hayan podido avanzar Recuerden que tienen tiempo para poder entregar esta actividad
+[02:11:21.640 - 02:11:25.480] hasta el día, estamos, martes, ¿no?
+[02:11:25.660 - 02:11:30.340] Viernes, si no me equivoco, les he puesto la fecha en la actividad, ¿ok?
+[02:11:31.000 - 02:11:33.600] Sí les agradezco que puedan enviarlo el fin de semana,
+[02:11:33.600 - 02:11:37.600] o bien si es viernes o sábado, genial, porque me da más tiempo para poder corregir.
+[02:11:37.600 - 02:11:42.120] Si no, si se les complica, no hay problema, me lo envían igual y lo reviso.
+[02:11:42.680 - 02:11:42.780] ¿Sí?
+[02:11:43.400 - 02:11:44.260] Muy bien, clase.
+[02:11:44.660 - 02:11:51.980] Entonces, dicho eso, a ver, para cerrar con esta sesión y también dejarlos avanzar con la actividad,
+[02:11:52.120 - 02:11:57.400] porque la idea es que puedan terminarlo, como digo, en la sesión, en lo que dure toda la sesión,
+[02:11:58.680 - 02:12:05.580] quería justamente resaltar y cerrar con estas ideas bastante claras que hemos podido rescatar en esta sesión
+[02:12:05.580 - 02:12:07.280] que prácticamente
+[02:12:07.280 - 02:12:09.620] completan la fase C del ADM,
+[02:12:09.780 - 02:12:11.280] ¿no? La primero, hemos
+[02:12:11.280 - 02:12:13.380] podido aprender que la arquitectura de
+[02:12:13.380 - 02:12:15.340] datos son los modelos,
+[02:12:15.740 - 02:12:17.320] vamos a hablar de los modelos, de políticas,
+[02:12:17.540 - 02:12:19.280] reglas y estándares, ¿no? Para justamente
+[02:12:19.280 - 02:12:21.240] almacenar, organizar
+[02:12:21.240 - 02:12:23.480] e integrar los datos, ¿no? Y hacerlos
+[02:12:23.480 - 02:12:35.620] Eso es utilizar los datos eso es lo principal Entonces se dise primero a nivel conceptual como entidades hemos hablado mucho de las entidades identificamos los due
+[02:12:35.820 - 02:12:37.700] la seguridad, las relaciones
+[02:12:37.700 - 02:12:38.860] y la calidad.
+[02:12:39.200 - 02:12:41.500] Y después, a nivel
+[02:12:41.500 - 02:12:43.060] lógico, con tablas,
+[02:12:43.320 - 02:12:44.520] campos y relaciones.
+[02:12:45.520 - 02:12:47.320] Y el
+[02:12:47.320 - 02:12:49.400] cuadro de fases de los
+[02:12:49.400 - 02:12:51.180] datos, con fuentes, extracciones
+[02:12:51.180 - 02:12:53.760] y carga y almacenamiento.
+[02:12:54.620 - 02:12:54.920] Entonces,
+[02:12:55.000 - 02:13:10.980] Entonces hemos podido hacer todo este repaso que justamente muestra cómo la empresa convierte los datos en decisiones, ¿no? Porque ese es el objetivo principal. Y la matriz de brechas, ¿no? Muestra que hay que cambiar principalmente, ¿no?
+[02:13:10.980 - 02:13:24.060] Entonces, en este segundo bloque también que hemos podido revisar la arquitectura de las aplicaciones, ¿no? Busca un tubi funcional prácticamente, ¿no? Y funcional a la arquitectura del negocio.
+[02:13:24.400 - 02:13:28.480] Entonces, se documenta con un inventario de componentes,
+[02:13:28.600 - 02:13:31.080] con códigos únicos, un diagrama de aplicaciones,
+[02:13:31.940 - 02:13:35.380] los casos de uso de las aplicaciones que también hemos mencionado,
+[02:13:36.020 - 02:13:39.060] la comprensión de sus capas de presentación,
+[02:13:39.200 - 02:13:52.560] porque es tan importante conocer las capas de presentaci de procesos de datos y la matriz de brechas Como les dec una buena arquitectura Cambia solo lo necesario Muchas aplicaciones se mantienen
+[02:13:52.560 - 02:14:14.300] Y otra tercera idea que también quiero que se lleven es que, dicho de otras palabras, no se elige una aplicación antes de saber qué datos necesita el negocio como regla, ¿no? Y no se definen datos sin saber qué proceso los usa, ¿sí?
+[02:14:14.300 - 02:14:23.440] Entonces, para esta semana, recuerden poder nuevamente repasar los temas 5 y 6,
+[02:14:23.520 - 02:14:26.860] si en caso no lo lograron por temas de tiempo, de trabajo, de poder repasarlos,
+[02:14:27.280 - 02:14:31.440] les va a ayudar muchísimo a poder avanzar con esta actividad que ya está activa.
+[02:14:32.020 - 02:14:34.220] No se olviden de los mini-cuestionarios siempre,
+[02:14:34.380 - 02:14:37.620] que les va a ayudar mucho también si necesitamos un salvavidas, ¿ok?
+[02:14:38.200 - 02:14:42.220] Muy bien, entonces, la próxima semana veremos el tema 7,
+[02:14:42.960 - 02:14:43.100] ¿sí?
+[02:14:43.120 - 02:14:44.860] La arquitectura tecnológica,
+[02:14:45.600 - 02:14:46.600] que es la fase D,
+[02:14:46.840 - 02:14:47.320] prácticamente,
+[02:14:47.980 - 02:14:48.780] con el inventario
+[02:14:48.780 - 02:14:50.840] de hardware y software
+[02:14:50.840 - 02:14:52.560] y la brecha tecnológica,
+[02:14:52.620 - 02:14:52.740] ¿sí?
+[02:14:52.840 - 02:14:53.480] Y también veremos
+[02:14:53.480 - 02:14:54.140] el tema 8,
+[02:14:54.340 - 02:14:55.440] que son las oportunidades
+[02:14:55.440 - 02:14:56.720] y soluciones
+[02:14:56.720 - 02:14:57.820] ya de la fase E,
+[02:14:58.220 - 02:14:58.420] ¿sí?
+[02:14:58.840 - 02:14:59.320] Donde,
+[02:14:59.520 - 02:15:00.000] pues,
+[02:15:00.000 - 02:15:05.900] juntaremos todas las brechas para convertirlas en proyectos prácticamente, ¿no?
+[02:15:06.180 - 02:15:09.680] Y una hoja de ruta definitivamente que nos va a marcar el camino.
+[02:15:10.600 - 02:15:15.080] Entonces, clases, recuerden que la siguiente semana tenemos la T2, ¿sí?
+[02:15:15.080 - 02:15:21.840] Es el avance prácticamente ya el más del 50% del proyecto.
+[02:15:22.840 - 02:15:27.480] Bueno, son prácticamente las dos actividades, la actividad de la semana anterior y esta semana que deberían complementar.
+[02:15:27.480 - 02:15:38.400] Son ya prácticamente 4 actividades que estamos desarrollando que deberían estar plasmadas en la T2, ¿sí? Con todos los ajustes y mejoras y recomendaciones que se les ha podido brindar.
+[02:15:39.600 - 02:15:45.440] Ok, listo. Dicho eso, clases, ¿tienen alguna duda, consulta? Estamos, acá los leo en el chat.
+[02:15:45.440 - 02:15:51.520] Ah, acá no los había leído, perdón.
+[02:15:51.860 - 02:15:52.140] A ver.
+[02:15:53.680 - 02:15:55.160] Las fijas para la T2.
+[02:15:55.700 - 02:15:59.760] Ahí les he comentado que justamente es incorporar
+[02:15:59.760 - 02:16:04.000] las mejoras de la actividad 1, la actividad 2, la actividad 3,
+[02:16:04.160 - 02:16:05.420] y bueno, ahora la actividad 4.
+[02:16:05.960 - 02:16:06.080] ¿Sí?
+[02:16:07.500 - 02:16:09.060] A ver, y Gerson nos dice,
+[02:16:09.060 - 02:16:12.040] las infografías, las subo.
+[02:16:12.040 - 02:16:16.880] Ok, voy a subir todas las infografías hasta, es la infografía que también hemos visto ahora.
+[02:16:17.440 - 02:16:19.320] Lo voy a subir por tema, ¿les parece?
+[02:16:19.920 - 02:16:23.420] En cada tema les voy a agregar una línea que diga infografía, ¿sí?
+[02:16:25.000 - 02:16:26.740] ¿De acuerdo? Perfecto.
+[02:16:27.040 - 02:16:30.460] Yo me quedo subiendo las infografías mientras ustedes van avanzando en sus actividades.
+[02:16:31.880 - 02:16:36.040] Traten de terminarla antes de las 10 para que no tengan algo que llevarse a casa.
+[02:16:36.280 - 02:16:36.580] Muy bien.
+[02:16:37.400 - 02:16:39.180] Listo clase, muchísimas gracias a todos.
+[02:16:39.180 - 02:16:41.060] muy buenas noches, nos vemos
+[02:16:41.060 - 02:16:42.720] la siguiente sesión
+[02:16:42.720 - 02:16:44.540] cuídense mucho
+[02:16:44.540 - 02:16:48.400] gracias Rosara, buenas noches
+[02:16:48.400 - 02:16:50.600] buenas noches
+
+SHA-256 del audio: 2c1f88a0c4719bb70e53d5267d3e5e8dbc1805d36ef59a10e3c1b02d58ba1018

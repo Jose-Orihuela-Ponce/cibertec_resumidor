@@ -1,0 +1,1025 @@
+Class recordings.m4a
+Duración: 02:10:13.931
+Fragmentos: 27
+
+[00:00:00.000 - 00:00:26.260] Bien, llegamos a una parte que dice cómo implementar ETL dentro de tu organización.
+[00:00:26.260 - 00:00:34.720] Bueno, en este caso, la versión en sí no importa mucho, porque el enfoque o el paradigma de ETIL es la gestión de servicios.
+[00:00:35.780 - 00:00:47.080] Si bien hablamos de la versión 4 ahorita, actualmente estamos en marzo del 2026, tenemos la versión 5 ya que ha salido publicado y ha sido declarado como la versión oficial, la 5.
+[00:00:47.080 - 00:00:50.180] pero a diferencia de la 4 no hay mucha diferencia
+[00:00:50.180 - 00:00:54.040] simplemente que la versión 5 habla bastante
+[00:00:54.040 - 00:00:57.520] o le pone un punto importante a lo que es la inteligencia artificial
+[00:00:57.520 - 00:01:02.660] la parte ya no es sistema de valor del servicio como en el 4
+[00:01:02.660 - 00:01:04.740] ahora es valor al servicio netamente
+[00:01:04.740 - 00:01:08.000] solamente le da unos enfoques
+[00:01:08.000 - 00:01:09.680] el enfoque sigue siendo el mismo
+[00:01:09.680 - 00:01:22.980] el enfoque sigue siendo a la gesti de servicios solamente en ITIL 5 se le da mayor realce a la inteligencia artificial y a las metodolog que actualmente ETIL 4 tambi lo ve
+[00:01:23.420 - 00:01:26.120] En ETIL 4 manejamos metodologías ágiles también.
+[00:01:27.040 - 00:01:33.120] Buenas prácticas también, igual, siguen siendo las buenas prácticas, siguen siendo lo mismo del 4 para el 5.
+[00:01:33.120 - 00:01:41.100] Solamente, vuelvo a decir, solamente hay algunas cosas que se han pulido para mejoros.
+[00:01:41.160 - 00:01:50.480] Es decir, se ha dado más prioridad a lo que es la transformación digital y lo que es la inteligencia artificial y las metodologías ágiles.
+[00:01:50.640 - 00:01:55.800] Entonces, dicho ello, vamos a hablar de cómo implementar ETL dentro de tu organización.
+[00:01:55.800 - 00:02:03.720] como usted ve aquí
+[00:02:03.720 - 00:02:05.660] ETIL 4 la evolución de los servicios
+[00:02:05.660 - 00:02:07.220] de los servicios de TI
+[00:02:07.220 - 00:02:09.340] ya manejamos metodologías
+[00:02:09.340 - 00:02:10.980] el movimiento Agile
+[00:02:10.980 - 00:02:12.640] el DevOps también
+[00:02:12.640 - 00:02:15.140] Design Typing, Lean
+[00:02:15.140 - 00:02:17.920] ya está incluido
+[00:02:17.920 - 00:02:18.920] en ETIL 4
+[00:02:18.920 - 00:02:21.600] ETIL 5 simplemente nos da mayor
+[00:02:21.600 - 00:02:23.440] realce y también
+[00:02:23.440 - 00:02:38.360] incluye la gesti de procesos junto con la gesti de servicios digitales o sea la transformaci digital al 100 Primeros pasos para implementar ETIL en tu organizaci
+[00:02:42.180 - 00:02:51.240] Para ello, antes de implementar ETIL o para implementar ETIL dentro de tu organización, tú tienes que hacer una evaluación inicial.
+[00:02:51.240 - 00:02:54.460] uno de los entes rectores de ITIL
+[00:02:54.460 - 00:02:56.480] de los siete entes rectores dice que
+[00:02:56.480 - 00:02:58.420] empezar donde tú estás
+[00:02:58.420 - 00:03:00.800] pero si bien es cierto empezamos donde estamos
+[00:03:00.800 - 00:03:03.840] pero tenemos que hacer siempre la evaluación inicial
+[00:03:03.840 - 00:03:10.680] en evaluación inicial dice que
+[00:03:10.680 - 00:03:12.880] antes de iniciar tu implementación
+[00:03:12.880 - 00:03:17.420] es necesario saber dónde te encuentras para lograrlo
+[00:03:17.420 - 00:03:21.220] debes realizar una evaluación inicial de la organización
+[00:03:21.220 - 00:03:27.200] consultando, preguntando y evaluando las opiniones de tus colaboradores.
+[00:03:28.200 - 00:03:37.860] Esto te permite reconocer cuáles son los puntos fuertes y tus puntos de mejora dentro de tus actuales servicios de TI.
+[00:03:37.860 - 00:03:47.980] No dudes en realizar las preguntas necesarias encuestas y analizar los procesos ya existentes
+[00:03:51.400 - 00:03:57.460] Realiza estas tareas iniciales, será la base para que puedas llevar tu implementación
+[00:03:57.460 - 00:04:02.880] o un despliegue exitoso y considera tus tres puntos de partida.
+[00:04:02.880 - 00:04:06.480] maduración de los procesos actuales
+[00:04:06.480 - 00:04:08.200] es un punto de partida
+[00:04:08.200 - 00:04:10.520] maduración de los procesos actuales
+[00:04:10.520 - 00:04:12.880] ve que tan bien documentados
+[00:04:12.880 - 00:04:14.300] y optimizados
+[00:04:14.300 - 00:04:16.740] están nuestros procesos actuales
+[00:04:16.740 - 00:04:19.100] otro punto es
+[00:04:19.100 - 00:04:20.780] capacidades del personal
+[00:04:20.780 - 00:04:23.940] nuestro equipo tiene las habilidades
+[00:04:23.940 - 00:04:25.700] y conocimientos necesarios
+[00:04:25.700 - 00:04:27.520] es una buena pregunta que se hace aquí
+[00:04:27.520 - 00:04:30.180] otro punto como tercer punto
+[00:04:30.180 - 00:04:32.380] es tecnología y herramientas
+[00:04:32.380 - 00:04:36.380] tenemos las herramientas adecuadas para soportar ETL.
+[00:04:39.940 - 00:04:47.760] Después de analizar la evaluación de pruebas, tenemos que hacer una definición de objetivos.
+[00:04:52.660 - 00:04:58.760] Para definir los objetivos, debemos definir claramente nuestros objetivos.
+[00:04:59.040 - 00:05:00.000] ¿Qué queremos definir?
+[00:05:00.000 - 00:05:04.740] lograr con la implementación de ETIL? Algunos objetivos pueden incluir
+[00:05:06.780 - 00:05:12.220] mejorar de la eficiencia operativa, mejorar la eficiencia operativa, reducir el tiempo de
+[00:05:12.220 - 00:05:21.520] resolución de incidentes y optimizar los procesos, mejorar la calidad del servicio, aumentar la
+[00:05:21.520 - 00:05:27.060] satisfacción del cliente y cumplir con los acuerdos de SLA, los acuerdos de nivel de servicio.
+[00:05:30.000 - 00:05:38.400] reducción de costos, identificar, eliminar desperdicios y procesos ineficientes.
+[00:05:39.120 - 00:05:43.120] Cuando hablamos de eliminar desperdicios nos referimos a la metodología LINK,
+[00:05:43.180 - 00:05:46.540] también aplicada acá, ¿no? La eliminación de desperdicios.
+[00:05:48.280 - 00:05:53.540] Una vez que hemos definido nuestros objetivos, evaluado nuestra situación actual,
+[00:05:55.240 - 00:05:59.900] es momento de adentrarnos en los componentes claves de ETL 4,
+[00:06:00.000 - 00:06:05.000] que serán fundamentales para nuestras metas.
+[00:06:07.000 - 00:06:21.880] Dos de los m importantes pilares son la gesti de incidentes y la gesti de nivel de servicio Dentro de ETIL cuando hablamos en ETIL siempre tocamos puntos importantes El centro de servicios
+[00:06:22.540 - 00:06:25.140] la gestión de la configuración, la
+[00:06:25.140 - 00:06:26.920] gestión de incidentes, la gestión de
+[00:06:26.920 - 00:06:28.600] problemas, la gestión de cambio, la
+[00:06:28.600 - 00:06:30.720] gestión de versiones, gestión de la
+[00:06:30.720 - 00:06:32.800] capacidad, gestión del nivel de servicio,
+[00:06:33.760 - 00:06:36.800] pero si nos enfocamos a nivel de
+[00:06:36.800 - 00:06:43.300] organización, para identificar o para ver cómo mejoramos el servicio, la calidad del servicio
+[00:06:43.300 - 00:06:51.160] hacia los clientes, tenemos que enfocarnos en la gestión de incidentes y la gestión del nivel de
+[00:06:51.160 - 00:06:57.200] servicio. La gestión de incidentes, porque depende de lo que es la gestión de incidentes, manejamos
+[00:06:57.200 - 00:07:03.420] también la gestión de cambios, la gestión de problemas. Recuerde que cuando un incidente es
+[00:07:03.420 - 00:07:09.560] recurrente o digamos ya muy usual ya no
+[00:07:09.560 - 00:07:11.620] sería un incidente sería problema si se
+[00:07:11.620 - 00:07:13.840] enfocaría en la gestión de problemas
+[00:07:13.840 - 00:07:17.360] entonces la gestión de servicios de
+[00:07:17.360 - 00:07:20.460] igual manera abarca otros aspectos más
+[00:07:20.460 - 00:07:23.820] entender y aplicar estos procesos
+[00:07:23.820 - 00:07:58.020] correctamente nos permitir mejorar significativamente la eficiencia y calidad de nuestros servicios DTI Dicen los componentes claves o los componentes principales de ITIL son el sistema de valor del servicio SVS que incluye los principios rectores la gobernanza la pr de gesti la mejora continua la cadena de valor del servicio y el modelo de cuatro dimensiones
+[00:07:58.020 - 00:08:08.680] organización y personas, información y tecnología, socios y proveedores, flujos de valor y procesos,
+[00:08:09.020 - 00:08:13.300] que asegura una visión holística para crear y entregar valor.
+[00:08:13.500 - 00:08:19.860] Bueno, aquí nos habla ya directamente de ITIL y todo lo que tiene que ver con su estructura, ¿no?
+[00:08:20.000 - 00:08:24.580] Los siete principios rectores, el modelo de ITIL de cuatro dimensiones,
+[00:08:24.580 - 00:08:28.600] que sigue siendo hasta actualmente la ITIL 5, también lo considera los cuatro dimensiones.
+[00:08:30.180 - 00:08:35.560] La mejora continua, que también siempre el todo proceso se maneja bajo mejora continua.
+[00:08:36.720 - 00:08:53.680] La visi hol el de creer todo como uno solo como una sola organizaci como un solo cuerpo No trabajar como en la gesti de procesos tradicionales que se trabajaba por silos o por cada etapa Aqu habla de la visi hol pensar como todo en un solo cuerpo
+[00:08:53.680 - 00:08:56.280] Para poder crear y entregar valor.
+[00:09:03.120 - 00:09:08.860] La gestión de incidente y gestión de nivel de servicios en ITIL.
+[00:09:10.000 - 00:09:14.960] gestión de incidentes
+[00:09:14.960 - 00:09:19.620] la gestión de incidentes es esencial
+[00:09:19.620 - 00:09:24.260] una mala gestión puede terminar con una excelente relación
+[00:09:24.260 - 00:09:26.940] entre proveedor cliente
+[00:09:26.940 - 00:09:29.860] y es algo que todos queremos evitar
+[00:09:29.860 - 00:09:33.620] y por esto cada incidente debe registrarse
+[00:09:33.620 - 00:09:36.540] debe gestionarse de manera efectiva
+[00:09:36.540 - 00:09:40.120] para cumplir con las expectativas del cliente.
+[00:09:40.540 - 00:09:46.420] El objetivo principal de la gestión de incidentes es restaurar el servicio normal,
+[00:09:47.320 - 00:09:51.500] lo que antes posible y minimizar el impacto negativo en el negocio.
+[00:09:52.200 - 00:09:54.540] Y para ello trabajamos sobre seis pilares.
+[00:09:54.540 - 00:10:00.000] Entonces, la gestión de incidentes es muy importante dentro de una organización.
+[00:10:00.000 - 00:10:10.000] y tener implementado su gestión de incidentes porque tal vez de una mala gestión puede romper las relaciones que hay entre el proveedor cliente.
+[00:10:11.360 - 00:10:16.000] También debe registrarse para ser efectivo las expectativas del cliente.
+[00:10:17.060 - 00:10:27.920] Se debe de trabajar en la gestión de incidentes porque el objetivo de la gestión de incidentes es que los incidentes causen el mínimo impacto en la organización.
+[00:10:27.920 - 00:10:30.480] Y para ello hay seis pilares.
+[00:10:32.980 - 00:10:35.720] El primer pilar es el diseño y prioridad.
+[00:10:36.720 - 00:10:42.880] Es crucial diseñar una práctica de gestión de incidentes que asigne recursos de manera adecuada.
+[00:10:44.000 - 00:10:49.520] Lo último que necesitamos es que un equipo se concentre en resolver incidentes de bajo impacto.
+[00:10:49.520 - 00:10:58.380] Por esto, los incidentes de bajo impacto deben gestionarse efectivamente para evitar el consumo de recursos.
+[00:11:02.340 - 00:11:05.020] Almacenamiento y análisis como segundo pilar.
+[00:11:06.280 - 00:11:24.800] La informaci sobre incidentes debe almacenarse adecuadamente y estar correlacionada con otros componentes y conocimientos relevantes Las herramientas modernas de administraci de servicios DTI pueden automatizar la comparaci de incidentes
+[00:11:24.800 - 00:11:29.000] y ofrecer análisis inteligente para resolver futuros problemas.
+[00:11:32.420 - 00:11:36.200] Tercer incidente, las actualizaciones y colaboración.
+[00:11:36.200 - 00:11:56.300] Las actualizaciones deben ser de calidad y oportunas, incluyendo detalles sobre síntomas, impacto, ítems afectados y acciones tomadas. La colaboración eficaz es esencial. Facilita por buenas herramientas de soporte técnico.
+[00:11:56.300 - 00:12:02.700] el otro pilar es el diagnóstico y resolución
+[00:12:02.700 - 00:12:06.300] los incidentes pueden ser resueltos por diferentes grupos
+[00:12:06.300 - 00:12:08.880] desde autoayuda hasta la mesa de servicios
+[00:12:08.880 - 00:12:11.480] y equipos especializados
+[00:12:11.480 - 00:12:14.840] la escalabilidad a proveedores es común
+[00:12:14.840 - 00:12:22.360] y los incidentes complejos requieren equipos temporales para resolución
+[00:12:22.360 - 00:12:24.580] los famosos work around
+[00:12:24.580 - 00:12:36.400] el workaround es una soluci temporal a un incidente Otro pilar ser equipo y recuperaci ante desastres
+[00:12:37.620 - 00:12:45.180] La gestión de incidentes frecuentemente necesita colaboración entre equipos, incluyendo la mesa de servicios, proveedores.
+[00:12:46.080 - 00:12:52.220] La recuperación ante desastres puede ser activada para incidentes extremos.
+[00:12:52.220 - 00:12:59.900] recuerde bien que en la gestión de incidentes también contempla el plan de contingencia para la empresa.
+[00:12:59.900 - 00:13:19.140] ¿Qué es un plan de contingencia? El plan de contingencia es el conjunto de acciones previamente diseñadas para respaldar o para responder de forma rápida y organizada ante situaciones inesperadas.
+[00:13:22.220 - 00:13:25.760] Otro pilar sería el registro y la gestión formal.
+[00:13:29.800 - 00:13:45.440] Debe existir un proceso formal para registrar y gestionar incidentes sin necesariamente detallar el diagn y resoluci pero facilitando t para la eficiencia
+[00:13:50.040 - 00:13:53.620] Ante ello, vamos a ver el impacto en la cadena de valor.
+[00:13:54.640 - 00:13:57.460] Después de los pilares vemos el impacto en la cadena de valor.
+[00:13:58.400 - 00:14:00.060] Cuando hablamos de cadena de valor,
+[00:14:00.060 - 00:14:04.480] toda organización de TI
+[00:14:04.480 - 00:14:07.540] crea valor a partir
+[00:14:07.540 - 00:14:11.000] de la demanda del cliente
+[00:14:11.000 - 00:14:13.800] entonces la cadena de valor
+[00:14:13.800 - 00:14:16.980] habla de cómo generar o cómo crear valor
+[00:14:16.980 - 00:14:19.540] a partir de la demanda del cliente
+[00:14:19.540 - 00:14:23.200] en pocas palabras se determinaría la cadena de valor
+[00:14:23.200 - 00:14:24.640] como un flujo de actividades
+[00:14:24.640 - 00:14:28.540] que convierte una solicitud en un valor real
+[00:14:28.540 - 00:14:35.180] tiene seis actividades que maneja la cadena de valor
+[00:14:35.180 - 00:14:45.800] planificación, planificación, mejora, involucrar, diseñar, construir, entrega y soporte
+[00:14:45.800 - 00:14:56.160] La gestión de incidentes
+[00:14:56.160 - 00:14:58.680] afecta todas las actividades de la cadena de valor
+[00:14:58.680 - 00:15:00.000] esencialmente
+[00:15:00.000 - 00:15:10.180] en mejorar, comprometerse, diseñar, obtener y apoyar. Una buena gestión asegura que los incidentes se resuelvan de manera oportuna y controlada,
+[00:15:11.180 - 00:15:15.940] mejorando la calidad del servicio y la satisfacción del cliente.
+[00:15:17.960 - 00:15:24.360] La mayoría de herramientas modernas de administración de servicios cubren en buena medida todos estos pilares.
+[00:15:24.360 - 00:15:27.820] es buena idea si tienes el interés de implementar ETL
+[00:15:27.820 - 00:15:32.220] revises herramientas como Sharewell, ServiceNow, Ivanti
+[00:15:32.220 - 00:15:36.440] Manager Engine, BMC, Elix y TSM
+[00:15:36.440 - 00:15:40.480] entre muchas otras cualquiera dependiendo del presupuesto
+[00:15:40.480 - 00:15:45.380] y del tamaño de tu operación, será necesaria una buena evaluación
+[00:15:45.380 - 00:15:49.820] entonces aquí tenemos una de las cuantas herramientas
+[00:15:49.820 - 00:15:53.900] que hay, la mayoría son licenciadas, hay que pagar una membresía
+[00:15:53.900 - 00:15:59.180] pero va a depender también de las operaciones que vas a hacer en tu organización
+[00:15:59.180 - 00:16:01.500] para elegir una de ellas
+[00:16:01.500 - 00:16:05.840] pero ellas son las principales herramientas que hay online
+[00:16:05.840 - 00:16:15.900] bueno ac est las herramientas modernas de administraci de soporte de TI
+[00:16:20.220 - 00:16:22.400] La gestión del nivel de servicio.
+[00:16:25.180 - 00:16:32.540] La gestión del nivel de servicio también es crucial para asegurar que los servicios de TI se cumplan con las expectativas del negocio.
+[00:16:32.540 - 00:16:35.540] Los acuerdos de nivel de servicio, SLAs.
+[00:16:35.540 - 00:16:48.260] SLA, algunos consejos para implementar una gestión de nivel de servicio efectivo sería definir claro los SLA, o sea, tener SLA claros.
+[00:16:49.320 - 00:16:54.740] Trabaja con tus clientes y partes interesadas para definir los SLA claros y alcanzables.
+[00:16:56.600 - 00:17:04.760] Cuando se hace un contrato, siempre los SLA va a determinar hasta dónde puede llegar el proveedor y lo que debe de cumplir el proveedor.
+[00:17:04.760 - 00:17:14.860] Entonces, tratar de que sean bien claros y alcanzables. No algo que el proveedor no pueda alcanzar en el tiempo que se determina.
+[00:17:15.900 - 00:17:24.180] Entonces, aquí sí es un punto bien crítico también, determinar claramente lo que va a llegar a ser el proveedor o hasta dónde puede llegar el proveedor.
+[00:17:24.180 - 00:17:38.800] otro punto ser monitorear y reportar Utilizar herramientas de monitoreo para medir el desempe del servicio y generar informes regulares
+[00:17:40.600 - 00:17:53.300] Revisar y ajustar. Realiza versiones periódicas de los SLA. Ajusta según sea necesario para reflejar cambios en las necesidades del negocio.
+[00:17:55.000 - 00:18:03.000] La implementación de una correcta gestión de nivel de servicios puede ser tu mejor aliado o el verdugo de tu equipo de TI.
+[00:18:03.820 - 00:18:07.800] Debes de ser claro en lo pactado en el SLA.
+[00:18:08.520 - 00:18:17.700] Vuelvo a repetir, el SLA, las cosas precisas y claras y alcanzables, ya no más de lo que no se puede llegar a cubrir.
+[00:18:18.860 - 00:18:22.280] Este es un punto crítico dentro de la gestión de nivel de servicio.
+[00:18:25.000 - 00:18:30.340] Desafíos comunes en la implementación de ETIL. ¿Qué desafíos comunes encontramos?
+[00:18:32.460 - 00:18:37.940] Bueno, entre los desafíos comunes tenemos que para implementar ETIL puede presentar varios desafíos,
+[00:18:38.680 - 00:18:50.800] pero con la preparaci adecuada pueden ser superados Algunos de los desaf m comunes son resistencia al cambio la capacitaci
+[00:18:50.800 - 00:18:57.380] también y el desarrollo. Cuando hablamos de resistencia al cambio, la resistencia al cambio
+[00:18:57.380 - 00:19:04.380] es natural, especialmente cuando se trata de adoptar nuevos marcos y procesos. Para mitigar
+[00:19:04.380 - 00:19:10.780] esto es importante comunicar claramente los beneficios de ETIL y cómo impactará positivamente
+[00:19:10.780 - 00:19:16.480] en la organización. Además de involucrar a los empleados en el proceso de implementación,
+[00:19:17.180 - 00:19:27.500] puede ayudar a reducir la resistencia al cambio. La capacitación y desarrollo. Asegúrate de que
+[00:19:27.500 - 00:19:32.580] tu equipo reciba las habilidades y conocimientos necesarios de ETIL para que puedan trabajar.
+[00:19:32.580 - 00:19:36.800] esto puede incluir capacitación formal
+[00:19:36.800 - 00:19:39.220] talleres, recursos de aprendizaje
+[00:19:39.220 - 00:19:42.580] fomentar una cultura de aprendizaje continuo
+[00:19:42.580 - 00:19:46.080] también es crucial para mantener al equipo actualizado
+[00:19:46.080 - 00:19:47.580] con las mejores prácticas
+[00:19:47.580 - 00:19:52.660] en conclusiones finales podemos decir que
+[00:19:52.660 - 00:19:55.560] se espera un camino arduo
+[00:19:55.560 - 00:19:58.760] pero necesario ya que ITIL es una evolución necesaria
+[00:19:58.760 - 00:20:00.000] beneficiaria
+[00:20:00.000 - 00:20:06.140] en la gestión de servicios de TI, con un enfoque en el valor, la flexibilidad, la mejora continua.
+[00:20:07.140 - 00:20:13.400] ETIL está bien posicionado para ayudar a las empresas a enfrentar los desafíos del entorno digital actual.
+[00:20:14.640 - 00:20:18.200] Implementar ETIL en tu empresa puede parecer una tarea monumental,
+[00:20:19.200 - 00:20:25.840] pero con la planificación y preparación adecuado, los beneficios superarán con creces a los desafíos.
+[00:20:25.840 - 00:20:29.400] Esas serían las conclusiones finales
+[00:20:29.400 - 00:20:32.840] y muchas gracias por su atención
+[00:20:55.840 - 00:21:20.520] Bien ahora vamos a ver lo que es la gesti de la configuraci
+[00:21:20.520 - 00:21:31.100] La gestión de la configuración es una práctica que viene desde ETIL 4 y en ETIL 5 está considerado también.
+[00:21:31.100 - 00:21:34.580] está en el grupo de prácticas
+[00:21:34.580 - 00:21:43.780] de servicios y productos digitales.
+[00:21:45.000 - 00:21:48.900] Más conocido como prácticas de gestión de productos y servicios.
+[00:21:49.220 - 00:21:49.600] Más común.
+[00:22:01.100 - 00:22:08.880] La gestión de la configuración del servicio según ETIL 5 lo podemos encontrar también como Service Configuration Manager.
+[00:22:11.360 - 00:22:20.480] Miren, ETIL contempla, sigue contemplando las 34 prácticas que vienen desde ETIL 4.
+[00:22:20.480 - 00:22:37.120] de las cuales hay 15 que se estudian espec Tambi se dice de que
+[00:22:37.120 - 00:22:41.020] no hay que tratar de cumplir las 34
+[00:22:41.020 - 00:22:43.440] prácticas, o sea, si bien es cierto, las
+[00:22:43.440 - 00:22:46.480] 34 prácticas están para usarse, pero no
+[00:22:46.480 - 00:22:48.640] es necesario de que usemos todas en
+[00:22:48.640 - 00:22:49.560] nuestra organización.
+[00:22:49.560 - 00:22:54.520] pero en sí
+[00:22:54.520 - 00:22:56.840] ITIL habla de tres módulos
+[00:22:56.840 - 00:22:57.680] importantes
+[00:22:57.680 - 00:23:01.440] cada módulo cuenta con cinco prácticas
+[00:23:01.440 - 00:23:02.680] por ejemplo el módulo
+[00:23:02.680 - 00:23:04.060] MSF
+[00:23:04.060 - 00:23:07.380] que es un módulo que dice monitorear, dar soporte
+[00:23:07.380 - 00:23:10.800] y atender solicitudes
+[00:23:10.800 - 00:23:19.040] el módulo PIC
+[00:23:19.040 - 00:23:24.240] es planificar, implementar y controlar
+[00:23:24.240 - 00:23:25.780] también son cinco prácticas
+[00:23:41.700 - 00:23:47.060] el m CAI que es de colaborar y asegurar y mejorar
+[00:24:10.000 - 00:24:16.960] las otras 19 prácticas también forman parte del marco de ITILIA pero simplemente acá
+[00:24:16.960 - 00:24:22.540] lo acaban simplemente van dividiendo en módulos importantes cinco prácticas cada
+[00:24:22.540 - 00:24:25.780] uno son prácticas específicas se denominan
+[00:24:28.240 - 00:24:34.440] entonces en el módulo PIC que es de planificar implementar y
+[00:24:34.440 - 00:24:38.060] controlar encontramos a la gestión de la configuración del servicio
+[00:24:40.000 - 00:24:44.900] adicionalmente a ese encontramos también a la habilidad habilitación del cambio
+[00:24:44.900 - 00:24:48.820] gestión de activos que la gestión de activos con la gestión de la
+[00:24:48.820 - 00:24:54.080] configuración tiene una alguna relación incluso un parecido
+[00:24:54.080 - 00:25:00.000] la gestión de liberaciones la gestión del despliegue cuál es el propósito de cada
+[00:25:00.000 - 00:25:01.820] de cada práctica
+[00:25:01.820 - 00:25:04.520] por ejemplo
+[00:25:04.520 - 00:25:06.020] habilitación del cambio
+[00:25:06.020 - 00:25:07.380] su propósito es
+[00:25:07.380 - 00:25:10.560] maximizar los cambios exitosos
+[00:25:10.560 - 00:25:12.540] mediante la evaluación
+[00:25:12.540 - 00:25:14.420] de riesgos y su autorización
+[00:25:14.420 - 00:25:26.580] la gestión de activos
+[00:25:26.580 - 00:25:27.040] de TI
+[00:25:27.040 - 00:25:29.200] su propósito es
+[00:25:29.200 - 00:25:33.140] gestionar el ciclo de vida de los servicios tecnológicos
+[00:25:33.140 - 00:25:35.420] optimizando su valor
+[00:25:35.420 - 00:25:38.740] darle más valor a cada servicio
+[00:25:38.740 - 00:25:40.620] tecnológico que hay aquí
+[00:25:40.620 - 00:25:43.000] la gestión de la configuración
+[00:25:43.000 - 00:25:46.940] proporcionar información confiable sobre los CIs
+[00:25:46.940 - 00:25:48.540] y sus relaciones
+[00:25:48.540 - 00:25:53.080] los CIs vienen a ser los elementos de configuración
+[00:25:53.080 - 00:25:56.040] ya, eso vamos a ver más adelante
+[00:25:56.040 - 00:25:57.260] para qué es o qué sirve
+[00:25:57.260 - 00:26:09.600] La gestión de liberaciones, cuyo propósito es proponer a disposición servicios y funcionalidades nuevos o modificados para su utilización.
+[00:26:10.260 - 00:26:18.420] La gesti del despliegue trasladar componentes nuevos o modificados a los entornos correspondientes
+[00:26:21.820 - 00:26:29.680] Lo que es PIC, lo que es el planificar, implementar y controlar no es una práctica individual ni una fase obligatoria de ITIL,
+[00:26:29.680 - 00:26:43.180] Solo es una agrupación de prácticas que complementan para facilitar la implementación y el control de los servicios digitales.
+[00:26:59.680 - 00:27:16.400] Aquí en la gestión de la configuración
+[00:27:16.400 - 00:27:19.640] hay una herramienta importante
+[00:27:19.640 - 00:27:22.120] que se llama la CMDB.
+[00:27:22.780 - 00:27:39.820] La CMDB es la base de datos de la configuraci pero en s hay que quedar claro que la CMDB no es una pr de ITIL es una herramienta que pertenece a la pr de gesti de la configuraci
+[00:27:42.640 - 00:27:49.580] Es un recurso tecnológico e informacional que apoya a la gestión de la configuración
+[00:27:49.580 - 00:27:51.360] del servicio, la CMDB.
+[00:27:52.400 - 00:27:53.580] Los CIs son
+[00:27:53.580 - 00:27:54.820] los Configuration Item,
+[00:27:55.560 - 00:27:57.020] elementos de configuración
+[00:27:57.020 - 00:27:59.660] que necesita ser gestionado
+[00:27:59.660 - 00:28:01.720] para entregar un servicio. Por ejemplo,
+[00:28:01.820 - 00:28:02.520] que hay un esquema
+[00:28:02.520 - 00:28:04.880] donde habla de la
+[00:28:04.880 - 00:28:07.620] gestión de la configuración, que puede
+[00:28:07.620 - 00:28:09.300] ser integrado, dicen, porque también
+[00:28:09.300 - 00:28:11.360] ETIL 5 dice que no
+[00:28:11.360 - 00:28:13.520] necesariamente tiene que haber una base. Puede ser
+[00:28:13.520 - 00:28:15.680] que lo tengas en un Excel,
+[00:28:15.680 - 00:28:17.440] lo tengas en un repositorio,
+[00:28:17.440 - 00:28:19.640] pero la recomendación sería
+[00:28:19.640 - 00:28:22.740] o lo perfecto sería que exista una base de configuración
+[00:28:22.740 - 00:28:24.440] pero
+[00:28:24.440 - 00:28:25.800] no necesariamente
+[00:28:25.800 - 00:28:28.220] según ITIL dicen, no necesariamente tiene que ser
+[00:28:28.220 - 00:28:30.480] una base de datos, puede ser un Excel
+[00:28:30.480 - 00:28:31.840] puede ser un repositorio
+[00:28:31.840 - 00:28:34.480] y puede buscar el medio en el cual
+[00:28:34.480 - 00:28:35.440] almacenar la información
+[00:28:35.440 - 00:28:39.980] entonces, ¿qué almacena la base de datos?
+[00:28:39.980 - 00:28:50.520] almacena los CIS como por ejemplo un servidor una servidor una aplicaci lo que es red y diferentes elementos
+[00:28:50.520 - 00:28:51.900] de configuración que haya.
+[00:28:59.620 - 00:29:02.400] La gestión de la configuración del servicio
+[00:29:02.400 - 00:29:04.180] es una práctica de gestión
+[00:29:04.180 - 00:29:06.020] que está orientada
+[00:29:06.020 - 00:29:08.720] a garantizar que la información
+[00:29:08.720 - 00:29:19.820] sobre la configuración de los servicios y los elementos que lo soportan sea precisa, confiable y esté disponible cuando se necesite.
+[00:29:21.500 - 00:29:31.400] Permite conocer qué componentes tecnológicos conforman un servicio, cómo están configurados y qué relaciones existen entre ellos.
+[00:29:38.720 - 00:29:41.700] Los objetivos de la gestión de la configuración
+[00:29:41.700 - 00:29:45.740] son identificar los elementos de configuración,
+[00:29:45.900 - 00:29:46.880] o sea, los EIs.
+[00:29:48.220 - 00:29:50.340] Mantener información precisa
+[00:29:50.340 - 00:29:54.760] y actualizada sobre los componentes de los servicios.
+[00:29:58.280 - 00:30:00.000] Identificar las relaciones
+[00:30:00.000 - 00:30:06.500] y dependencias entre los componentes.
+[00:30:10.240 - 00:30:13.580] Facilitar el análisis del impacto de los cambios.
+[00:30:15.700 - 00:30:20.300] Apoyar a la gestión de incidentes y a la gestión de problemas.
+[00:30:22.240 - 00:30:27.720] Reducir los riesgos asociados a modificaciones de la infraestructura tecnológica.
+[00:30:30.000 - 00:30:59.980] ¿Qué es la gestión de la configuración?
+[00:31:00.000 - 00:31:05.600] en el estado correcto y de que los cambios se gestionen de manera controlada.
+[00:31:10.000 - 00:31:24.240] un configuration item
+[00:31:24.240 - 00:31:26.080] un elemento de configuración
+[00:31:26.080 - 00:31:28.520] a partir de ahora vamos a decir CI
+[00:31:28.520 - 00:31:30.360] un CI
+[00:31:30.360 - 00:31:32.020] es cualquier
+[00:31:32.020 - 00:31:34.280] componente que necesita
+[00:31:34.280 - 00:31:35.400] ser gestionado
+[00:31:35.400 - 00:31:38.180] para entregar un servicio de TI
+[00:31:38.180 - 00:31:41.820] recuerden que no todos los activos
+[00:31:41.820 - 00:31:42.740] tecnológicos
+[00:31:42.740 - 00:31:45.980] tienen que registrarse como CIS
+[00:31:45.980 - 00:31:50.180] entonces, ¿qué ejemplos nos dan aquí?
+[00:31:50.780 - 00:31:52.400] dicen, elementos de configuración
+[00:31:52.400 - 00:31:54.100] ¿qué puede ser? puede ser por ejemplo
+[00:31:54.100 - 00:31:55.840] un hardware
+[00:31:55.840 - 00:31:58.380] hardware como servidores, switches, routers
+[00:31:58.380 - 00:31:59.740] firewalls
+[00:31:59.740 - 00:32:01.960] también puede ser software como Windows Server
+[00:32:01.960 - 00:32:03.740] Linux y sus aplicaciones
+[00:32:04.380 - 00:32:05.980] servicios
+[00:32:05.980 - 00:32:07.600] un servidor DNS
+[00:32:08.340 - 00:32:11.420] servidor de HCP, servidor de correo, servidor web.
+[00:32:12.920 - 00:32:16.540] También puede haber información, documentación técnica,
+[00:32:17.520 - 00:32:19.040] archivos de configuración.
+[00:32:21.280 - 00:32:24.040] También componentes virtuales, como máquinas virtuales,
+[00:32:24.740 - 00:32:36.800] como VirtualBox VMware Promox Contenedores como Docker base de datos MySQL PostgreSQL SQL Server
+[00:32:38.320 - 00:32:48.220] Entonces, eso puede ser formado parte de un CI, porque son elementos que tienen que ser gestionados para poder entregar un buen servicio.
+[00:32:55.000 - 00:32:57.000] Tipos y elementos ya hemos dicho, ¿no?
+[00:32:57.000 - 00:32:57.920] ¿Qué tipos de elementos son?
+[00:32:58.000 - 00:33:02.640] Hardware, servidores, computadoras, impresoras, UPS.
+[00:33:04.280 - 00:33:06.840] En redes y comunicaciones está más detallado acá.
+[00:33:07.120 - 00:33:10.900] Router, switches, access point, ¿no?
+[00:33:10.900 - 00:33:11.500] Fireworks.
+[00:33:12.520 - 00:33:15.140] Software, tenemos los sistemas operativos.
+[00:33:17.300 - 00:33:21.100] Base de datos MySQL, Oracle, SQL Server.
+[00:33:21.100 - 00:33:23.920] servicios de TI
+[00:33:23.920 - 00:33:25.920] como servicios DNS, servicios de
+[00:33:25.920 - 00:33:27.760] HCP, correo electrónico
+[00:33:27.760 - 00:33:31.940] componentes virtuales, máquinas
+[00:33:31.940 - 00:33:33.980] virtuales, contenedores virtuales
+[00:33:33.980 - 00:33:35.440] redes virtuales
+[00:33:35.440 - 00:33:38.660] servicios en nube
+[00:33:38.660 - 00:33:49.580] como instancias almacenamientos y recursos cloud documentaci diagramas de red manuales t
+[00:33:50.760 - 00:33:52.260] archivos de configuración.
+[00:34:01.920 - 00:34:03.980] Los atributos de un CI.
+[00:34:04.380 - 00:34:05.820] ¿Cuáles son los atributos de un CI?
+[00:34:05.820 - 00:34:09.660] Cada elemento de configuración, cada CI,
+[00:34:10.000 - 00:34:28.920] Puede contener información como su identificador único, nombre y descripción, tipo y categoría, estado actual, ubicación, versión y responsable.
+[00:34:29.700 - 00:34:34.460] Puede tener más, solamente estos son elementos básicos, o puede tener también menos, ¿no?
+[00:34:35.120 - 00:34:38.300] Va a depender ya de los datos que se requiera para cada elemento.
+[00:34:40.000 - 00:34:45.900] recuerde que una buena práctica te
+[00:34:45.900 - 00:34:48.920] sugiere no la lo que debe lo que debe o
+[00:34:48.920 - 00:34:49.600] podría ir
+[00:34:49.600 - 00:34:56.920] qué más características técnicas
+[00:34:57.480 - 00:34:59.920] relaciones y dependencias
+[00:35:00.000 - 00:35:04.000] historial de modificaciones
+[00:35:07.520 - 00:35:15.000] no todos los activos tecnológicos tienen que registrarse como 6
+[00:35:15.000 - 00:35:20.940] la organización debe determinar qué elementos necesitan controlar para
+[00:35:20.940 - 00:35:25.700] gestionar eficazmente sus servicios
+[00:35:30.000 - 00:35:37.720] la base de datos de la configuración,
+[00:35:37.820 - 00:35:39.700] ahora lo vamos a poner también como CMDB,
+[00:35:41.500 - 00:35:45.440] permite almacenar registros de los elementos de configuración,
+[00:35:46.580 - 00:35:47.600] sus relaciones,
+[00:35:47.600 - 00:35:52.100] por ejemplo, para gestionar una plataforma académica,
+[00:35:52.600 - 00:35:55.740] no basta con saber que existe un servidor web.
+[00:35:55.740 - 00:35:58.480] también necesitamos
+[00:35:58.480 - 00:36:00.740] conocer sus dependencias
+[00:36:00.740 - 00:36:02.360] con otros componentes
+[00:36:12.360 - 00:36:22.100] ac hay algo que es necesario tener una CMDB dice que no necesariamente o sea no es necesariamente obligatorio tener una CMDB
+[00:36:22.100 - 00:36:24.080] lo fundamental
+[00:36:24.080 - 00:36:25.820] es disponer de información
+[00:36:25.820 - 00:36:28.520] precisa, confiable
+[00:36:28.520 - 00:36:30.740] y accesible
+[00:36:30.740 - 00:36:32.260] sobre
+[00:36:32.260 - 00:36:34.180] la configuración de los servicios
+[00:36:34.180 - 00:36:35.260] te puedes basar en
+[00:36:35.260 - 00:36:37.720] una organización puede usar diferentes
+[00:36:37.720 - 00:36:39.380] repositorios integrados
+[00:36:40.000 - 00:36:55.280] Pueden ser hojas de Excel, archivos diferentes, pero la idea es tener repositorio, tener donde ir a buscar información sobre los elementos que conforman parte de la infraestructura TI.
+[00:37:10.000 - 00:37:14.500] relaciones con otras prácticas
+[00:37:25.000 - 00:37:26.000] Gracias.
+[00:37:55.000 - 00:37:56.000] Gracias.
+[00:38:25.000 - 00:39:03.620] bueno entonces aqu vamos a ver c se relaciona la gesti de la configuraci de los servicios o del servicio con otras pr Grupos en s la gesti de la configuraci se relaciona con el grupo de pr de
+[00:39:03.620 - 00:39:13.440] gestión de prácticas de gestión de productos y servicios en el 5 ya no hay los tres grupos que
+[00:39:13.440 - 00:39:23.060] había en el 4 en el 4 habían tres grupos que tenían los 34 prácticas prácticas de prácticas
+[00:39:23.060 - 00:39:29.620] generales de gestión prácticas de gestión de servicios prácticas de gestión técnica entre
+[00:39:29.620 - 00:39:37.960] esos tres grupos agrupaban a 34 prácticas. Aquí en ETIL 5 solamente hay dos grupos nada más. Los
+[00:39:37.960 - 00:39:47.380] dos grupos agrupan las 34 prácticas. Prácticas de productos y servicios, prácticas de gestión general.
+[00:39:50.860 - 00:39:59.020] Y la gestión de la configuración se alinea o se complementa o se mezcla con lo que es el grupo
+[00:39:59.020 - 00:40:00.000] de prácticas de gestión
+[00:40:00.000 - 00:40:05.560] de productos y servicios. ¿Quiénes son los que forman parte de ellos? La gestión de cambios,
+[00:40:05.560 - 00:40:13.380] la gestión de incidentes, la gestión de problemas, la gestión del nivel del servicio.
+[00:40:22.000 - 00:40:27.360] Tengan presente que aquí, esto de aquí es diferente a los módulos formativos que hablamos,
+[00:40:27.360 - 00:40:35.320] no msf pic caí no que profundizan más ellos en un conjunto de prácticas aquí estamos hablando
+[00:40:35.320 - 00:40:36.920] de la gestión de la configuración
+[00:40:41.980 - 00:40:47.180] entonces cuando hablamos de la habilitación del cambio a la gestión del cambio como se
+[00:40:47.180 - 00:40:54.620] relaciona proporciona información sobre los elementos de configuración 6 que podrían verse
+[00:40:54.620 - 00:41:04.580] afectados. Con la gestión de incidentes ayuda a identificar los EIs afectados por un incidente.
+[00:41:04.580 - 00:41:22.340] En la gesti de problemas apoya el an de causa ra con datos sobre los EIs y sus relaciones En la gesti de niveles de servicio identifica la infraestructura que soporta los servicios sujetos
+[00:41:22.340 - 00:41:27.660] a acuerdos de nivel de servicios, o SLAs.
+[00:41:40.000 - 00:42:04.980] La gestión de la configuración es el proceso de mantener los sistemas como el hardware
+[00:42:04.980 - 00:42:08.820] y el software informático en el estado deseado.
+[00:42:10.000 - 00:42:14.940] nos damos un break
+[00:42:14.940 - 00:42:16.760] ya
+[00:42:16.760 - 00:42:18.380] 20 minutos de break
+[00:42:29.800 - 00:42:32.600] nos damos un break de 20 minutos volvemos por favor
+[00:42:55.000 - 00:42:56.000] Gracias.
+[00:43:25.000 - 00:43:26.000] Gracias.
+[00:43:40.000 - 00:43:41.000] Gracias.
+[00:44:10.000 - 00:44:11.000] Gracias.
+[00:44:40.000 - 00:44:41.000] Gracias.
+[00:45:00.000 - 00:45:01.000] Gracias.
+[00:45:30.000 - 00:45:31.000] Gracias.
+[00:46:00.000 - 00:46:01.000] Gracias.
+[00:46:10.000 - 00:46:11.000] Gracias.
+[00:46:40.000 - 00:46:41.000] Gracias.
+[00:47:10.000 - 00:47:11.000] Gracias.
+[00:47:25.000 - 00:47:26.000] Gracias.
+[00:47:55.000 - 00:47:56.000] Gracias.
+[00:48:25.000 - 00:48:26.000] Gracias.
+[00:48:40.000 - 00:48:41.000] Gracias.
+[00:49:10.000 - 00:49:11.000] Gracias.
+[00:49:40.000 - 00:49:41.000] Gracias.
+[00:50:00.000 - 00:50:01.000] Gracias.
+[00:50:30.000 - 00:50:31.000] Gracias.
+[00:51:00.000 - 00:51:01.000] Gracias.
+[00:51:10.000 - 00:51:11.000] Gracias.
+[00:51:40.000 - 00:51:41.000] Gracias.
+[00:52:10.000 - 00:52:11.000] Gracias.
+[00:52:25.000 - 00:52:26.000] Gracias.
+[00:52:55.000 - 00:52:56.000] Gracias.
+[00:53:25.000 - 00:53:26.000] Gracias.
+[00:53:40.000 - 00:53:41.000] Gracias.
+[00:54:10.000 - 00:54:11.000] Gracias.
+[00:54:40.000 - 00:54:41.000] Gracias.
+[00:55:00.000 - 00:55:01.000] Gracias.
+[00:55:30.000 - 00:55:31.000] Gracias.
+[00:56:00.000 - 00:56:01.000] Gracias.
+[00:56:10.000 - 00:56:11.000] Gracias.
+[00:56:40.000 - 00:56:41.000] Gracias.
+[00:57:10.000 - 00:57:11.000] Gracias.
+[00:57:25.000 - 00:57:26.000] Gracias.
+[00:57:55.000 - 00:57:56.000] Gracias.
+[00:58:25.000 - 00:58:26.000] Gracias.
+[00:58:40.000 - 00:58:41.000] Gracias.
+[00:59:10.000 - 00:59:11.000] Gracias.
+[00:59:40.000 - 00:59:41.000] Gracias.
+[01:00:00.000 - 01:00:01.000] Gracias.
+[01:00:30.000 - 01:00:31.000] Gracias.
+[01:01:00.000 - 01:01:01.000] Gracias.
+[01:01:10.000 - 01:01:11.000] Gracias.
+[01:01:40.000 - 01:01:41.000] Gracias.
+[01:02:10.000 - 01:02:11.000] Gracias.
+[01:02:25.000 - 01:02:26.000] Gracias.
+[01:02:55.000 - 01:02:56.000] Gracias.
+[01:03:25.000 - 01:03:26.000] Gracias.
+[01:03:40.000 - 01:03:41.000] Gracias.
+[01:04:10.000 - 01:04:11.000] Gracias.
+[01:04:40.000 - 01:04:41.000] Gracias.
+[01:05:00.000 - 01:05:01.000] Gracias.
+[01:05:30.000 - 01:05:31.000] Gracias.
+[01:06:00.000 - 01:06:01.000] Gracias.
+[01:06:10.000 - 01:06:11.000] Gracias.
+[01:06:40.000 - 01:07:01.900] Bien, entonces
+[01:07:01.900 - 01:07:03.080] hablemos
+[01:07:03.080 - 01:07:05.760] la gestión de la configuración
+[01:07:05.760 - 01:07:07.980] es el proceso de mantener
+[01:07:07.980 - 01:07:15.240] los sistemas como el hardware, el software informático en el estado deseado.
+[01:07:22.200 - 01:07:37.020] La gesti de la configuraci del servicio y su relaci con los tickets Recuerde que ven hablando anteriormente si nosotros tenemos por un ejemplo
+[01:07:38.040 - 01:07:39.220] damos servicios
+[01:07:39.220 - 01:07:40.840] de internet
+[01:07:40.840 - 01:07:46.380] a un cliente C
+[01:07:46.380 - 01:07:51.220] nos registra un incidente.
+[01:07:51.220 - 01:07:55.400] el incidente se registra
+[01:07:55.400 - 01:07:57.800] mediante un ticket
+[01:07:57.800 - 01:08:01.200] y los tickets se trabajan
+[01:08:01.200 - 01:08:03.440] mediante orden de llegada
+[01:08:03.440 - 01:08:05.620] o nivel de urgencia de prioridades
+[01:08:05.620 - 01:08:07.740] ya
+[01:08:07.740 - 01:08:10.980] el ticket lo atendemos
+[01:08:10.980 - 01:08:13.620] al cliente
+[01:08:13.620 - 01:08:14.620] atendemos su ticket
+[01:08:14.620 - 01:08:16.760] de incidente
+[01:08:16.760 - 01:08:19.620] y le damos solución lo más pronto
+[01:08:19.620 - 01:08:20.140] posible
+[01:08:20.140 - 01:08:22.900] hasta ahí
+[01:08:22.900 - 01:08:24.120] todo bien
+[01:08:24.120 - 01:08:28.060] pero la siguiente semana
+[01:08:28.060 - 01:08:29.340] ocurre lo mismo
+[01:08:29.340 - 01:08:32.520] vuelve el incidente
+[01:08:32.520 - 01:08:34.720] se vuelve a gestionar el ticket
+[01:08:34.720 - 01:08:36.480] se vuelve a priorizar el ticket
+[01:08:36.480 - 01:08:38.320] se da en el menor tiempo posible
+[01:08:38.320 - 01:08:50.400] soluci al incidente y de aqu van a haber intermitencias de incidentes o sea constantemente va a haber incidentes en ese mismo cliente
+[01:08:51.720 - 01:08:55.840] Si yo tengo una herramienta como un software que entregue tickets,
+[01:08:58.320 - 01:09:02.620] lo que va a hacer la etiquetadora o la gestión de tickets o los tickets, ¿qué van a hacer?
+[01:09:02.620 - 01:09:04.600] porque la mesa de servicio es la que
+[01:09:04.600 - 01:09:06.080] registra los tickets
+[01:09:06.080 - 01:09:09.120] simplemente va a
+[01:09:09.120 - 01:09:11.920] registrar el incidente
+[01:09:11.920 - 01:09:12.600] y va a dar
+[01:09:12.600 - 01:09:15.420] la prioridad en el menor
+[01:09:15.420 - 01:09:16.900] tiempo posible de dar solución
+[01:09:16.900 - 01:09:18.380] nada más, hasta ahí
+[01:09:18.380 - 01:09:21.140] no tenemos una buena gestión
+[01:09:21.140 - 01:09:23.140] no, porque no vemos
+[01:09:23.140 - 01:09:25.140] más allá, no vemos más allá de donde
+[01:09:25.140 - 01:09:25.640] estamos
+[01:09:25.640 - 01:09:31.100] pero si nuestra gestión de
+[01:09:31.100 - 01:09:33.300] tickets, nuestros tickets se relacionan
+[01:09:33.300 - 01:09:36.180] con la gestión de la configuración donde
+[01:09:36.180 - 01:09:37.020] el elemento,
+[01:09:37.580 - 01:09:41.680] el elemento, el ítem de configuración, el
+[01:09:41.680 - 01:09:45.160] elemento está fallado o tiene una gestión
+[01:09:45.160 - 01:09:47.580] de incidentes ahí también, ¿no? Está
+[01:09:47.580 - 01:09:48.960] relacionado con la gestión de base de
+[01:09:48.960 - 01:09:51.340] datos de la configuración. Entonces,
+[01:09:51.460 - 01:09:54.320] cuando hagamos nuestro reporte, nos va a
+[01:09:54.320 - 01:09:58.900] salir de que ese cliente Z tiene una
+[01:09:58.900 - 01:10:00.000] una masiva
+[01:10:00.000 - 01:10:01.320] cantidad de incidentes
+[01:10:01.320 - 01:10:03.420] y recurrentes, ¿no?
+[01:10:03.920 - 01:10:05.680] ¿Cómo lo vamos a poder determinar?
+[01:10:05.840 - 01:10:07.940] Mediante una base de datos
+[01:10:07.940 - 01:10:09.460] de configuración o
+[01:10:09.460 - 01:10:11.640] algo donde se almacenen los incidentes
+[01:10:11.640 - 01:10:13.960] que nos pueden dar un reporte general,
+[01:10:14.140 - 01:10:15.060] ¿no? Un reporte total
+[01:10:15.060 - 01:10:17.880] de cuántos incidentes mensuales ha habido.
+[01:10:19.480 - 01:10:19.840] Entonces,
+[01:10:20.520 - 01:10:22.120] es muy importante que la gestión
+[01:10:22.120 - 01:10:23.160] de la configuración
+[01:10:23.160 - 01:10:25.300] y su relación con los tickets.
+[01:10:30.000 - 01:10:37.760] lo que dice acá dice gestión de la configuración del servicio en relación con tickets.
+[01:10:38.360 - 01:10:46.760] Y TIL 5 se garantiza que la información precisa, confiable y actualizada de los elementos de configuración,
+[01:10:47.940 - 01:10:52.820] 6, sus relaciones estén disponibles para la gestión de los servicios.
+[01:10:52.820 - 01:10:57.000] en la relación con los tickets
+[01:10:57.000 - 01:11:01.980] un usuario reporta un incidente o solicitud
+[01:11:01.980 - 01:11:05.720] la mesa de servicios
+[01:11:05.720 - 01:11:08.620] registra y gestiona el ticket
+[01:11:08.620 - 01:11:20.320] le da un n de ticket la gesti de la configuraci identifica los EIs afectados sus relaciones y el impacto
+[01:11:20.320 - 01:11:27.320] y la resolución, se resuelve el ticket con información confiable de configuración.
+[01:11:28.820 - 01:11:34.760] Es decir, se resuelve el incidente, pero no sin antes también haber marcado,
+[01:11:34.760 - 01:11:41.200] haber guardado la información del incidente o el problema que ha habido ahí en este caso.
+[01:11:43.000 - 01:11:49.900] Tiene que gestionarse de esa manera. ¿Qué aporta? Identificar el seguido afectado por el ticket.
+[01:11:51.340 - 01:12:00.320] Permite analizar el impacto del incidente o cambio. Va a reducir el tiempo de diagnóstico y resolución.
+[01:12:00.320 - 01:12:06.800] mejora la calidad de la información del servicio
+[01:12:06.800 - 01:12:12.140] apoya la gestión de incidentes, problemas y cambios
+[01:12:12.140 - 01:12:18.200] un ejemplo de uso
+[01:12:18.200 - 01:12:22.680] incidente en el servidor web no está disponible
+[01:12:22.680 - 01:12:48.280] se genera un ticket la base de datos o la CMDB identifica como elemento de configuraci como que el servidor web y sus dependencias son la base de datos DNS se diagnostica y se restaura en el tiempo menos posible pero demos cuenta de que se ha almacenado tambi en la base de datos
+[01:12:55.000 - 01:13:06.760] actividades claves de la gestión de la configuración.
+[01:13:10.200 - 01:13:13.400] ¿Cuáles son las actividades claves de la gestión de la configuración?
+[01:13:13.400 - 01:13:21.060] Sus actividades claves son identificar, determinar qué elementos de configuración deben ser gestionados,
+[01:13:21.060 - 01:13:24.080] registrar
+[01:13:24.080 - 01:13:26.260] documentar y mantener
+[01:13:26.260 - 01:13:28.200] los atributos y la información
+[01:13:28.200 - 01:13:29.020] de cada CI
+[01:13:29.020 - 01:13:34.160] establecer relaciones
+[01:13:34.160 - 01:13:36.340] identificar y gestionar
+[01:13:36.340 - 01:13:38.240] las relaciones y dependencias
+[01:13:38.240 - 01:13:39.300] entre los CIs
+[01:13:39.300 - 01:13:51.320] mantener y actualizar mantener la informaci actualizada durante todo el ciclo de vida de los CIS
+[01:13:55.320 - 01:14:00.940] verificar, comprobar la exactitud, integridad y calidad de la información.
+[01:14:00.940 - 01:14:15.800] El propósito es garantizar que la información sea precisa, confiable sobre la configuración de los servicios y los elementos de configuración y estén disponibles cuando y donde se necesite.
+[01:14:22.280 - 01:14:30.860] Registrar versus gestionar tickets. Una cosa es registrar el ticket y otra cosa es gestionar el ticket.
+[01:14:30.940 - 01:14:39.520] dice no situación actual
+[01:14:39.520 - 01:14:43.360] solo generamos un ticket por una
+[01:14:43.360 - 01:14:44.500] incidencia
+[01:14:44.500 - 01:14:50.360] se registra la incidencia si atiende el
+[01:14:50.360 - 01:14:53.240] caso se cierra ticket hasta ahí
+[01:14:53.240 - 01:14:56.140] solamente con la herramienta de ticket
+[01:14:56.140 - 01:15:00.000] nada más que lo brinda o que lo realiza
+[01:15:00.000 - 01:15:02.760] el centro de servicios o el service deck.
+[01:15:04.740 - 01:15:06.360] Entonces, cuando hacemos todo eso,
+[01:15:07.140 - 01:15:09.880] no se gestiona la configuración del servicio.
+[01:15:10.020 - 01:15:12.240] No hay ninguna gestión con la configuración del servicio ahí.
+[01:15:13.080 - 01:15:15.040] Simplemente tenemos una herramienta
+[01:15:15.040 - 01:15:17.440] que genera tickets nada más para atención.
+[01:15:17.660 - 01:15:18.060] Hasta ahí.
+[01:15:20.720 - 01:15:22.600] El enfoque de ITIN dice, ¿no?
+[01:15:22.660 - 01:15:25.860] El ticket se integra con la gestión de configuración del servicio
+[01:15:25.860 - 01:15:28.640] para obtener un mayor control,
+[01:15:28.640 - 01:15:31.020] diagnóstico y trazabilidad.
+[01:15:33.080 - 01:15:35.780] Incidencia, hay un registro y atención,
+[01:15:36.460 - 01:15:38.240] gestión de la configuración para
+[01:15:38.240 - 01:15:41.100] determinar los EIs y las relaciones que
+[01:15:41.100 - 01:15:43.880] hay y el resultado es un mejor
+[01:15:43.880 - 01:15:48.000] diagnóstico, menor tiempo y resolución
+[01:15:48.000 - 01:15:49.640] y trazabilidad.
+[01:15:50.700 - 01:15:54.560] ¿Qué necesitamos? Identificar, registrar
+[01:15:54.560 - 01:15:55.820] los EIs principales,
+[01:15:55.820 - 01:16:00.340] relacionar los tickets con el CI afectado
+[01:16:00.340 - 01:16:05.500] mantener información básica de configuración
+[01:16:05.500 - 01:16:22.760] definir responsables y su procedimiento simple Una herramienta de tickets es un buen inicio pero solo generamos valor con ETIL 5
+[01:16:22.760 - 01:16:30.100] cuando la integramos a la gestión de la configuración del servicio y lo asociamos a un proceso.
+[01:16:30.100 - 01:16:41.320] Registrar un ticket no es lo mismo que gestionar un incidente
+[01:16:41.320 - 01:16:45.660] Si una organización únicamente genera tickets
+[01:16:45.660 - 01:16:48.260] Cuando ocurre una incidencia
+[01:16:48.260 - 01:16:51.720] Está realizando una actividad de registros
+[01:16:51.720 - 01:16:56.060] Pero no necesariamente está desarrollando
+[01:16:56.060 - 01:16:59.300] La práctica de gestión de incidentes de IT
+[01:16:59.300 - 01:17:06.920] no, por ejemplo dice generar un número de ticket
+[01:17:06.920 - 01:17:09.820] se clasifique y priorice el incidente
+[01:17:09.820 - 01:17:12.620] registrar la descripción de la falla
+[01:17:12.620 - 01:17:14.460] evaluar el impacto a la urgencia
+[01:17:14.460 - 01:17:18.860] identificar al usuario
+[01:17:18.860 - 01:17:23.680] establecer responsabilidades
+[01:17:23.680 - 01:17:38.480] almacenar informaci cuando hablamos de almacenar informaci diagnosticamos y restablecemos el servicio
+[01:17:38.480 - 01:17:43.400] Mantener un registro, realizar un seguimiento y evaluar resultados.
+[01:17:55.000 - 01:18:17.060] generar tickets
+[01:18:17.060 - 01:18:20.080] es registrar información
+[01:18:20.080 - 01:18:22.060] gestionar
+[01:18:22.060 - 01:18:24.100] es utilizar esta información
+[01:18:24.100 - 01:18:34.060] organizar recursos y tomar decisiones para alcanzar resultados y generar valor.
+[01:18:41.780 - 01:18:50.100] No es necesario integrar una CMDB para gestionar incidentes Hay que aclarar eso Pero lo podemos desde los repositores
+[01:18:50.200 - 01:18:53.180] pero creo que es más difícil de gestionar desde los repositores.
+[01:18:53.360 - 01:18:55.680] Pero bueno, así lo indica ITIL.
+[01:19:04.060 - 01:19:06.560] La gestión de la configuración
+[01:19:06.560 - 01:19:11.520] no es sinónimo con la gestión de activos.
+[01:19:12.480 - 01:19:15.800] Aunque las dos disciplinas estén relacionadas,
+[01:19:16.940 - 01:19:22.080] la gestión de activos es un proceso reconocido de contabilidad
+[01:19:22.080 - 01:19:25.220] que incluye la depreciación contable.
+[01:19:29.200 - 01:19:34.660] La gestión de activos de TI sirve para garantizar que los activos de una organización
+[01:19:34.660 - 01:19:41.820] se contabilizan, despliegan, mantienen, actualizan y eliminan en el momento oportuno.
+[01:19:43.440 - 01:19:47.800] En pocas palabras, para garantizar que los elementos valiosos,
+[01:19:48.680 - 01:19:53.860] tangibles e intangibles de tu organización, tengan seguimiento y uso.
+[01:20:00.000 - 01:20:06.720] ¿Alguna consulta hasta acá?
+[01:20:06.720 - 01:20:24.540] vamos a ver un video
+[01:20:24.540 - 01:20:25.340] de ahí vamos a hacer
+[01:20:25.340 - 01:20:28.780] hay un conjunto de preguntas relacionadas con
+[01:20:28.780 - 01:20:30.780] la gestión de la confinación
+[01:20:30.780 - 01:20:31.740] con lo que hemos visto ya
+[01:20:36.720 - 01:20:37.720] Gracias.
+[01:21:06.720 - 01:21:26.160] miren hay un software que es software libre GLPI Pero tambi hay con licencia Y eso es el que vamos a ver ahorita
+[01:21:40.000 - 01:21:41.000] Gracias.
+[01:22:10.000 - 01:22:35.440] Gracias en el chat le voy a dejar el otro ya
+[01:22:35.440 - 01:22:37.960] con el que se trabaja
+[01:22:37.960 - 01:22:39.200] con el que es agua libre
+[01:22:39.200 - 01:22:44.040] le voy a dejar el link ahí
+[01:22:44.040 - 01:22:47.860] más o menos de idea
+[01:22:47.860 - 01:22:50.100] de verdad que
+[01:22:50.100 - 01:22:51.500] le recomendaría que se
+[01:22:51.500 - 01:22:54.080] metan bastante en esto, yo recién me he enterado
+[01:22:54.080 - 01:22:54.740] de esto
+[01:22:55.000 - 01:22:57.380] Sé que hay varios que están trabajando con ello.
+[01:22:59.060 - 01:23:04.360] Los que no hay que integrarse aquí porque está dando bastante prestaciones.
+[01:23:06.200 - 01:23:11.740] CMDB, mesas de ayuda, inventario de la nube, finanzas, flujos de trabajo.
+[01:23:12.980 - 01:23:14.320] Y sobre todo, ¿qué software libre?
+[01:23:14.320 - 01:23:22.000] ahí les he mandado en el chat
+[01:23:22.000 - 01:23:25.360] para que ustedes después lo ubiquen
+[01:23:25.360 - 01:23:29.700] pero ahorita vamos a hablar de uno que es con licencia
+[01:23:44.320 - 01:23:50.860] los saludos de nuevo para una sesi m de c configurar el Service
+[01:23:50.860 - 01:23:56.300] Decks Plus. En esta ocasión les mostraremos cómo configurar una CMDB y su importancia
+[01:23:56.300 - 01:24:02.480] dentro de la gestión de ITCM. Una base de datos de la gestión de configuración, o
+[01:24:02.480 - 01:24:07.060] CMDB, por sus siglas en inglés, es una base de datos que contiene toda la información
+[01:24:07.060 - 01:24:11.200] relevantes sobre los componentes de hardware y software utilizados en los servicios de TI
+[01:24:11.200 - 01:24:15.500] dentro de una organización, así como las relaciones, los sitios de acumulación o CI.
+[01:24:16.360 - 01:24:21.360] Una CMDB proporciona una lista organizada de todos los datos de configuración, así como un
+[01:24:21.360 - 01:24:26.500] medio para examinar esos datos desde cualquier perspectiva deseada. Dentro de una CMDB contamos
+[01:24:26.500 - 01:24:31.620] con diferentes CI y cada uno de ellos cuenta con sus atributos. A continuación, mostraré un
+[01:24:31.620 - 01:24:36.800] pequeño ejemplo sobre los CI, sus atributos e interconexiones. Tomaremos en cuenta algunos
+[01:24:36.800 - 01:24:42.540] seis más comunes dentro de una organización. Primero, tenemos a los usuarios finales a los
+[01:24:42.540 - 01:24:47.740] cuales denominaremos empleados, quienes tienen sus atributos como número de identificación,
+[01:24:48.360 - 01:24:54.440] apellidos, nombres, entre otra información. Por lo general, un usuario consumidor final
+[01:24:54.440 - 01:25:00.000] pertenece a un departamento el cual cuenta con sus atributos correspondientes como la división
+[01:25:00.000 - 01:25:07.980] encargado de la misma, usuario, pertenecientes a este departamento, entre otros. Ahora veremos
+[01:25:07.980 - 01:25:12.380] los seguidores relacionados a la infraestructura de TI, donde en primera instancia tenemos a un
+[01:25:12.380 - 01:25:18.360] servidor físico cuyos atributos son el número de serie, marca, modelo, entre otros. También
+[01:25:18.360 - 01:25:23.000] contamos con un servidor virtual el cual está dedicado a aplicaciones críticas del negocio,
+[01:25:23.000 - 01:25:28.760] donde como observamos tiene atributos similares al servidor físico, solo con variantes como qué
+[01:25:28.760 - 01:25:35.480] aplicación tiene anidada, cuál es su servidor cost, entre otros. Otro CI que no es muy común que se le
+[01:25:35.480 - 01:25:40.880] atribuya o se le configure sus atributos son las aplicaciones, que podría compartir algunos de
+[01:25:40.880 - 01:25:45.480] ellos con los servidores, solo que se le asignó un dueño funcional y un operativo, por ejemplo,
+[01:25:45.480 - 01:25:52.360] así también como es donde está alojada como la versión actual de la misma. Ahora mostraremos
+[01:25:52.360 - 01:25:58.060] el primer relacionamiento donde el atributo del usuario converge con el CI del departamento,
+[01:25:58.060 - 01:25:59.720] así como de manera inversa.
+[01:26:00.400 - 01:26:05.220] Ahora, encapsularemos los atributos más comunes entre los servidores y la aplicación.
+[01:26:06.000 - 01:26:19.340] Al final vemos la interconexi final entre los EIs y como vemos hay diferentes relaciones entre cada uno de los atributos de los seis mostrados Ahora veremos a fondo una CMDB dentro de Service Dex Plus
+[01:26:20.620 - 01:26:25.620] Tener una buena administración de una CMDB, tenemos un alcance funcional, administrativo
+[01:26:25.620 - 01:26:30.260] y de riesgo los cuales nos convertirán en un estado proactivo y pro reactivo a raíz
+[01:26:30.260 - 01:26:34.240] de la información que nos proporciona para la toma de decisiones al momento de aplicar
+[01:26:34.240 - 01:26:37.640] cambios, renovaciones, asociaciones y relaciones.
+[01:26:37.640 - 01:26:50.680] La CMDB de ServiceDex Plus puede mostrar el relacionamiento de nuestros EIs de varias maneras, algunas de ellas pueden ser de tipo clúster o de árbol donde podemos definir la vista que más convenga.
+[01:26:52.680 - 01:26:57.720] Ahora mostramos cómo podemos interactuar con la CMDB y los beneficios que conlleva esto.
+[01:26:57.720 - 01:27:08.680] Dentro de las acciones principales, la CMDB nos ayuda a contar con un registro de las acciones en las cuales está involucrado uno o más activos dentro de nuestra organización
+[01:27:08.680 - 01:27:15.500] para posteriormente tomar decisiones basadas en análisis de riesgos como buena práctica al momento de planear cualquier tipo de cambio,
+[01:27:15.500 - 01:27:34.540] as como la gesti administrativa de los mismos para controlar el ciclo de vida de cada uno de los activos o CIGs para mantener una salud sana de contratos y gentes entre otros Debemos tener claro los elementos clave dentro de una CMDB
+[01:27:35.120 - 01:27:37.080] Para contar con una buena gestión de la misma,
+[01:27:37.300 - 01:27:40.420] esos elementos clave son elementos de configuración,
+[01:27:40.820 - 01:27:43.780] que son todas las entidades dentro de una infraestructura de TI,
+[01:27:44.180 - 01:27:46.600] las cuales pueden ser, como lo vimos anteriormente,
+[01:27:46.600 - 01:27:50.640] un equipo de cómputo, un grupo de personas, aplicaciones, etc.
+[01:27:52.220 - 01:27:53.160] Tipos de CI.
+[01:27:53.160 - 01:28:01.700] Esto nos ayuda a la correcta clasificación de nuestros EIs donde colocaremos o alogaremos nuestros EIs como usuarios, departamentos y servicios.
+[01:28:02.660 - 01:28:17.860] Por último, las relaciones donde definimos o establecemos qué tipo de nexo o relación tiene uno o más EIs dentro de la organización, como por ejemplo, cierto sistema operativo instalado en el servidor de correo electrónico que está conectado a la aplicación de CRM.
+[01:28:17.860 - 01:28:25.180] Ahora veamos paso a paso cómo construir una CMDB efectiva dentro de ServiceX Plus.
+[01:28:25.180 - 01:28:27.780] Paso 1. Configuraremos los tipos de CI.
+[01:28:27.780 - 01:28:33.100] Primero, debemos agregar o crear los tipos de CI correspondientes o que sean requeridos.
+[01:28:33.100 - 01:28:50.000] Ya que agregamos nuestro tipo de CI el siguiente paso es definir el tipo de CI que ser alojado en la categor correspondiente
+[01:28:56.400 - 01:29:04.120] A nuestro CI le podemos agregar atributos personalizados y posteriormente ya que le hayamos definido el tipo de CI.
+[01:29:04.120 - 01:29:14.400] Para una mejor administración es posible agregarle relaciones por default a cada uno de nuestros seis.
+[01:29:14.400 - 01:29:28.400] Música
+[01:29:34.120 - 01:29:49.520] Ahora veremos los pasos para agregar CIs a nuestra CMDB.
+[01:29:50.700 - 01:29:54.320] Podemos crear un CI manualmente a través de un pequeño formulario.
+[01:30:00.000 - 01:30:17.060] de ser requerido por la cantidad de CIS a importar puede ser a través de un archivo CSV.
+[01:30:17.780 - 01:30:25.120] También, nuestra CMDB puede ser alimentada de CIS a través de la integración de ServiceX Plus con OPManager y Application Manager.
+[01:30:26.060 - 01:30:27.920] Ahora, definamos las relaciones.
+[01:30:27.920 - 01:30:35.260] Para una mejor visualización de nuestra CMDB y los EIs, podremos definir los tipos de relacionamiento necesarios.
+[01:30:36.840 - 01:30:41.380] Después de definir las relaciones, configuramos las relaciones para cada tipo de EI.
+[01:30:45.060 - 01:30:51.080] Ya terminando los dos últimos pasos, podemos agregar las relaciones a cada uno de los EIs de manera individual.
+[01:30:57.920 - 01:31:07.800] Al completar los pasos necesarios, podremos ver las relaciones que se han configurado.
+[01:31:10.000 - 01:31:27.940] Ahora ejemplificaremos la interacción de la CMDB en diferentes procesos dentro de una organización.
+[01:31:28.760 - 01:31:31.700] Nuestro escenario será la migración de Windows 2012.
+[01:31:33.880 - 01:31:36.620] Anexaremos los tipos de seguir requeridos para este cambio.
+[01:31:40.000 - 01:31:52.760] Agregamos los tipos de relaciones necesarios para los seis.
+[01:32:03.260 - 01:32:05.840] Indicamos las relaciones que tendrán entre cada seis.
+[01:32:10.000 - 01:32:12.000] y
+[01:32:12.000 - 01:32:14.000] y
+[01:32:14.000 - 01:32:16.000] y
+[01:32:16.000 - 01:32:18.000] y
+[01:32:18.000 - 01:32:20.000] y
+[01:32:20.000 - 01:32:22.000] y
+[01:32:22.000 - 01:32:24.000] y
+[01:32:24.000 - 01:32:38.480] y y y y y y Ya que hayamos definido los CI y sus relaciones podremos visualizar las relaciones dentro de la vista de CI
+[01:32:38.480 - 01:32:55.720] Ya con las definiciones de relacionamiento y confirmación de las mismas, crearemos una solicitud de cambio donde usaremos nuestro Configuration Item.
+[01:33:09.460 - 01:33:17.720] Ya creada la solicitud de cambio, damos clic en el ícono de relaciones para ver las relaciones asociadas al Configuration Item y colocarlo en el campo.
+[01:33:20.500 - 01:33:26.300] Ya que tengamos el despliegue de la vista de relaciones, podremos guardar la misma y definir los detalles y atributos.
+[01:33:27.360 - 01:33:33.080] Ahora podemos exportar la vista o nuestras relaciones de diferentes formatos.
+[01:33:33.080 - 01:33:55.100] Podremos administrar nuestras vistas visualizando de diferentes maneras y as como se muestra es de sencilla y f la gesti de una CMDB dentro de ServiceXplot
+[01:33:55.320 - 01:33:55.840] Hasta pronto.
+[01:34:10.000 - 01:34:11.000] Gracias.
+[01:34:40.000 - 01:34:41.000] Gracias.
+[01:35:00.000 - 01:35:09.380] bien vamos a ver entonces
+[01:35:09.380 - 01:35:12.320] preguntas básicas de las que han venido
+[01:35:12.320 - 01:35:13.860] ahí de lo que hemos tocado el tema ya
+[01:35:13.860 - 01:35:20.980] si gusto lo puedes poner en el chat
+[01:35:20.980 - 01:35:22.880] según tu criterio pues a ver vamos
+[01:35:22.880 - 01:35:23.140] viendo
+[01:35:23.140 - 01:35:32.340] ¿Cuál es el propósito de la gestión de la configuración?
+[01:35:45.060 - 01:35:47.900] Tiene que ver con los CIs, ¿no es cierto?
+[01:35:53.140 - 01:36:16.700] es el prop de la gesti de la configuraci del servicio es el prop de la gesti de la configuraci del servicio
+[01:36:21.180 - 01:36:36.860] Garantizar que la información sobre la configuración de los servicios, los EIs y sus relaciones sean precisas, confiables y esté disponible cuando se necesite.
+[01:36:36.860 - 01:36:41.180] lo que indica aquí es de que por ejemplo
+[01:36:41.180 - 01:36:43.300] debemos tener información
+[01:36:43.300 - 01:36:45.420] de cada elemento de configuración
+[01:36:45.420 - 01:36:46.880] debemos tener
+[01:36:46.880 - 01:36:48.800] información, características
+[01:36:48.800 - 01:36:50.640] técnicas
+[01:36:50.640 - 01:36:53.620] incidencias que hayan ocurrido
+[01:36:53.620 - 01:36:54.440] anteriormente
+[01:36:54.440 - 01:36:57.360] si nosotros mantenemos actualizado
+[01:36:57.360 - 01:36:57.740] eso
+[01:36:57.740 - 01:37:01.040] vamos a tener una herramienta de gran ayuda
+[01:37:01.040 - 01:37:03.080] ante un incidente o ante un problema
+[01:37:03.080 - 01:37:06.940] si no lo tenemos actualizado
+[01:37:06.940 - 01:37:08.920] digamos no nos va a servir de mucho
+[01:37:08.920 - 01:37:12.840] entonces aquí la actualización es constante
+[01:37:33.080 - 01:37:36.440] que es un elemento de configuraci OCI
+[01:37:55.000 - 01:38:02.140] hemos dicho no puede ser un software
+[01:38:02.140 - 01:38:03.340] como windows
+[01:38:03.340 - 01:38:07.060] un componente que entrega un servicio
+[01:38:07.060 - 01:38:12.100] ya
+[01:38:12.100 - 01:38:17.780] más específico por ejemplo puede ser un
+[01:38:17.780 - 01:38:18.180] software
+[01:38:18.180 - 01:38:24.540] cualquier a ver cualquier activo que
+[01:38:24.540 - 01:38:26.780] debe controlarse
+[01:38:26.780 - 01:38:28.900] y gestionarse, sería mejor la palabra, ¿no?
+[01:38:32.820 - 01:38:33.340] Claro.
+[01:38:34.340 - 01:38:36.760] Un router, un switch,
+[01:38:37.600 - 01:38:38.500] un servidor,
+[01:38:39.500 - 01:38:41.720] un sistema operativo Windows Windows 11
+[01:38:59.180 - 01:39:03.380] Un componente que necesita ser gestionado para entregar un servicio.
+[01:39:06.200 - 01:39:09.640] ¿Todos los activos de DTI son elementos de configuración?
+[01:39:10.000 - 01:39:13.520] ¿Qué hemos dicho ahí en el...
+[01:39:13.520 - 01:39:14.420] Como está hablando?
+[01:39:14.560 - 01:39:16.760] Todos los elementos son elementos...
+[01:39:16.760 - 01:39:19.380] Todos los activos de TI son elementos de configuración.
+[01:39:20.040 - 01:39:20.480] ¿Sí?
+[01:39:20.660 - 01:39:21.020] ¿Todos?
+[01:39:31.280 - 01:39:32.940] Todos los activos de TI...
+[01:39:32.940 - 01:39:33.360] A ver, miren.
+[01:39:33.460 - 01:39:34.580] Eso lo hemos visto en una PPT.
+[01:39:34.680 - 01:39:35.280] Está escrito ahí.
+[01:39:37.080 - 01:39:38.100] Sí está escrito.
+[01:39:38.340 - 01:39:38.560] A ver.
+[01:39:38.560 - 01:39:40.060] si está la atención la ha visto ahí
+[01:39:40.060 - 01:39:43.000] todos los activos de TI son elementos
+[01:39:43.000 - 01:39:44.660] de configuración necesitan estar
+[01:39:44.660 - 01:39:47.160] como elementos de configuración
+[01:40:00.000 - 01:40:02.140] me han dicho por ahí que sí
+[01:40:14.140 - 01:40:15.720] no hay problema, vale equivocarse
+[01:40:15.720 - 01:40:18.160] acá estamos para consensuar, para dialogar
+[01:40:18.160 - 01:40:26.080] no todos, muy bien
+[01:40:26.080 - 01:40:27.400] a ver, vamos viendo acá
+[01:40:27.400 - 01:40:33.000] Claro, no todos se consideran CIS.
+[01:40:34.720 - 01:40:38.800] Solamente son aquellos componentes que necesitan ser gestionados
+[01:40:38.800 - 01:40:42.640] desde la perspectiva de la configuración del servicio.
+[01:40:42.640 - 01:40:48.700] O sea, no todos los elementos tienen que ser CIS.
+[01:40:51.840 - 01:40:53.820] Eso lo hemos visto en una PPT, también dicen,
+[01:40:53.820 - 01:40:56.120] no necesariamente todos los elementos
+[01:40:56.120 - 01:40:57.740] tienen que ser
+[01:40:57.740 - 01:41:00.400] elementos de configuración
+[01:41:00.400 - 01:41:05.980] ¿a qué módulo especializado
+[01:41:05.980 - 01:41:07.900] pertenece esta práctica? ¿se acuerdan de los
+[01:41:07.900 - 01:41:09.640] módulos, de los tres módulos que hablamos?
+[01:41:12.580 - 01:41:16.240] a ver MCFS PIC CAI de ellos
+[01:41:27.240 - 01:41:27.740] ¿cuál de ellos?
+[01:41:40.000 - 01:41:53.860] ¿Se acuerdan que hablábamos, no? Que son 34 prácticas divididas en dos grupos, pero hay también módulos formativos que son MSF, SF, PIC y CAI.
+[01:41:53.860 - 01:41:58.360] ¿A qué módulo pertenece esta práctica?
+[01:42:02.360 - 01:42:04.500] Pertenece, vamos a ver entonces.
+[01:42:04.500 - 01:42:11.680] pertenece al módulo PIC
+[01:42:11.680 - 01:42:14.680] de planificar, implementar y controlar.
+[01:42:14.760 - 01:42:16.380] Planificar, implementar y controlar.
+[01:42:17.440 - 01:42:18.960] Al módulo PIC.
+[01:42:19.980 - 01:42:20.720] ¿Junto con quién?
+[01:42:20.820 - 01:42:22.280] Con la gestión de problemas,
+[01:42:22.440 - 01:42:23.680] la gestión de incidentes.
+[01:42:23.740 - 01:42:24.380] También pertenece,
+[01:42:24.480 - 01:42:35.680] uno de los que pertenecen ah tambi La gesti del nivel del servicio Y la gesti de cambios tambi aqu est
+[01:42:35.980 - 01:42:38.480] Son módulos formativos.
+[01:42:45.760 - 01:42:49.380] Tener una CMDB significa que estamos gestionando
+[01:42:49.380 - 01:42:50.900] la configuración que dicen.
+[01:42:50.900 - 01:42:55.980] recuerda la CMDB
+[01:42:55.980 - 01:42:58.040] es la base de datos de la configuración
+[01:43:18.040 - 01:43:18.520] ...
+[01:43:20.900 - 01:43:21.900] Gracias.
+[01:43:40.000 - 01:43:58.540] o sea, la pregunta sería
+[01:43:58.540 - 01:44:01.000] ¿es necesario también tener una CMDB?
+[01:44:01.160 - 01:44:02.460] porque si tenemos una CMDB
+[01:44:02.460 - 01:44:04.900] ¿significa que estamos gestionando la configuración?
+[01:44:10.000 - 01:44:32.740] Muy bien.
+[01:44:40.000 - 01:45:00.000] No, también debemos establecer responsabilidades, controlar la información, verificar su exactitud y mantener actualizadas. No necesariamente solamente las MDB, ¿no? Hay que mantener actualizados, hay que ver los responsables, controlar la información, verificar también la exactitud también.
+[01:45:00.000 - 01:45:04.800] generar un ticket
+[01:45:04.800 - 01:45:07.100] significa gestionar un incidente
+[01:45:09.100 - 01:45:10.760] ¿qué dicen? a ver ahí
+[01:45:10.760 - 01:45:11.480] anteso
+[01:45:11.480 - 01:45:14.940] si generar un ticket
+[01:45:14.940 - 01:45:19.420] significa gestionar un incidente
+[01:45:30.000 - 01:45:37.200] si, dicen por ahí, muy bien
+[01:45:37.200 - 01:45:41.980] o sea, generar un ticket
+[01:45:41.980 - 01:45:43.440] si generamos un ticket
+[01:45:43.440 - 01:45:45.940] gestionamos un incidente con eso nada más
+[01:45:45.940 - 01:45:48.260] hacemos gestión o registramos nada más
+[01:45:48.260 - 01:45:48.780] con un ticket
+[01:46:00.000 - 01:46:01.520] Así es, a ver, ¿no?
+[01:46:14.520 - 01:46:18.620] No necesariamente. Registrar es una actividad.
+[01:46:20.360 - 01:46:25.480] Gestionar implica evaluar, priorizar, asignar responsabilidades,
+[01:46:26.340 - 01:46:29.600] realizar un seguimiento y restablecer el servicio.
+[01:46:30.000 - 01:46:42.920] ¿Qué sucede si la información de la CMDB está desactualizada?
+[01:47:00.000 - 01:47:15.720] ¿Qué sucedería? ¿Ya no gestionamos? ¿Ya no funcionaría la gestión de la configuración si la información de la CMDB está desactualizada?
+[01:47:30.000 - 01:47:31.000] Gracias.
+[01:48:00.000 - 01:48:06.480] Claro, no se cuenta con mi información verídica.
+[01:48:06.480 - 01:48:30.400] Voy a educacionar errores en la solución
+[01:48:34.000 - 01:48:35.480] Más que todo demoras creo
+[01:48:35.480 - 01:48:41.140] se incrementa el riesgo de tomar decisiones incorrectas
+[01:48:41.140 - 01:48:45.400] realizar diagnósticos equivocados y afectar otros servicios
+[01:48:50.940 - 01:48:55.520] ¿qué diferencia existe entre la gestión de la configuración
+[01:48:55.520 - 01:48:59.220] y la habilitación del cambio o la gestión del cambio?
+[01:49:00.000 - 01:49:04.780] Creo que no vamos a hablar de gestión del cambio, entonces esta pregunta, respuesta hay que ponerle directa.
+[01:49:06.780 - 01:49:13.300] La primera, proporcione información confiable sobre los EIs y sus relaciones.
+[01:49:14.440 - 01:49:21.460] La segunda, facilita la evaluación de riesgos y la autorización de los cambios.
+[01:49:21.600 - 01:49:26.740] Recuérdense que en una gestión para hacer un cambio hay un comité de cambios.
+[01:49:26.740 - 01:49:28.440] si es que el cambio
+[01:49:28.440 - 01:49:30.520] hay una prioridad en el cambio
+[01:49:30.520 - 01:49:31.400] es muy urgente
+[01:49:31.400 - 01:49:34.700] hay un comité de cambios de urgencia también
+[01:49:34.700 - 01:49:35.900] las cuales
+[01:49:35.900 - 01:49:38.420] la toma de decisiones demora mucho menos
+[01:49:38.420 - 01:49:40.720] que un comité
+[01:49:40.720 - 01:49:41.400] de cambios
+[01:49:51.160 - 01:49:53.220] la gestión de cambios
+[01:49:53.220 - 01:49:55.260] perdón, la gestión de la configuración
+[01:49:55.260 - 01:49:58.460] es responsable de la gestión
+[01:49:58.460 - 01:50:00.000] de incidentes, de resolver incidentes
+[01:50:00.000 - 01:50:07.840] La gestión de la configuración es responsable de resolver incidentes.
+[01:50:30.000 - 01:50:54.560] Muy bien, la gestión. Puede ser un apoyo, ¿no?
+[01:50:54.560 - 01:50:59.600] claro
+[01:50:59.600 - 01:51:00.960] una herramienta de apoyo
+[01:51:00.960 - 01:51:01.960] se enlaza
+[01:51:01.960 - 01:51:03.660] se comunica
+[01:51:03.660 - 01:51:04.160] no sé
+[01:51:04.160 - 01:51:05.160] te ayuda
+[01:51:05.160 - 01:51:05.400] ¿no?
+[01:51:06.680 - 01:51:07.880] es parte también
+[01:51:07.880 - 01:51:08.300] claro
+[01:51:08.300 - 01:51:08.860] muy bien
+[01:51:08.860 - 01:51:21.580] claro no no es no es no soluciones Proporciona informaci que facilita el diagn y la resoluci de incidentes
+[01:51:25.900 - 01:51:35.040] ¿Cómo aporta valor la gestión de la configuración a la organización? Más parecido a la anterior pregunta, ¿no? Lo ponemos directo.
+[01:51:35.040 - 01:51:45.360] reduce riesgos, facilita la toma de decisiones, mejora la trazabilidad y contribuye a la estabilidad de los servicios.
+[01:51:46.880 - 01:51:58.660] Cuando hablamos de trazabilidad es porque la gestión de la configuración atraviesa varias otras gestiones, o sea, pasa o se complementa con varias otras gestiones, ¿no?
+[01:51:58.660 - 01:52:01.180] se complementa con la gestión de incidentes,
+[01:52:01.280 - 01:52:02.400] con la gestión de problemas,
+[01:52:03.280 - 01:52:04.280] gestión de cambios,
+[01:52:04.720 - 01:52:06.560] gestión del nivel de servicio.
+[01:52:15.300 - 01:52:16.700] A ver acá la pregunta.
+[01:52:16.820 - 01:52:17.860] Si una organización
+[01:52:17.860 - 01:52:22.220] registra y cierra 500 tickets mensuales,
+[01:52:25.040 - 01:52:37.900] que est gestionando eficazmente sus servicios a ver aqu s le quiero ver la mayor Ojo a que sus respuestas se est grabando aqu
+[01:52:38.740 - 01:52:42.140] De ahí me va a dar un reporte del nivel de compromiso de cada uno.
+[01:52:44.540 - 01:52:45.720] ¿Qué dicen? A ver.
+[01:52:46.520 - 01:52:49.860] Si una organización registra y cierra 500 tickets mensuales,
+[01:52:50.340 - 01:52:54.680] ¿significa que está gestionando eficazmente sus servicios?
+[01:52:55.000 - 01:53:00.760] No.
+[01:53:00.760 - 01:53:00.840] No.
+[01:53:13.020 - 01:53:13.980] Más o menos.
+[01:53:17.200 - 01:53:18.900] No, no, no, eso de la cantidad no.
+[01:53:19.120 - 01:53:20.900] Es que los incidentes ocurren así.
+[01:53:20.900 - 01:53:25.480] ellos tienen 500 mensuales, registran y cierran sus 500 incidentes.
+[01:53:26.240 - 01:53:28.060] La pregunta no va por la cantidad tanto.
+[01:53:30.060 - 01:53:36.940] La pregunta va de que si realmente resolviendo esos 500 incidentes mensuales
+[01:53:36.940 - 01:53:39.760] está gestionando eficazmente los servicios.
+[01:53:40.000 - 01:53:55.360] un reglamento ya muy bien
+[01:54:03.360 - 01:54:05.040] no necesariamente
+[01:54:05.040 - 01:54:06.560] debe evaluar los resultados
+[01:54:06.560 - 01:54:08.220] los tiempos de recuperación
+[01:54:08.220 - 01:54:10.920] la recurrencia de incidentes
+[01:54:10.920 - 01:54:13.360] la satisfacción de los usuarios
+[01:54:13.360 - 01:54:15.400] y el impacto en el negocio
+[01:54:15.400 - 01:54:18.680] o sea no es solamente
+[01:54:18.680 - 01:54:20.080] atención de tickets pues
+[01:54:20.080 - 01:54:22.080] como veníamos hablando anteriormente
+[01:54:22.080 - 01:54:25.420] digamos que se generan 10 tickets diarios
+[01:54:25.420 - 01:54:27.100] yo esos 10 tickets diarios los soluciono
+[01:54:27.100 - 01:54:29.180] en un día
+[01:54:29.180 - 01:54:29.680] todos
+[01:54:29.680 - 01:54:33.400] está bien pero yo lo estoy gestionando
+[01:54:33.400 - 01:54:35.020] claro, gestiono los incidentes
+[01:54:35.020 - 01:54:37.260] claro, los tickets, pero no estoy evaluando
+[01:54:37.260 - 01:54:38.960] otras cosas más, ¿no?
+[01:54:38.960 - 01:54:41.960] Como la recurrencia de incidentes,
+[01:54:42.020 - 01:54:43.700] la satisfacción, impacto.
+[01:54:44.660 - 01:54:46.640] Para ello debo de alinearlo,
+[01:54:46.760 - 01:54:51.000] debo de juntarlo con la gestión de la configuración.
+[01:54:54.300 - 01:54:56.780] Si un servidor DNS falla,
+[01:54:57.660 - 01:55:00.000] ¿cómo puede ayudar la gestión de la configuración?
+[01:55:00.000 - 01:55:04.580] A ver.
+[01:55:20.360 - 01:55:24.700] Si un servidor DNS falla, si un servidor DNS falla, tenemos que ver en el servidor, ¿no?
+[01:55:25.180 - 01:55:27.660] Pero, ¿cómo nos puede ayudar la gestión de configuración?
+[01:55:30.000 - 01:55:56.740] o no nos ayuden nada a la gestión de la configuración
+[01:55:56.740 - 01:55:58.940] si un DNS falla
+[01:56:00.000 - 01:56:08.960] ¿Cómo puede ayudar la gestión de la configuración si un servidor DNS falla?
+[01:56:10.000 - 01:56:36.340] Proporcionando información de quién o qué.
+[01:56:40.000 - 01:56:45.960] ¿Podría ser proporcionando información de los CIs comprometidos?
+[01:57:10.000 - 01:57:20.280] proporcionando información sobre los servicios y componentes
+[01:57:20.280 - 01:57:39.540] que dependen de dicho servidor facilitando el an de impacto es m importante disponer de una CMDB sofisticada o contar con informaci confiable
+[01:57:55.000 - 01:58:00.800] claro, recuerden que T5 incluso dice
+[01:58:00.800 - 01:58:02.800] que no es necesario también, o sea, no necesariamente
+[01:58:02.800 - 01:58:04.200] debemos tener una CMDB
+[01:58:04.200 - 01:58:06.860] podemos contar con una hoja de cálculo
+[01:58:06.860 - 01:58:09.000] podemos contar con un repositorio
+[01:58:15.120 - 01:58:16.620] contar con información
+[01:58:16.620 - 01:58:18.000] confiable
+[01:58:18.000 - 01:58:20.540] la tecnología es
+[01:58:20.540 - 01:58:22.860] un medio de apoyo, no el propósito
+[01:58:22.860 - 01:58:23.700] de la práctica
+[01:58:23.700 - 01:58:28.660] listo
+[01:58:28.660 - 01:58:31.260] todo bien entonces
+[01:58:31.260 - 01:58:33.840] delegado por favor
+[01:58:33.840 - 01:58:34.640] mandame un mensaje
+[01:58:34.640 - 01:58:37.160] para enviarles el material
+[01:58:37.160 - 01:58:39.500] ya depende de ustedes
+[01:58:39.500 - 01:58:43.340] si lo desean el material lo va a colocar en el grupo el delegado
+[01:59:10.000 - 01:59:22.860] ya está, ahí te la envío
+[01:59:22.860 - 01:59:23.900] un ratito
+[01:59:40.000 - 01:59:41.000] Gracias.
+[02:00:00.000 - 02:00:01.000] Gracias.
+[02:00:30.000 - 02:00:31.880] ¿Hay preguntas?
+[02:00:36.880 - 02:00:42.640] Ahí también les estoy enviando un manual de la versión 4.
+[02:01:00.000 - 02:01:01.000] Gracias.
+[02:01:10.000 - 02:01:11.000] Gracias.
+[02:01:40.000 - 02:01:41.000] Gracias.
+[02:02:10.000 - 02:02:11.000] Gracias.
+[02:02:25.000 - 02:02:45.520] listo jóvenes
+[02:02:45.520 - 02:02:47.400] ahí por favor lo repasan
+[02:02:47.400 - 02:02:49.960] ahí también les he mandado
+[02:02:49.960 - 02:02:51.540] un link de un video para que lo puedan
+[02:02:51.540 - 02:02:52.700] observar en su tiempo libre
+[02:02:52.700 - 02:02:56.760] es un video muy interesante
+[02:02:56.760 - 02:02:57.420] sobre
+[02:02:57.420 - 02:03:01.080] sobre el service deck
+[02:03:01.080 - 02:03:02.580] y la evolución
+[02:03:02.580 - 02:03:04.400] las 7 señales
+[02:03:04.400 - 02:03:06.940] que te indica que tu service deck
+[02:03:06.940 - 02:03:08.020] debe evolucionar
+[02:03:08.020 - 02:03:10.940] es un webinar
+[02:03:10.940 - 02:03:11.560] de una hora
+[02:03:11.560 - 02:03:14.140] que cuando tenga tiempo disponible
+[02:03:14.140 - 02:03:16.700] lo da una revisada
+[02:03:22.700 - 02:03:39.960] Si no hay preguntas, nos vemos en la siguiente clase.
+[02:03:40.000 - 02:03:40.400] ¿Ok?
+[02:04:10.000 - 02:04:11.000] Gracias.
+[02:04:40.000 - 02:04:41.000] Gracias.
+[02:05:00.000 - 02:05:01.000] Gracias.
+[02:05:30.000 - 02:05:31.000] Gracias.
+[02:06:00.000 - 02:06:01.000] Gracias.
+[02:06:10.000 - 02:06:11.000] Gracias.
+[02:06:40.000 - 02:06:41.000] Gracias.
+[02:07:10.000 - 02:07:11.000] Gracias.
+[02:07:25.000 - 02:07:26.000] Gracias.
+[02:07:55.000 - 02:07:56.000] Gracias.
+[02:08:25.000 - 02:08:26.000] Gracias.
+[02:08:40.000 - 02:08:41.000] Gracias.
+[02:09:10.000 - 02:09:11.000] Gracias.
+[02:09:40.000 - 02:09:41.000] Gracias.
+[02:10:00.000 - 02:10:01.000] Gracias.
+
+SHA-256 del audio: 6bd424392ce98ae92e24f84072fd86810dffe3663984616d5ccc9b45c5be0ca7

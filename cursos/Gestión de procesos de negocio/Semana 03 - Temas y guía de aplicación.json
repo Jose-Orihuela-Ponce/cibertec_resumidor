@@ -1,0 +1,169 @@
+{
+  "version": 1,
+  "curso": "Gestión de procesos de negocio",
+  "semana": 3,
+  "titulo": "Arquitectura de negocio y fase B de TOGAF",
+  "fase_adm": "B",
+  "fuente": {
+    "transcripcion": "Semana 03 - Arquitectura de negocio - Fase B de TOGAF.txt",
+    "sha256_audio_original": "233a38651caaaf3314671738cd4c31c7442835208bb35fd8379331ca12cbaa95",
+    "cobertura": "Sesión completa revisada, incluido el cierre; selección de teoría, explicaciones, ejemplos y criterios de aplicación. No incluye plazos, coordinación de grupos ni avisos administrativos."
+  },
+  "uso": {
+    "proposito": "Base breve para desarrollar actividades con el enfoque de la profesora sin releer habitualmente la transcripción completa.",
+    "criterio": "Usar junto con las guías de las semanas 1 y 2 y con la consigna, rúbrica y retroalimentaciones de la actividad. Las aplicaciones son orientaciones de esta síntesis, no nuevos requisitos de entrega.",
+    "volver_al_txt": "Para citas literales, preguntas sobre qué se dijo, discrepancias, detalles ausentes o comprobación del contexto.",
+    "atribucion": "Resumen, enfoque y ejemplos sintetizan la explicación de la profesora. Los complementos están separados y no se le atribuyen. Los casos empresariales ilustran conceptos; no son verificación independiente de operaciones, resultados o datos actuales."
+  },
+  "idea_central": "Primero entender y representar cómo trabaja hoy la empresa; después decidir qué cambiar. La fase B compara el proceso actual con el propuesto y relaciona las mejoras con los objetivos, principios y restricciones acordados.",
+  "caso_conductor": {
+    "nombre_usado": "GymFit",
+    "situacion_actual": "El cliente hace cola, se acerca a recepción y pide información. La recepcionista registra sus datos, genera la tarjeta de inscripción y la entrega. El proceso presencial concentra tareas manuales y esperas.",
+    "mejora_ilustrada": "Inscripción e información en línea, datos ingresados por el cliente y membresía digital; la recepcionista puede dedicar más tiempo a asesorar.",
+    "criterio": "Es un ejemplo de clase. No copiar sus actores, cifras o actividades como si fueran hechos de la empresa elegida."
+  },
+  "temas": [
+    {
+      "id": "S03-T01",
+      "tema": "Propósito, entradas y resultados de la fase B",
+      "resumen": "La arquitectura de negocio describe cómo se crea valor mediante procesos, actores, objetivos e información. La fase B desarrolla la situación base y la de destino, identifica brechas y prepara decisiones para las siguientes fases.",
+      "enfoque_docente": "No diseñar datos, aplicaciones o infraestructura sin entender el negocio. Usar lo construido en Preliminar y A: visión, principios, objetivos, capacidades, alcance y declaración de trabajo. Validar los modelos con quienes conocen y ejecutan el proceso.",
+      "ejemplos_clase": [
+        {"caso": "Notaría y colas del lunes", "idea": "El problema podría estar en revisar tres veces un expediente o recibir documentos incompletos. Una lista de requisitos y otra secuencia de revisión pueden ayudar antes de comprar un sistema."}
+      ],
+      "aplicacion": "Mantener la relación con el diagnóstico y la visión anteriores. Documentar el proceso actual, el destino, sus diferencias y los requisitos derivados; revisar la propuesta con los participantes pertinentes.",
+      "complemento": {"tipo": "precision_didactica", "texto": "Fase B es su nombre dentro del ADM; no se denomina fase 2. Los números de tema o semana del curso no equivalen a la letra de la fase. La descripción base es un modelo del negocio actual; no sustituye la medición de indicadores que permita comparar resultados."},
+      "referencias_clase": ["00:06:30-00:10:00", "00:16:20-00:28:25", "00:30:15-00:35:10", "02:19:10-02:20:48"]
+    },
+    {
+      "id": "S03-T02",
+      "tema": "Actores del negocio y funciones actuales",
+      "resumen": "Identificar quién participa y qué hace hoy dentro del proceso elegido. La matriz de actores debe explicar tareas, responsabilidades e interacciones actuales, no limitarse a listar cargos.",
+      "enfoque_docente": "Distinguirla del equipo de arquitectura de la fase Preliminar: allí se definían responsabilidades en el proyecto; aquí se observa el trabajo real. La descripción permite detectar sobrecarga, duplicidades y tareas manuales.",
+      "ejemplos_clase": [
+        {"caso": "Recepcionista de GymFit", "idea": "Informa, atiende consultas, registra y archiva documentos y controla accesos. Acumular tantas tareas ayuda a explicar el cuello de botella."},
+        {"caso": "Tinsa Perú", "idea": "Separar al banco que solicita y recibe el informe, al tasador que visita y elabora y al área que revisa la calidad permite localizar la carga de trabajo."}
+      ],
+      "aplicacion": "Para cada actor, describir acciones concretas en el tramo elegido y con quién intercambia información. Incluir participantes externos cuando intervengan en el proceso.",
+      "complemento": {"tipo": "aclaracion_didactica", "texto": "Mantener separados actores del proceso, interesados y miembros del equipo del proyecto, aunque una misma persona pueda cumplir varios papeles. Si el funcionamiento actual no se conoce, identificarlo como supuesto o dato por validar en vez de inventar tareas."},
+      "referencias_clase": ["00:42:15-00:48:40", "01:08:40-01:09:28", "01:20:10-01:21:10"]
+    },
+    {
+      "id": "S03-T03",
+      "tema": "Diagrama AS IS y representación del flujo actual",
+      "resumen": "Representa la secuencia real: inicio y fin, actividades, decisiones, participantes y transferencias. Debe hacer visibles las esperas, errores, atajos y reprocesos que explican el dolor.",
+      "enfoque_docente": "El AS IS debe ser honesto: no dibujar pasos inexistentes ni ocultar los incómodos. Recomienda trabajar un proceso delimitado para no ampliar demasiado el alcance y usar BPMN con eventos, tareas, decisiones y carriles.",
+      "ejemplos_clase": [
+        {"caso": "Inscripción de GymFit", "idea": "Hacer cola, pedir información, registrar datos y generar la tarjeta permite observar dependencia de la recepción y actividades que podrían cambiar."},
+        {"caso": "Preventa de Cineplanet", "idea": "La profesora recuerda incluir la pasarela de pagos como participante externo porque allí puede aparecer una parte del problema."}
+      ],
+      "aplicacion": "Definir el tramo y dibujar el paso a paso antes de proponer mejoras. Asignar responsabilidades y marcar en qué actividades aparece el dolor, sin convertir el AS IS en un flujo idealizado.",
+      "complemento": {"tipo": "precision_de_notacion", "texto": "La explicación de clase simplifica los carriles. En BPMN formal, un pool representa un participante y una lane subdivide el proceso; participantes independientes pueden requerir pools distintos con flujos de mensaje. Identificar el límite del proceso antes de decidir cómo representar al cliente o proveedor externo.", "fuentes": ["BPMN"]},
+      "referencias_clase": ["00:10:30-00:13:55", "00:50:30-00:57:55", "01:06:40-01:08:40"]
+    },
+    {
+      "id": "S03-T04",
+      "tema": "Casos de uso del negocio AS IS",
+      "resumen": "Muestran los resultados o servicios que obtiene o produce cada actor en el negocio actual. Complementan el flujo, que explica el orden en que ocurren las actividades.",
+      "enfoque_docente": "Diferenciar secuencia de actividades y participación de actores. Nombrar casos de uso con verbo en infinitivo, como consultar planes o renovar membresía. Conocer los casos actuales ayuda a decidir cuáles se mantienen, cambian o desaparecen.",
+      "ejemplos_clase": [
+        {"caso": "Delivery", "idea": "El usuario busca restaurantes y realiza pedidos; el restaurante recibe pedidos y confirma tiempos; el repartidor acepta, recoge y entrega. Cada actor tiene resultados y responsabilidades distintos."},
+        {"caso": "Interbank", "idea": "Consultar saldo, transferir y pagar servicios muestran necesidades del cliente; registrar reclamos permite reconocer la intervención del asesor."}
+      ],
+      "aplicacion": "Identificar actor y resultado de negocio, con nombres coherentes con el AS IS. Evitar reemplazar el diagrama de flujo por una lista de casos de uso o viceversa.",
+      "complemento": {"tipo": "precision_didactica", "texto": "Un caso de uso ayuda a descubrir o describir requerimientos, pero no es sinónimo de todos los requerimientos del negocio. Tampoco cada tarea del flujo debe convertirse automáticamente en un caso de uso: elegir resultados con sentido para el actor, sin anticipar pantallas o botones de una aplicación futura."},
+      "referencias_clase": ["01:09:28-01:19:15", "01:20:10-01:21:10"]
+    },
+    {
+      "id": "S03-T05",
+      "tema": "Diseño TO BE y mejora del proceso",
+      "resumen": "El TO BE describe cómo se propone trabajar para atender el dolor y cumplir los objetivos del negocio. Debe poder compararse con el AS IS y respetar principios, alcance y restricciones de la fase A.",
+      "enfoque_docente": "Evitar una lista de deseos. Preguntar qué actividad agrega valor y cuáles se eliminan, mejoran, mantienen o incorporan. Una mejora puede cambiar el papel de un trabajador, no solo sustituir papel por pantalla.",
+      "ejemplos_clase": [
+        {"caso": "GymFit", "idea": "Información de planes en línea, inscripción por web y membresía digital pueden reducir esperas y permitir que la recepcionista actúe como asesora en lugar de digitadora."}
+      ],
+      "aplicacion": "Para cada cambio, explicar qué dolor atiende, quién lo realizará y a qué objetivo contribuye. Conservar actividades y controles necesarios y justificar las nuevas responsabilidades.",
+      "complemento": {"tipo": "precision_conceptual", "texto": "Aunque en un momento la explicación oral equipara TO BE con automatización, el destino es más amplio: puede reorganizar tareas, eliminar duplicidades o mejorar información sin automatizar todo. La propia clase lo ilustra con la notaría. No prometer que desaparecerán todas las colas sin comprobar el proceso y sus restricciones."},
+      "referencias_clase": ["00:30:15-00:35:10", "01:02:15-01:06:35", "01:21:21-01:22:58"]
+    },
+    {
+      "id": "S03-T06",
+      "tema": "Mapa de procesos y ubicación del proceso elegido",
+      "resumen": "Ofrece una vista general de procesos estratégicos, operativos y de apoyo. Permite ubicar el proceso seleccionado dentro de la transformación de necesidades del cliente en resultados y satisfacción.",
+      "enfoque_docente": "Conectar el mapa con el dolor analizado y con la cadena de valor de la semana 1. En el ejemplo del gimnasio, la inscripción se sitúa en la operación y otras actividades orientan o sostienen su funcionamiento.",
+      "ejemplos_clase": [
+        {"caso": "GymFit", "idea": "La inscripción es parte del servicio al cliente; dirección, calidad, capacitación y mantenimiento permiten examinar qué procesos la orientan o sostienen."},
+        {"caso": "Tiendas Tambo", "idea": "La profesora ubica reposición de stock, venta en caja y preparación de comida en la franja operativa."}
+      ],
+      "aplicacion": "Nombrar procesos, mostrar sus relaciones y ubicar el tramo elegido. Explicar cómo se conecta con otros procesos, sin confundir el mapa general con el diagrama secuencial de una sola operación.",
+      "complemento": {"tipo": "precision_conceptual", "texto": "El mapa de procesos no es el organigrama. Clasificar por función: dirección y control, entrega del producto o servicio, o soporte. En la discusión de clase se vincula la ubicación al dolor; para aplicarlo con coherencia, no convertir un proceso en estratégico solo porque sea prioritario ni clasificar departamentos completos como si fueran una sola actividad. El mapa y la cadena de valor son perspectivas complementarias.", "fuentes": ["TIPOS_PROCESOS"]},
+      "referencias_clase": ["01:23:10-01:36:30", "01:43:30-01:44:00", "02:20:15-02:20:25"]
+    },
+    {
+      "id": "S03-T07",
+      "tema": "Análisis de brechas entre AS IS y TO BE",
+      "resumen": "Compara la situación actual y la propuesta para identificar cambios concretos. La sesión utiliza las acciones eliminar, mejorar, implementar y mantener para explicar la transición.",
+      "enfoque_docente": "Las brechas deben surgir de comparar el mismo proceso con sus objetivos y restricciones, no de acumular tecnologías deseadas. Algunas actividades se conservan porque siguen siendo necesarias o porque el proyecto no puede cambiarlas.",
+      "ejemplos_clase": [
+        {"caso": "Tambo", "idea": "Eliminar el registro tardío de mercadería, mejorar los conteos de inventario e implementar alertas de productos agotados."},
+        {"caso": "Las Bambas", "idea": "Mejorar el aviso de retrasos y el seguimiento del concentrado, manteniendo la ruta de transporte que queda fuera de la capacidad de cambio del proyecto."}
+      ],
+      "aplicacion": "Por cada elemento, registrar situación actual, destino, acción y justificación. Las columnas son una propuesta de organización de esta guía, no una plantilla literal exigida en la grabación.",
+      "complemento": {"tipo": "aclaracion_didactica", "texto": "Mantener un elemento documenta continuidad, pero no representa por sí mismo una carencia que corregir. No eliminar un control útil solo por ser manual; analizar su propósito y, si cambia, cómo se conserva ese propósito en el destino."},
+      "referencias_clase": ["01:21:48-01:22:58", "01:36:35-01:41:23", "01:43:30-01:45:24"]
+    },
+    {
+      "id": "S03-T08",
+      "tema": "Brechas de negocio y necesidades técnicas derivadas",
+      "resumen": "Una brecha de negocio modifica la forma de trabajar, como responsabilidades, actividades o atención. Las necesidades de datos, aplicaciones e infraestructura se registran para su desarrollo en las fases siguientes.",
+      "enfoque_docente": "En fase B, concentrarse en cómo debe operar el negocio. Las brechas técnicas se detallarán en C y D; identificarlas no significa saltarse el análisis del proceso.",
+      "ejemplos_clase": [
+        {"caso": "Inscripción del gimnasio", "idea": "Que el cliente ingrese sus datos y cambie la intervención de la recepcionista es un cambio del negocio; disponer de una base de datos de afiliados es una necesidad técnica asociada."}
+      ],
+      "aplicacion": "Separar el cambio operativo de los medios que lo hacen posible y mostrar su relación. No reemplazar una propuesta de negocio por una lista de bases de datos, sistemas y servidores.",
+      "complemento": {"tipo": "precision_didactica", "texto": "Una misma mejora puede afectar varios dominios. Registrarlos por separado permite mantener la trazabilidad sin fingir que son cambios independientes. En esta etapa se pueden señalar necesidades de seguridad o información sin diseñar toda la solución técnica."},
+      "referencias_clase": ["00:25:15-00:27:23", "01:41:35-01:43:19"]
+    },
+    {
+      "id": "S03-T09",
+      "tema": "Matriz de objetivos estratégicos frente a procesos",
+      "resumen": "Relaciona los objetivos con los procesos que contribuyen a lograrlos. Permite comprobar si las mejoras del alcance apoyan realmente la estrategia planteada.",
+      "enfoque_docente": "Si un objetivo no se relaciona con ningún proceso del alcance, revisar su coherencia antes de avanzar. El vínculo debe ayudar a explicar qué resultado moverá el proyecto.",
+      "ejemplos_clase": [
+        {"caso": "Preventa de Cineplanet", "idea": "La profesora vincula aumentar ventas digitales con marketing y ventas y desarrollo de tecnología. El ejemplo muestra la necesidad de revisar qué intervenciones apoyan el objetivo."}
+      ],
+      "aplicacion": "Usar objetivos ya definidos y procesos con nombres coherentes con el mapa. Marcar relaciones justificables y explicar su contribución; no vincular todos con todos por completar la tabla.",
+      "complemento": {"tipo": "aclaracion_didactica", "texto": "Distinguir área responsable y proceso ejecutado: precisar, por ejemplo, qué proceso de ventas o tecnología contribuye. La matriz muestra alineación, pero no demuestra por sí sola causalidad ni cuantifica beneficios; para ello se necesitan indicadores y seguimiento."},
+      "referencias_clase": ["00:28:00-00:28:25", "01:45:24-01:46:04", "02:20:25-02:20:48"]
+    }
+  ],
+  "productos_de_la_fase_en_el_curso": [
+    "Matriz de actores del negocio y funciones actuales.",
+    "Diagrama de flujo del proceso AS IS con el dolor visible.",
+    "Diagrama de casos de uso del negocio AS IS por actor.",
+    "Mapa actual de procesos estratégicos, operativos y de apoyo.",
+    "Matriz de brechas entre AS IS y TO BE.",
+    "Matriz de objetivos estratégicos frente a procesos de negocio."
+  ],
+  "ruta_para_aplicar": [
+    "Recuperar el proceso, el dolor, los objetivos y el alcance de las fases anteriores.",
+    "Identificar a los actores y describir el funcionamiento actual con sus excepciones y controles.",
+    "Representar el flujo y los casos de uso actuales, manteniendo nombres y límites coherentes.",
+    "Ubicar el proceso en el mapa general del negocio.",
+    "Proponer el destino y justificar los cambios con objetivos, principios y restricciones.",
+    "Comparar ambos estados, registrar las brechas y relacionar objetivos con procesos.",
+    "Comprobar la consistencia de los productos y validar el modelo con quienes conocen la operación."
+  ],
+  "precauciones_de_la_fuente": [
+    "Se normalizan variantes de reconocimiento como ADN por ADM, asís o la SIS por AS IS y tubi o TUI por TO BE. El TXT original permanece intacto.",
+    "La expresión de lectura aparece mezclada con los bloques del mapa; el cierre enumera claramente procesos estratégicos, operativos y de apoyo. No se crea una cuarta categoría de procesos llamada lectura.",
+    "La enumeración oral de pasos de la fase B mezcla niveles de explicación. Esta guía conserva el propósito y los productos, sin presentar ese conteo como una lista normativa completa de TOGAF.",
+    "Las funciones del caso se describen por su pertinencia al proceso. La guía no convierte cargos de proyecto, como director o consultor, en actores operativos de cualquier empresa por defecto.",
+    "El ejemplo de Alicorp sobre pedidos y logística de salida no cambia automáticamente el alcance del proyecto de trazabilidad de palma ya elegido. Aplicar la enseñanza al proceso propio y comprobar su funcionamiento con fuentes pertinentes.",
+    "Las referencias a figuras del manual y a herramientas no siempre se reconocen con claridad. La grabación respalda recomendaciones generales, no la reconstrucción exacta de gráficos que no contiene."
+  ],
+  "fuentes_complementarias": [
+    {"id": "BPMN", "autor": "Object Management Group", "titulo": "Business Process Model and Notation 2.0.2, pools, participantes y lanes", "url": "https://www.omg.org/spec/BPMN/2.0.2/PDF"},
+    {"id": "TIPOS_PROCESOS", "autor": "IBM Redbooks", "titulo": "Business Process Management Enabled by SOA", "url": "https://www.redbooks.ibm.com/redpapers/pdfs/redp4495.pdf"}
+  ]
+}

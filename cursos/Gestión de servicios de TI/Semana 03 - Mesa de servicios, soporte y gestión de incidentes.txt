@@ -1,0 +1,1604 @@
+gestion servios ti semana 3.m4a
+Duración: 02:23:17.099
+Fragmentos: 29
+
+[00:00:00.000 - 00:00:10.180] ¿Qué tal jóvenes? Buenas noches. Vamos a
+[00:00:10.180 - 00:00:10.760] empezar, ¿ya?
+[00:00:13.440 - 00:00:15.660] Con respecto, no sé si a ustedes también
+[00:00:15.660 - 00:00:17.180] les ha pasado un evento que ha sucedido
+[00:00:17.180 - 00:00:18.000] casi a poquito, ¿no?
+[00:00:19.100 - 00:00:20.260] Ha habido un temblor.
+[00:00:22.740 - 00:00:24.220] Seguramente hay zonas donde se ha sentido
+[00:00:24.220 - 00:00:24.660] más
+[00:00:24.660 - 00:00:27.760] y en algunas menos también.
+[00:00:30.000 - 00:00:39.920] ¿Se escucha bien el audio?
+[00:00:44.340 - 00:00:45.300] Sí, profesor, sí.
+[00:00:46.300 - 00:00:46.980] Ya, muy bien.
+[00:00:48.620 - 00:00:49.700] Bien, vamos a empezar entonces.
+[00:00:49.860 - 00:00:55.900] Lo que nos toca ahora es el tema de lo que es mesa de servicios o service deck.
+[00:00:55.900 - 00:00:59.340] pero no quiero pasar por alto
+[00:00:59.340 - 00:01:00.460] algo que
+[00:01:00.460 - 00:01:03.460] ha sucedido actualmente y está afectando
+[00:01:03.460 - 00:01:05.460] a muchos
+[00:01:05.460 - 00:01:09.380] no sé si se han dado cuenta
+[00:01:09.380 - 00:01:19.860] de una gesti de un evento que est ocurriendo que tiene que afectar bastante a lo que es la gesti de incidentes La gesti de incidentes es una de las gestiones importantes dentro de ITIL tambi
+[00:01:20.640 - 00:01:22.080] ¿Han visto lo que
+[00:01:22.080 - 00:01:23.580] está pasando con el Banco de la Nación?
+[00:01:27.900 - 00:01:29.880] Pueden en el chat publicar también ya.
+[00:01:35.980 - 00:01:38.200] Ya está reportando desde,
+[00:01:38.200 - 00:01:42.480] a ver, estamos desde el día miércoles
+[00:01:42.480 - 00:01:51.020] y hay un reporte de incidencias en los aplicativos del Banco de la Nación
+[00:01:51.020 - 00:01:57.280] tanto la banca por internet como el aplicativo
+[00:01:57.280 - 00:02:03.180] y hoy viernes también ha sucedido en algunos agentes
+[00:02:03.180 - 00:02:07.840] porque la alternativa era los agentes, pero ahorita también ha sucedido con los agentes
+[00:02:07.840 - 00:02:09.500] también ha sucedido ese caso
+[00:02:09.500 - 00:02:24.460] si les ha
+[00:02:24.460 - 00:02:38.460] si a algunos les ha afectado el tema del Banco de la Naci conocimientos Este mensaje que estoy poniendo ah es un mensaje que ha dado parte del banco
+[00:02:38.560 - 00:02:39.700] no como notificación.
+[00:02:39.700 - 00:02:55.560] fue hackeado, no
+[00:02:55.560 - 00:02:58.080] ayer hubo caída, no, pero esto de la caída
+[00:02:58.080 - 00:02:59.660] ya está desde antes de ayer
+[00:02:59.660 - 00:03:01.120] o sea, no ha sido ayer nada más
+[00:03:01.120 - 00:03:03.980] antes de ayer miércoles también ha habido problemas
+[00:03:03.980 - 00:03:06.040] luego se restableció
+[00:03:06.040 - 00:03:06.840] por la noche
+[00:03:06.840 - 00:03:09.320] y luego
+[00:03:09.320 - 00:03:10.720] al otro día, ayer,
+[00:03:11.280 - 00:03:12.940] ha vuelto los problemas.
+[00:03:13.920 - 00:03:14.080] Hoy
+[00:03:14.080 - 00:03:17.360] ocurrió mucho más aún,
+[00:03:17.480 - 00:03:18.780] porque hoy día han caído también
+[00:03:18.780 - 00:03:20.780] ya los agentes también.
+[00:03:27.600 - 00:03:28.800] Del temblor, no.
+[00:03:29.620 - 00:03:31.340] Esto ha sucedido más, como le repito,
+[00:03:31.440 - 00:03:32.960] desde el miércoles va sucediendo ya.
+[00:03:36.320 - 00:03:37.360] Entonces, siempre
+[00:03:37.360 - 00:03:39.280] hay que analizar estos casos que ocurran.
+[00:03:39.320 - 00:03:50.520] No solamente el Banco de la Naci Ya ha ocurrido en otros bancos tambi ya los ciberataques claro tambi bueno los ataques los ciberataques
+[00:03:50.520 - 00:03:53.080] es a la orden del día
+[00:03:53.080 - 00:03:55.780] no es que necesariamente que haya sido atacado
+[00:03:55.780 - 00:03:56.840] recientemente, eso ya es
+[00:03:56.840 - 00:03:59.260] de siempre, siempre hay ciberataques
+[00:03:59.260 - 00:03:59.780] siempre hay
+[00:03:59.780 - 00:04:03.440] pero esta vez si ha sido afectado en este caso
+[00:04:03.440 - 00:04:05.200] el Banco de la Nación y justamente
+[00:04:05.200 - 00:04:07.320] en estas fechas
+[00:04:07.320 - 00:04:09.540] es cuando pagan al personal
+[00:04:09.540 - 00:04:10.940] que trabaja para el Estado.
+[00:04:12.680 - 00:04:14.520] Educación, salud.
+[00:04:16.780 - 00:04:18.260] Justamente en estas fechas
+[00:04:18.260 - 00:04:19.620] ha sucedido eso.
+[00:04:22.640 - 00:04:23.680] Jubilados también.
+[00:04:24.640 - 00:04:25.820] Que se ven afectados
+[00:04:25.820 - 00:04:28.000] porque el aplicativo no funciona.
+[00:04:29.020 - 00:04:30.760] El banca por internet tampoco.
+[00:04:31.000 - 00:04:31.940] Y hoy, como le repito,
+[00:04:32.020 - 00:04:33.680] viernes 20,
+[00:04:34.420 - 00:04:36.860] ha sido afectado a gente de la nación.
+[00:04:37.020 - 00:04:37.920] No sé si alguien trabaja
+[00:04:37.920 - 00:04:38.820] con el Banco de la Nación.
+[00:04:39.540 - 00:04:41.520] alguna experiencia que le ha pasado,
+[00:04:41.660 - 00:04:43.880] ir a sacar un dinero o algo,
+[00:04:44.300 - 00:04:45.080] ahí tienen problemas.
+[00:04:45.580 - 00:04:47.780] Los problemas con el aplicativo es que
+[00:04:47.780 - 00:04:49.760] no dan buen servicio ahorita.
+[00:04:49.900 - 00:04:52.020] Están ingresas, pero salen errores siempre
+[00:04:52.020 - 00:04:54.080] o te rechazan.
+[00:04:57.180 - 00:04:57.960] Entonces, viendo
+[00:04:57.960 - 00:05:00.000] desde la perspectiva, por ejemplo, de que
+[00:05:00.000 - 00:05:01.640] de lo que estamos viendo nosotros,
+[00:05:02.960 - 00:05:03.880] hasta el miércoles,
+[00:05:04.060 - 00:05:04.640] lo que sucedió,
+[00:05:04.700 - 00:05:06.960] la caída del aplicativo móvil
+[00:05:06.960 - 00:05:08.420] y de la banca por internet,
+[00:05:09.420 - 00:05:11.340] puede haber pasado como un incidente.
+[00:05:12.520 - 00:05:13.840] Pero ya,
+[00:05:14.980 - 00:05:17.300] esto ya es continuo ya.
+[00:05:17.540 - 00:05:19.620] O sea, ya estamos hablando de tres días seguidos.
+[00:05:20.800 - 00:05:22.020] ¿Seguirá siendo incidente?
+[00:05:22.160 - 00:05:22.840] ¿Qué dicen? A ver.
+[00:05:30.000 - 00:05:40.600] ya no es un incidente
+[00:05:40.600 - 00:05:42.140] ya pasa a ser esto ya
+[00:05:42.140 - 00:05:44.400] algo crítico
+[00:05:44.400 - 00:05:47.060] entonces podría pasar a la gestión de problemas
+[00:05:47.060 - 00:05:49.060] claro, la gestión de riesgos
+[00:05:49.060 - 00:05:50.080] también tiene que ver aquí
+[00:05:54.080 - 00:05:54.760] en sí
+[00:05:54.760 - 00:05:56.280] aquí se complican varias
+[00:05:56.280 - 00:05:57.880] gestiones
+[00:05:57.880 - 00:06:00.920] aquí ya pasa a ser
+[00:06:00.920 - 00:06:02.740] una gestión de problemas
+[00:06:02.740 - 00:06:04.700] porque ya el incidente
+[00:06:04.700 - 00:06:06.380] ya pasó a ser continuo
+[00:06:06.380 - 00:06:09.080] ya ha habido momentos
+[00:06:09.080 - 00:06:22.040] que en el mi se arregl pero ah vuelta la soluci no ha sido eficaz porque ah nada m casi ha vuelto a fallar y sigue fallando Ahorita al menos
+[00:06:22.040 - 00:06:24.140] están varios trabajadores
+[00:06:24.140 - 00:06:25.720] como los docentes de los
+[00:06:25.720 - 00:06:27.520] educación básica
+[00:06:27.520 - 00:06:29.160] del Estado,
+[00:06:29.700 - 00:06:31.820] no pueden cobrar, no pueden
+[00:06:31.820 - 00:06:33.840] no pueden hacer nada
+[00:06:33.840 - 00:06:35.860] por lo que no funciona el banco.
+[00:06:37.080 - 00:06:38.160] Los aplicativos
+[00:06:38.160 - 00:06:39.180] móviles, es decir, ¿no?
+[00:06:40.000 - 00:06:47.100] Si te vas al banco directamente creo que ahí sí hay atención, pero no en la parte aplicativos y banca por internet.
+[00:06:49.640 - 00:06:56.380] Entonces es importante darnos cuenta de eso porque, por ejemplo, hay que verlo desde la perspectiva de ETIL.
+[00:06:57.160 - 00:07:02.400] Según ETIL, esto representaba un caso de incidentes
+[00:07:05.000 - 00:07:09.500] acompañados de actividades de comunicación con los usuarios y recuperación del servicio.
+[00:07:10.000 - 00:07:12.980] ¿Cómo se llama? La comunicación, porque han dado
+[00:07:12.980 - 00:07:14.320] un comunicado
+[00:07:14.320 - 00:07:17.040] de que tenemos problemas, de que hay
+[00:07:17.040 - 00:07:19.440] problemas, por ejemplo
+[00:07:19.440 - 00:07:21.100] están haciendo recordar
+[00:07:21.100 - 00:07:23.000] o están avisando de que no deben
+[00:07:23.000 - 00:07:36.860] desinstalar el aplicativo porque despu hay problemas y de todo desinstalas tienes que ir a un banco a acercarte para volver a hacerlo a volver a instalar para que aprueben la instalaci nuevamente entonces no es problema
+[00:07:36.860 - 00:07:38.300] del celular
+[00:07:38.300 - 00:07:40.100] no es problema del equipo
+[00:07:40.100 - 00:07:42.420] no es problema del proveedor de servicios de tu equipo
+[00:07:42.420 - 00:07:44.380] es problema del banco
+[00:07:44.380 - 00:07:49.300] entonces ahí tiene que actuar
+[00:07:49.300 - 00:07:51.500] la parte de gestión de incidentes
+[00:07:51.500 - 00:07:54.160] las actividades de comunicación
+[00:07:54.160 - 00:08:00.960] directamente con el usuario y los tiempos de recuperación. Por ejemplo, una comunicación de este tipo,
+[00:08:02.060 - 00:08:06.740] digamos que no satisface totalmente al usuario, porque si te das cuenta, tenemos una comunicación
+[00:08:06.740 - 00:08:09.840] que no aporta mucho tampoco.
+[00:08:09.840 - 00:08:22.100] ¿Cómo calificaría
+[00:08:22.100 - 00:08:22.900] ITIL esto?
+[00:08:24.000 - 00:08:25.420] ITIL calificaría
+[00:08:25.420 - 00:08:26.880] como volvemos a repetir
+[00:08:26.880 - 00:08:28.500] una práctica principal aquí
+[00:08:28.500 - 00:08:29.840] en la gestión de incidentes
+[00:08:29.840 - 00:08:32.600] servicios que son afectados
+[00:08:32.600 - 00:08:34.900] aplicativos móviles
+[00:08:34.900 - 00:08:36.980] como Banca Móvil, aplicativo del Banco de la Nación
+[00:08:36.980 - 00:08:38.440] Banca por Internet
+[00:08:38.440 - 00:08:50.980] est afectado el impacto que ha ocurrido son las dificultades para acceder y realizar operaciones bancarias el estado comunicado es decir
+[00:08:50.980 - 00:08:52.980] servicios inconvenientes
+[00:08:52.980 - 00:08:54.840] después del establecimiento de un servicio
+[00:08:54.840 - 00:08:56.560] previo, o sea, ya ha habido una caída
+[00:08:56.560 - 00:08:58.580] se ha restablecido el servicio
+[00:08:58.580 - 00:09:00.320] pero nuevamente ha vuelto a caer
+[00:09:00.320 - 00:09:04.160] ¿qué tipo de prioridad será esta?
+[00:09:04.200 - 00:09:06.580] ustedes que dicen, a ver, ¿cómo calificarían
+[00:09:06.580 - 00:09:08.160] ustedes este tipo de prioridad?
+[00:09:08.160 - 00:09:09.800] alta, baja, media
+[00:09:09.800 - 00:09:13.020] la priorización
+[00:09:13.020 - 00:09:14.700] la prioridad a ser resuelto
+[00:09:14.700 - 00:09:17.000] alta
+[00:09:17.000 - 00:09:18.060] muy bien, claro
+[00:09:18.060 - 00:09:20.540] esta es una prioridad alta
+[00:09:20.540 - 00:09:21.640] a resolver
+[00:09:21.640 - 00:09:30.060] ¿podemos
+[00:09:30.060 - 00:09:32.600] indicar que se trata de un incidente mayor?
+[00:09:32.960 - 00:09:34.440] claro que sí podemos porque
+[00:09:34.440 - 00:09:36.080] ya está sucediendo tres días
+[00:09:36.080 - 00:09:40.100] pero en el comunicado no nos informa eso
+[00:09:40.100 - 00:09:43.400] en el comunicado solamente nos informa
+[00:09:43.400 - 00:09:46.040] de que hay gran cantidad de usuarios afectados
+[00:09:46.040 - 00:09:49.540] por el tema de los aplicativos móviles
+[00:09:49.540 - 00:09:51.940] aplicativos y bancos por internet
+[00:09:51.940 - 00:09:55.720] sin embargo este tipo de incidentes
+[00:09:55.720 - 00:10:00.000] es un candidato a pasar
+[00:10:00.000 - 00:10:01.900] a una gestión de problemas
+[00:10:01.900 - 00:10:08.380] según ITIL que tiene 34 prácticas
+[00:10:08.380 - 00:10:10.460] las 34 prácticas que han sido
+[00:10:10.460 - 00:10:13.860] vienen de ITIL 4
+[00:10:13.860 - 00:10:18.340] ¿qué prácticas están aquí
+[00:10:18.340 - 00:10:20.200] digamos están entrando
+[00:10:20.200 - 00:10:22.600] o afectados acá?
+[00:10:24.260 - 00:10:26.060] la gestión de incidentes
+[00:10:26.060 - 00:10:26.940] de hecho ¿no?
+[00:10:28.120 - 00:10:29.260] la gestión de incidentes
+[00:10:29.260 - 00:10:31.720] de hecho que está afectado.
+[00:10:32.100 - 00:10:33.040] La mesa de servicios
+[00:10:33.040 - 00:10:37.320] es la que
+[00:10:37.320 - 00:10:39.120] comunica a los usuarios
+[00:10:39.120 - 00:10:41.680] el incidente que está ocurriendo.
+[00:10:42.960 - 00:10:43.680] Esa es una práctica
+[00:10:43.680 - 00:10:45.520] que también está afectada
+[00:10:45.520 - 00:10:47.200] aquí, que está afectada.
+[00:10:47.940 - 00:10:48.580] ¿Qué más?
+[00:10:50.580 - 00:10:51.800] La gestión
+[00:10:51.800 - 00:10:53.620] de eventos y monitoreos
+[00:10:53.620 - 00:10:55.620] sí, también se afecta
+[00:10:55.620 - 00:10:56.640] porque ha detectado
+[00:10:56.640 - 00:11:00.220] y tiene que supervisar las anomalías en los servicios.
+[00:11:00.720 - 00:11:02.160] ¿Qué más prácticas afectadas?
+[00:11:03.180 - 00:11:07.980] Lo que son los SLA, los acuerdos de nivel de servicio.
+[00:11:10.060 - 00:11:19.500] qu los SLA Porque eval el desempe de estos aplicativos Se ve que est fallando entonces no hay un buen desempe
+[00:11:27.980 - 00:11:31.160] Entonces, ¿sería un incidente o un problema ya?
+[00:11:31.560 - 00:11:36.380] Está claramente que esto es un problema, porque ya está sucediendo mucho tiempo ya.
+[00:11:36.380 - 00:11:42.080] Incidente fuera si la aplicación bancaria presentara dificultades
+[00:11:42.080 - 00:11:43.800] acceso a la operación
+[00:11:43.800 - 00:11:47.340] y problema ya sería una causa real o potencial
+[00:11:47.340 - 00:11:49.200] hasta el momento ya es potencial
+[00:11:49.200 - 00:11:50.600] por lo que ha pasado mucho tiempo
+[00:11:50.600 - 00:11:53.400] y seguimos el mismo problema
+[00:11:53.400 - 00:12:01.400] La mesa de servicios ha dado su notificación
+[00:12:01.400 - 00:12:02.440] su comunicación
+[00:12:02.440 - 00:12:05.820] pero en la comunicación que tenemos
+[00:12:05.820 - 00:12:08.160] no nos indica
+[00:12:08.160 - 00:12:09.480] la causa raíz
+[00:12:09.480 - 00:12:15.520] solamente cumple con informar
+[00:12:15.520 - 00:12:16.120] nada más
+[00:12:16.120 - 00:12:18.400] la causa raíz no indica
+[00:12:18.400 - 00:12:20.020] si se dan cuenta en el comunicado
+[00:12:20.020 - 00:12:22.700] nos indica la causa
+[00:12:22.700 - 00:12:24.080] por lo que hay estos casos
+[00:12:24.080 - 00:12:38.120] no indica entonces ac no existe la causa ra de todo el problema no solamente la mesa de servicios cumple
+[00:12:38.120 - 00:12:39.820] con comunicar nada más
+[00:12:39.820 - 00:12:56.540] aspectos que podemos evaluar
+[00:12:56.540 - 00:12:57.580] de esta comunicación
+[00:12:57.580 - 00:13:02.700] usted, a ver, hablamos de que en ITIL
+[00:13:02.700 - 00:13:04.780] el detalle de ITIL es la generación de valor
+[00:13:04.780 - 00:13:05.940] ustedes creen que
+[00:13:05.940 - 00:13:08.600] este comunicado genere valor
+[00:13:09.820 - 00:13:15.400] solo valor informativo
+[00:13:15.400 - 00:13:17.500] pero no esto
+[00:13:17.500 - 00:13:19.900] específicamente esto con lo que sucedió
+[00:13:19.900 - 00:13:20.720] solamente esto
+[00:13:20.720 - 00:13:23.720] es decir que la aplicación muestra una falla y ya
+[00:13:23.720 - 00:13:26.880] solamente valor
+[00:13:26.880 - 00:13:28.680] informativo
+[00:13:28.680 - 00:13:30.040] informativo
+[00:13:30.040 - 00:13:32.880] va a generar valor desde el punto de vista que lo veamos
+[00:13:32.880 - 00:13:33.280] ¿no es cierto?
+[00:13:35.780 - 00:13:36.380] sí, sí
+[00:13:36.380 - 00:13:39.020] claro, ¿por qué? porque de alguna manera también
+[00:13:39.020 - 00:13:51.880] a los clientes que de repente pueden pensar que es el aplicativo el aplicativo puede ser que sea su proveedor entonces ya le avisa ya le informa
+[00:13:51.980 - 00:13:54.480] es un valor informativo, así es, pero
+[00:13:54.480 - 00:13:57.520] el banco reconoce que se ha sido
+[00:13:57.520 - 00:14:00.260] afectado, indica, identifica los canales
+[00:14:00.260 - 00:14:02.840] involucrados, por los canales que
+[00:14:02.840 - 00:14:06.700] nos puede informar, sería mejor que a
+[00:14:06.700 - 00:14:08.320] todos los clientes nos manden un
+[00:14:08.320 - 00:14:11.720] mensaje, ¿no? Directamente, pero creo que
+[00:14:11.720 - 00:14:13.840] no tiene ese tipo de servicios.
+[00:14:15.220 - 00:14:17.280] Y sería difícil para la cantidad de
+[00:14:17.280 - 00:14:19.680] clientes que tienen, ¿no? Entonces busca
+[00:14:19.680 - 00:14:23.060] los medios adecuados para enviarnos la
+[00:14:23.060 - 00:14:25.180] información. Entonces, entre los aspectos
+[00:14:25.180 - 00:14:27.720] positivos tenemos eso, ¿no? La
+[00:14:27.720 - 00:14:30.660] información. Las oportunidades de
+[00:14:30.660 - 00:14:32.300] mejora que podríamos hacer ahí.
+[00:14:34.540 - 00:14:37.380] La mejora sería que nos den una hora
+[00:14:37.380 - 00:14:46.240] probable de recuperación, una hora estimada. Que nos den los canales, otros canales que
+[00:14:46.240 - 00:14:52.060] podamos usar, una solución, ¿no? De repente, no sé, ahí en el comunicado debería ir
+[00:14:52.060 - 00:14:59.380] los aplicativos, los aplicativos y la banca por internet está fallando.
+[00:15:00.000 - 00:15:08.440] nos dicen usar agentes, usar cajeros más cercanos, o ir al mismo banco, en último caso.
+[00:15:10.280 - 00:15:13.460] Pero aún así hoy ha fallado ya, ha fallado a los agentes también.
+[00:15:14.920 - 00:15:19.680] Pero bueno, nos hubiera dado el comunicado alternativas a usar.
+[00:15:20.360 - 00:15:22.040] Esa sería una oportunidad de mejora, ¿no?
+[00:15:22.600 - 00:15:26.860] Si bien es cierto lo positivo de que nos está comunicando,
+[00:15:26.860 - 00:15:30.600] bueno, se genera valor de alguna manera
+[00:15:30.600 - 00:15:32.400] viéndolo del punto que lo veamos
+[00:15:32.400 - 00:15:36.560] como oportunidad de mejora debería ser también
+[00:15:36.560 - 00:15:38.880] indicarnos una fecha y hora
+[00:15:38.880 - 00:15:42.120] tentativa o aproximada
+[00:15:42.120 - 00:15:44.900] y los canales
+[00:15:44.900 - 00:15:48.220] adecuados a usar o auxiliares a usar
+[00:15:48.220 - 00:15:51.460] o sea, una solución alternativa podría ser
+[00:15:51.460 - 00:15:57.700] en relación con el valor
+[00:15:57.700 - 00:16:00.180] recuerden que
+[00:16:00.180 - 00:16:02.560] la utilidad
+[00:16:02.560 - 00:16:04.460] el servicio, o sea, le damos valor
+[00:16:04.460 - 00:16:06.160] si es que nos es útil
+[00:16:06.160 - 00:16:08.440] en este caso nos sirve para hacer
+[00:16:08.440 - 00:16:09.480] operaciones bancarias
+[00:16:09.480 - 00:16:20.880] la garant el servicio debe cumplir las condiciones acordadas que condiciones acordadas hay para usar este tipo de servicios que est disponible
+[00:16:20.880 - 00:16:22.120] las 24 horas
+[00:16:22.120 - 00:16:24.800] la continuidad y la seguridad
+[00:16:24.800 - 00:16:26.420] esas son las garantías
+[00:16:26.420 - 00:16:28.000] las que nos está dando entonces
+[00:16:28.000 - 00:16:31.000] con relación al valor tenemos la utilidad
+[00:16:31.000 - 00:16:35.000] afectada y la garantía también
+[00:16:40.000 - 00:16:49.700] si el banco de la nación
+[00:16:49.700 - 00:16:51.600] restableció sus servicios y
+[00:16:51.600 - 00:16:53.780] posteriormente volvió a
+[00:16:53.780 - 00:16:55.860] presentar fallas con lo que está sucediendo
+[00:16:55.860 - 00:16:57.920] ¿podemos afirmar
+[00:16:57.920 - 00:16:59.820] que la gestión de incidentes fue efectiva?
+[00:17:00.700 - 00:17:01.220] ¿qué dicen?
+[00:17:10.000 - 00:17:17.840] no fue efectiva
+[00:17:17.840 - 00:17:20.040] la gestión de incidentes
+[00:17:20.040 - 00:17:20.920] no fue efectiva
+[00:17:20.920 - 00:17:37.020] claro para determinar si fue efectiva o no debemos verle por dos puntos
+[00:17:37.020 - 00:17:37.840] importantes
+[00:17:37.840 - 00:17:40.040] si fue efectiva
+[00:17:40.040 - 00:17:41.460] inmediatamente
+[00:17:41.460 - 00:17:45.560] porque la falla fue el día miércoles
+[00:17:45.560 - 00:17:47.140] fue la falla
+[00:17:47.140 - 00:17:48.400] toda la tarde
+[00:17:48.400 - 00:17:51.100] a partir de las 6 se restableció
+[00:17:51.100 - 00:17:51.680] el servicio
+[00:17:51.680 - 00:17:54.120] pero la efectividad
+[00:17:54.120 - 00:17:57.080] fue sostenida, o sea, si duró, no duró
+[00:17:57.080 - 00:18:00.760] nuevamente presentó dificultades
+[00:18:00.760 - 00:18:04.100] entonces hay necesidad de evaluar
+[00:18:04.100 - 00:18:05.500] otras cosas
+[00:18:05.500 - 00:18:07.180] entonces
+[00:18:07.180 - 00:18:10.820] no es lo correcto
+[00:18:10.820 - 00:18:16.440] esto ya es algo más allá
+[00:18:16.440 - 00:18:17.660] va más allá que una
+[00:18:17.660 - 00:18:19.900] gestión de incidentes
+[00:18:19.900 - 00:18:25.020] el banco de la nación está generando
+[00:18:25.020 - 00:18:27.360] valor al informar sobre la interrupción
+[00:18:27.360 - 00:18:29.780] o simplemente está cumpliendo con su
+[00:18:29.780 - 00:18:31.380] responsabilidad de comunicar
+[00:18:31.380 - 00:18:50.880] genera valor o no genera valor al informar viendo las perspectivas hemos dicho no viendo las perspectivas informativas y genera valor porque nos ha informado Que le falte a su
+[00:18:50.880 - 00:18:52.060] información, que le falte
+[00:18:52.060 - 00:18:54.740] una mejora, una oportunidad de
+[00:18:54.740 - 00:18:56.800] mejora, lógico, ¿no? Hemos dicho, ¿no? La oportunidad
+[00:18:56.800 - 00:18:58.860] de mejora, ¿no? La información debe contener
+[00:18:58.860 - 00:19:00.600] la causa raíz,
+[00:19:01.400 - 00:19:03.200] debe indicarnos la probabilidad
+[00:19:03.200 - 00:19:04.520] de fecha de probabilidad de
+[00:19:04.520 - 00:19:06.440] que se solucione,
+[00:19:07.560 - 00:19:08.900] debe indicarnos canales
+[00:19:08.900 - 00:19:10.040] alternativos.
+[00:19:12.320 - 00:19:12.700] Entonces,
+[00:19:13.640 - 00:19:14.460] ahí está la
+[00:19:14.460 - 00:19:17.240] generación.
+[00:19:17.600 - 00:19:18.360] Si genera valor,
+[00:19:18.700 - 00:19:21.320] depende del punto de vista que lo veamos
+[00:19:21.320 - 00:19:23.100] o la perspectiva que veamos.
+[00:19:23.100 - 00:19:53.080] ¿Qué pasa con los bancos?
+[00:19:53.100 - 00:19:54.100] Gracias.
+[00:20:00.000 - 00:20:29.980] ¿Cómo se puede tomar decisiones?
+[00:20:30.000 - 00:20:32.040] es importante el plan de contingencia aquí.
+[00:20:47.560 - 00:20:57.080] Comunicar un incidente aporta valor al usuario, pero el verdadero resultado esperado es recuperar
+[00:20:57.080 - 00:21:03.100] del servicio y permitir que continúe realizando sus actividades.
+[00:21:03.500 - 00:21:07.340] O sea, si bien es cierto, ITIL se enfoca bastante en darle valor al usuario,
+[00:21:07.420 - 00:21:08.880] al usuario final, ¿no?
+[00:21:09.420 - 00:21:21.700] Pero en este caso Dice seg lo que hemos dicho El comunicado aporta valor s claro pero el verdadero valor o sea el verdadero valor esperado es la
+[00:21:21.700 - 00:21:23.040] recuperación del servicio.
+[00:21:24.880 - 00:21:26.720] Y que le permita al usuario seguir
+[00:21:26.720 - 00:21:29.540] realizando sus actividades según la
+[00:21:29.540 - 00:21:32.940] garantía que le ha dado, ¿no? La garantía
+[00:21:32.940 - 00:21:34.580] que le ha dado y la utilidad.
+[00:21:35.980 - 00:21:38.180] Recuerden que para generar valor hay dos
+[00:21:38.180 - 00:21:40.680] puntos muy importantes, la utilidad y la garantía.
+[00:21:48.440 - 00:21:56.660] La clave de ITIL es el valor no se mide únicamente por lo que hace el proveedor, sino también
+[00:21:56.660 - 00:22:02.220] por los resultados que se obtiene el consumidor del servicio.
+[00:22:08.180 - 00:22:17.220] ¿Alguna pregunta aquí? ¿Hasta aquí?
+[00:22:19.420 - 00:22:21.400] La gestión de incidentes, la gestión del problema
+[00:22:21.400 - 00:22:23.160] lo vamos a tratar más adelante, pero
+[00:22:23.160 - 00:22:27.780] no podemos dejar pasar por alto esto
+[00:22:42.220 - 00:22:46.000] Muy bien, vamos entonces ahora a
+[00:22:46.000 - 00:22:47.680] trabajar lo que es nuestra mesa de
+[00:22:47.680 - 00:22:48.080] servicio.
+[00:22:55.000 - 00:22:56.000] Gracias.
+[00:23:25.000 - 00:23:26.000] Gracias.
+[00:23:40.000 - 00:23:41.000] Gracias.
+[00:24:10.000 - 00:24:11.000] Gracias.
+[00:24:40.000 - 00:24:41.000] Gracias.
+[00:25:00.000 - 00:25:15.600] Bien, vamos a hablar ahora del centro de servicio.
+[00:25:15.600 - 00:25:20.000] O también conocido como Service Deck.
+[00:25:20.000 - 00:25:49.980] ¿Qué es la mesa de servicios?
+[00:25:50.000 - 00:25:55.180] Aquí la que maneja la mesa de servicios o Service Deck.
+[00:25:56.800 - 00:26:02.820] Gestión de tickets de recepción, clasificación, asignación, diagnóstico, cierre.
+[00:26:10.260 - 00:26:20.300] Capacidades que vamos a reconocer dice no reconoce al Service Deck como el punto de contacto entre el usuario y el de TI de la organizaci
+[00:26:20.300 - 00:26:38.500] Esto es muy importante. Desde que hablamos del Service Deck o las mesas de servicio, el Service Deck o mesa de servicio es el punto de contacto entre el usuario y el área de TI de la organización.
+[00:26:38.500 - 00:26:40.920] ¿qué queremos decir con eso?
+[00:26:40.980 - 00:26:41.760] de que nosotros
+[00:26:41.760 - 00:26:43.220] en este caso
+[00:26:43.220 - 00:26:45.640] los usuarios cuando ocurre
+[00:26:45.640 - 00:26:46.980] un fallo
+[00:26:46.980 - 00:26:51.100] ocurre una incidencia
+[00:26:51.100 - 00:26:54.180] los usuarios recurren
+[00:26:54.180 - 00:26:56.320] o van directamente
+[00:26:56.320 - 00:26:57.680] a las mesas de servicio
+[00:26:57.680 - 00:26:59.300] no van al gerente
+[00:26:59.300 - 00:27:02.180] no, no, es mesa de servicio
+[00:27:02.180 - 00:27:03.020] para la solución
+[00:27:03.020 - 00:27:06.780] entonces
+[00:27:06.780 - 00:27:10.120] es muy importante esta práctica
+[00:27:10.120 - 00:27:11.820] dentro de
+[00:27:11.820 - 00:27:13.380] la gestión de servicios
+[00:27:13.380 - 00:27:15.920] porque ese va a ser
+[00:27:15.920 - 00:27:17.860] el primer punto de contacto
+[00:27:17.860 - 00:27:19.080] entre
+[00:27:19.080 - 00:27:21.840] el usuario y la organización
+[00:27:25.000 - 00:27:42.680] su propósito
+[00:27:42.680 - 00:27:46.560] es facilitar la comunicación
+[00:27:46.560 - 00:27:48.680] atender las necesidades
+[00:27:48.680 - 00:27:49.460] de soporte
+[00:27:49.460 - 00:27:52.160] y contribuir a los servicios
+[00:27:52.160 - 00:27:54.560] tecnológicos funcionen adecuadamente
+[00:27:54.560 - 00:27:57.260] ese es el propósito de ServisDem.
+[00:28:11.380 - 00:28:14.900] Entonces, aquí vamos a ver lo que es un centro de servicios,
+[00:28:16.040 - 00:28:19.040] cuáles son sus responsabilidades del centro de servicios.
+[00:28:24.560 - 00:28:32.480] ¿Qué es un centro de servicio? ¿Cuáles son sus responsabilidades?
+[00:28:32.540 - 00:28:36.800] Entre las principales responsabilidades de los centros de servicios o Service Deck
+[00:28:36.800 - 00:28:53.640] est la de recibir registrar incidentes y solicitudes brindar atenci y derivar cuando corresponda dar seguimiento y mantener informado al usuario
+[00:28:55.780 - 00:28:59.380] comunicar el resultado y confirmar el cierre.
+[00:29:02.180 - 00:29:05.540] Entonces, mira, cuando habla de mantener informado al usuario,
+[00:29:05.940 - 00:29:07.240] el ejemplo que vimos anterior,
+[00:29:07.240 - 00:29:10.020] sabemos que fue por mesa de servicios
+[00:29:10.020 - 00:29:12.140] ellos son los que mantienen informado
+[00:29:12.140 - 00:29:12.880] a los usuarios
+[00:29:12.880 - 00:29:20.060] vamos a hablar
+[00:29:20.060 - 00:29:21.360] del origen del Service Deck
+[00:29:21.360 - 00:29:26.180] la función del Help Devs DTI
+[00:29:26.180 - 00:29:27.520] o sea
+[00:29:27.520 - 00:29:29.540] miren que a veces
+[00:29:29.540 - 00:29:31.260] Help Devs con Service Deck
+[00:29:31.260 - 00:29:33.800] lo usamos como sinónimo
+[00:29:33.800 - 00:29:35.520] pero vamos a ver la diferencia que hay
+[00:29:35.520 - 00:29:45.820] La función del head-deb de TI apareció en los años 80 con la finalidad de brindar apoyo para resolver problemas de TI.
+[00:29:47.680 - 00:29:55.820] Era una función altamente técnica, enfocada en la tecnología más que en los usuarios finales.
+[00:29:59.120 - 00:30:00.000] Los procesos.
+[00:30:00.000 - 00:30:02.100] primeros Hell Devs de TI no tenían
+[00:30:02.100 - 00:30:04.000] conceptos
+[00:30:04.000 - 00:30:06.000] de SLA,
+[00:30:06.900 - 00:30:08.440] los acuerdos de nivel de servicio,
+[00:30:09.580 - 00:30:10.000] o de
+[00:30:10.000 - 00:30:11.900] objetivos en base a tiempo
+[00:30:11.900 - 00:30:14.160] para la resolución de problemas.
+[00:30:14.300 - 00:30:16.360] Es decir, los primeros
+[00:30:16.360 - 00:30:18.020] Hell Devs, los primeros que trabajaban en
+[00:30:18.020 - 00:30:19.600] mesas de servicio anteriormente,
+[00:30:22.060 - 00:30:24.100] cumplían una función
+[00:30:24.100 - 00:30:24.840] más técnica,
+[00:30:26.920 - 00:30:28.200] enfocada directamente
+[00:30:28.200 - 00:30:29.920] en lo que es tecnología
+[00:30:29.920 - 00:30:55.360] nada más. No se enfocaban en el usuario final. Tampoco existían lo que se llamaba acuerdos de
+[00:30:55.360 - 00:30:56.960] nivel de servicio los SLA
+[00:30:56.960 - 00:31:01.840] o en objetivos en base a tiempos
+[00:31:01.840 - 00:31:20.140] no fue sino hasta que ITIL entr en escena en la d de los 90
+[00:31:20.140 - 00:31:21.340] 1990
+[00:31:21.340 - 00:31:25.180] agrupando al conjunto
+[00:31:25.180 - 00:31:27.060] de las mejores prácticas de gestión
+[00:31:27.060 - 00:31:27.940] de servicios DTI
+[00:31:27.940 - 00:31:30.860] que comenzó a
+[00:31:30.860 - 00:31:32.980] emerger el concepto de Service Deck
+[00:31:32.980 - 00:31:33.720] DTI
+[00:31:33.720 - 00:31:36.880] enfocado en el usuario, o sea a partir del año
+[00:31:36.880 - 00:31:38.500] 90 ya
+[00:31:38.500 - 00:31:39.460] el pensamiento
+[00:31:39.460 - 00:31:42.240] o el tema de ITIL ya entró allá
+[00:31:42.240 - 00:31:44.860] y ya no solamente
+[00:31:44.860 - 00:31:46.300] el ServiceDex se enfocaba
+[00:31:46.300 - 00:31:48.660] en equipos o en la parte
+[00:31:48.660 - 00:31:50.680] tecnológica, en la solución de equipos
+[00:31:50.680 - 00:31:52.560] ahora también se
+[00:31:52.560 - 00:31:54.900] enfoca ya en el usuario final
+[00:32:08.500 - 00:32:15.120] objetivos de un centro de servicios
+[00:32:15.120 - 00:32:34.000] en los objetivos de un centro de servicio vamos a ver hay una palabra que se usa bastante SPOC
+[00:32:35.480 - 00:32:39.240] SPOC, proveer un único punto de contacto con los clientes.
+[00:32:39.440 - 00:32:42.100] O sea, la parte del centro de servicios es muy importante
+[00:32:42.100 - 00:32:45.960] cuando se habla de que es el primer punto de contacto
+[00:32:45.960 - 00:32:49.800] entre los usuarios o clientes y la organización.
+[00:32:50.940 - 00:32:54.060] Facilitar la restauración de un servicio normal de operaciones
+[00:32:54.060 - 00:32:59.060] con un mínimo impacto en los negocios del cliente,
+[00:32:59.740 - 00:33:05.640] dentro de los niveles de servicios acordados o SLA y las prioridades del negocio.
+[00:33:09.380 - 00:33:15.620] Spock no significa un solo técnico ni un equipo o canal de comunicación.
+[00:33:16.620 - 00:33:22.900] Una organización puede disponer de teléfono, correo electrónico,
+[00:33:23.660 - 00:33:26.000] portal de autoservicios, chat,
+[00:33:26.000 - 00:33:30.240] todos integrados mediante un centro de servicios.
+[00:33:40.220 - 00:33:58.500] Ac por ejemplo el centro de servicios actualmente trata de ocupar todos los canales para dar soluciones Por tel por correos por portales de autoservicios por chat Todo ello se relaciona con el centro de servicios
+[00:34:10.000 - 00:34:32.200] El SPOC centraliza la comunicación, el Service Deck organiza la atención, los equipos especializados
+[00:34:32.200 - 00:34:35.000] contribuyen a resolver los incidentes.
+[00:34:40.000 - 00:34:48.400] un ejemplo práctico
+[00:34:48.400 - 00:34:52.100] o mesa de servicios
+[00:34:52.100 - 00:34:53.380] un ejemplo práctico sería
+[00:34:53.380 - 00:34:56.480] un docente no puede
+[00:34:56.480 - 00:34:58.740] acceder a la plataforma académica
+[00:34:58.740 - 00:34:59.640] como Blackboard
+[00:35:00.000 - 00:35:07.900] en lugar de contactar directamente, o sea, en lugar de contactar directamente con el administrador de servidores,
+[00:35:08.800 - 00:35:15.660] con el especialista de redes o con el desarrollador, comunica el disidente al Service Deck.
+[00:35:17.280 - 00:35:20.800] Esto ocurre en todos los sitios, en todos los sitios de trabajo.
+[00:35:21.640 - 00:35:24.300] Por ejemplo, nuestra máquina, la impresora no imprime,
+[00:35:24.300 - 00:35:27.060] o no tenemos
+[00:35:27.060 - 00:35:29.080] no tenemos las contraseñas
+[00:35:29.080 - 00:35:29.580] o
+[00:35:29.580 - 00:35:34.560] o algo de un incidente
+[00:35:34.560 - 00:35:34.720] ¿no?
+[00:35:36.140 - 00:35:38.660] no vas y buscas al administrador de la red
+[00:35:38.660 - 00:35:40.560] al especialista
+[00:35:40.560 - 00:35:42.140] al desarrollador de software, no, ¿no?
+[00:35:43.060 - 00:35:44.080] buscamos al
+[00:35:44.080 - 00:35:45.480] al service deck
+[00:35:45.480 - 00:35:49.860] él ya se va a encargar ya de la
+[00:35:49.860 - 00:35:51.120] de la otra parte, ¿no?
+[00:35:51.180 - 00:35:53.440] simplemente nosotros llegamos hasta ahí nada más
+[00:35:53.440 - 00:36:03.980] El centro de servicios registra el ticket, realiza el diagnóstico inicial y si es necesario,
+[00:36:03.980 - 00:36:09.260] coordina con el equipo correspondiente. El docente continúa utilizando el mismo punto
+[00:36:09.260 - 00:36:21.760] de contacto para conocer el estado de su incidente Es decir aqu la mesa de servicio es la que tiene contacto con el cliente directamente
+[00:36:22.200 - 00:36:23.320] él recibe el producto,
+[00:36:27.580 - 00:36:32.300] registra el ticket, hace el diagnóstico inicial
+[00:36:32.300 - 00:36:40.240] y de acuerdo a la gravedad o el caso coordinado con el equipo correspondiente.
+[00:36:41.140 - 00:36:43.120] Deriva al equipo correspondiente.
+[00:36:50.960 - 00:36:56.200] El docente continúa utilizando el mismo punto de contacto para saber el estado de su incidente.
+[00:36:56.200 - 00:37:07.680] O sea, es decir, el docente continúa viendo o contactándose con la mesa de servicios para ver el estado del incidente, si ya se solucionó.
+[00:37:26.200 - 00:37:54.980] beneficios de implementar Spock un Spock bueno los beneficios son la centralizaci beneficios tiene el SPOC
+[00:37:55.000 - 00:38:03.740] los incidentes centralizamos todo en uno solo tenemos como otro beneficio la trazabilidad
+[00:38:07.120 - 00:38:12.240] la trazabilidad permite registrar y dar seguimiento a los tickets
+[00:38:14.960 - 00:38:22.300] la comunicación proporciona información consistente sobre el estado de las solicitudes
+[00:38:22.300 - 00:38:25.960] la coordinación
+[00:38:25.960 - 00:38:29.260] facilita el escalamiento
+[00:38:29.260 - 00:38:31.280] a equipos especializados
+[00:38:31.280 - 00:38:37.480] experiencia del usuario
+[00:38:37.480 - 00:38:38.900] simplifica
+[00:38:38.900 - 00:39:08.060] el acceso al soporte entonces todos ellos son los beneficios de SPOC tipos de mesas de servicio
+[00:39:08.060 - 00:39:10.680] también conocida como DEX
+[00:39:10.680 - 00:39:13.520] y también
+[00:39:15.220 - 00:39:43.520] En la gestión de servicios DTI, las mesas de servicio o Service Deck pueden organizarse de diferentes maneras según la estructura de la organización, la ubicación de los usuarios, los recursos disponibles y las necesidades de atención.
+[00:39:45.220 - 00:39:47.500] y TIL 5
+[00:39:47.500 - 00:39:49.460] reconocen la práctica de Service Deck
+[00:39:49.460 - 00:39:51.920] pero las modalidades
+[00:39:51.920 - 00:39:53.360] que se presentan a continuación
+[00:39:53.360 - 00:39:55.360] son clasificadas operativas
+[00:39:55.360 - 00:39:56.840] son clasificadas operativas
+[00:39:56.840 - 00:39:59.380] utilizadas en la industria
+[00:39:59.380 - 00:39:59.860] por ejemplo
+[00:39:59.860 - 00:40:00.000] por ejemplo
+[00:40:00.000 - 00:40:07.200] Y TIL sí reconoce como práctica el Service Deck, pero el HELDEC no es una práctica de TIL.
+[00:40:09.420 - 00:40:16.400] ¿Por qué? Porque el HELDEC está incluido dentro del Service Deck. Hablamos de soporte
+[00:40:16.400 - 00:40:19.980] nivel 1, nivel 2. ¿Se han escuchado hablar de soporte nivel 1, nivel 2?
+[00:40:30.000 - 00:40:44.860] A ver, aquí en soporte, contactos con...
+[00:40:44.860 - 00:40:46.520] El nivel 1 es el Hell Devs.
+[00:40:46.660 - 00:40:48.140] Vamos a ver por qué Hell Devs, ¿ya?
+[00:40:48.780 - 00:40:50.740] Sí, nivel 1 es contacto con los clientes.
+[00:40:50.820 - 00:40:51.080] Está bien.
+[00:40:51.620 - 00:40:52.620] ¿Existirá nivel 3?
+[00:40:53.440 - 00:40:55.400] Nivel 1, nivel 2, nivel 3, ¿existirá?
+[00:40:55.400 - 00:40:55.560] ¿Existirá?
+[00:41:00.000 - 00:41:20.780] A ver demos una googleada una revisada niveles de
+[00:41:20.780 - 00:41:23.220] mesas de servicio
+[00:41:23.220 - 00:41:27.740] depende de la empresa
+[00:41:27.740 - 00:41:29.100] claro, también
+[00:41:35.000 - 00:41:36.220] primero demos una googleada
+[00:41:36.220 - 00:41:38.300] y después comentamos alguna experiencia que tenga alguien
+[00:41:38.300 - 00:41:39.480] yo también tengo experiencias
+[00:41:39.480 - 00:41:41.100] he visto
+[00:41:41.100 - 00:41:43.940] mesas de servicios centralizadas, por ejemplo.
+[00:41:45.520 - 00:41:45.760] Pero
+[00:41:45.760 - 00:41:48.000] analicemos, busquemos,
+[00:41:48.500 - 00:41:49.380] indaguemos sobre
+[00:41:49.380 - 00:41:51.180] mesas de servicios por niveles, ¿sí?
+[00:42:00.380 - 00:42:02.020] A ver, lo ponen en el chat.
+[00:42:02.280 - 00:42:03.740] Nivel 1, nivel 2, nivel 3.
+[00:42:09.480 - 00:42:10.480] Gracias.
+[00:42:25.000 - 00:42:26.000] Gracias.
+[00:42:55.000 - 00:42:56.000] Gracias.
+[00:43:25.000 - 00:43:26.000] Gracias.
+[00:43:40.000 - 00:43:41.000] Gracias.
+[00:44:10.000 - 00:44:35.820] A ver, correcto.
+[00:44:35.820 - 00:44:39.520] Nivel 1 son soluciones rápidas.
+[00:44:40.000 - 00:44:41.500] que se da dentro de la organización.
+[00:44:42.380 - 00:44:43.260] Cambios de cable,
+[00:44:43.720 - 00:44:45.080] configuraciones básicas,
+[00:44:45.900 - 00:44:47.440] tal vez por ahí el no
+[00:44:47.440 - 00:44:50.020] tener claro cómo se usa un aplicativo.
+[00:44:51.440 - 00:44:51.820] Entonces,
+[00:44:52.040 - 00:44:53.720] ese es nivel uno. Nivel dos
+[00:44:53.720 - 00:44:56.200] ya es algo más especializado,
+[00:44:57.020 - 00:44:57.980] maneja la gestión de
+[00:44:57.980 - 00:45:00.000] tickets, maneja la parte
+[00:45:00.000 - 00:45:06.100] de la comunicación con el usuario y también maneja el tema de que a profundidad una falla
+[00:45:06.100 - 00:45:17.560] o de un equipo o deriva al área especializada que puede ser nivel 3 dentro de la dentro del
+[00:45:17.560 - 00:45:25.560] área del nivel 3 tenemos ya lo que es para que resuelva las fallas complejas o por marca
+[00:45:30.000 - 00:45:42.140] Por ejemplo, ¿quién en su empresa tiene impresoras Xerox? Xerox Glaciers.
+[00:45:44.480 - 00:45:47.180] Esas impresoras de marca Rico.
+[00:45:48.560 - 00:45:52.280] Rico también, claro. ¿Hacen alguna experiencia con algún fallo de ese tipo de impresoras?
+[00:45:53.000 - 00:45:56.960] Sí, tengo ahí porque, o sea, nosotros trabajamos con impresoras.
+[00:45:57.660 - 00:46:00.060] Ah, o sea, ¿ustedes son soporte de Xerox o de Rico?
+[00:46:00.900 - 00:46:04.920] Sí, porque, o sea, no, claro, también obviamente entra también ese servicio de Xerox,
+[00:46:04.920 - 00:46:20.040] porque cada de contabilidad de seguridad de marketing tienen impresora de recursos tienen impresora Entonces cuando TI llama tenemos que ver ese problema que est fallando a ver
+[00:46:20.040 - 00:46:22.240] te explico más o menos a lo que yo quiero llegar
+[00:46:22.240 - 00:46:24.020] por ejemplo, nosotros tenemos
+[00:46:24.020 - 00:46:24.940] una organización donde
+[00:46:24.940 - 00:46:28.240] nuestro sistema está con pura impresora de una marca
+[00:46:28.240 - 00:46:29.420] cero, bueno ya
+[00:46:29.420 - 00:46:30.660] o rico ya
+[00:46:30.660 - 00:46:33.940] a un fallo
+[00:46:33.940 - 00:46:36.080] de una de ellas o alguna anomalía
+[00:46:36.080 - 00:46:37.420] algún incidente con alguna de ellas
+[00:46:37.420 - 00:46:39.420] viene el Heldeps
+[00:46:40.000 - 00:46:47.020] simplemente viene a ver si es cable cable conexión configuración de la conexión de la red o puede
+[00:46:47.020 - 00:46:55.180] ser el tono el túnel no lo cambia el tóner hasta ahí el gel de perfectamente de no solucionar el
+[00:46:55.180 - 00:47:01.240] gel de ya viene el nivel 2 que es el servicio de los más especializados o los que derivan a
+[00:47:01.240 - 00:47:06.760] un área especializada dentro de la organización los que ven ya algo más un poco más complejo ya
+[00:47:06.760 - 00:47:08.440] dentro de ahí. Pero
+[00:47:08.440 - 00:47:11.000] hay limitaciones porque estos equipos
+[00:47:11.000 - 00:47:12.980] estos equipos dependen
+[00:47:12.980 - 00:47:15.040] mucho de la marca. Por ejemplo,
+[00:47:15.880 - 00:47:17.300] si te falla un escáner
+[00:47:17.300 - 00:47:19.360] te sale un error.
+[00:47:20.620 - 00:47:22.520] Si te falla el escáner te sale un error.
+[00:47:25.020 - 00:47:35.220] Y ah se puede hacer Simplemente la marca es la que est es la que da soporte a esto O sea lo llevas a un nivel m complejo
+[00:47:35.440 - 00:47:39.000] Lo llevas a un área más especializada directamente con la marca.
+[00:47:39.880 - 00:47:40.700] ¿Sucede así o no?
+[00:47:42.580 - 00:47:44.080] ¿O no han llegado hasta esa parte?
+[00:47:44.820 - 00:47:46.300] Sí, sucede eso mismo.
+[00:47:46.580 - 00:47:47.800] Porque cuando ya no puedes solucionar,
+[00:47:47.940 - 00:47:50.640] la misma marca tiene que darte obviamente como un sustento.
+[00:47:50.940 - 00:47:52.480] Obviamente lo compran las empresas.
+[00:47:52.480 - 00:47:59.300] Y las empresas de por sí ya deben saber que, bueno, mi jefe me explicó eso, que obviamente
+[00:47:59.300 - 00:48:07.240] ya tiene un convenio con la impresora de su marca y lo cual ella te brinda un soporte
+[00:48:07.240 - 00:48:08.240] de ayuda aparte.
+[00:48:08.240 - 00:48:14.080] Cuando ya la impresora no da, de repente a su punto de vista el TI, o sea, del head desk
+[00:48:14.080 - 00:48:18.040] y luego pasa a ser el deck, ya no pasa como que tiene que ver un proceso, ¿no?
+[00:48:18.040 - 00:48:20.340] Porque obviamente ya eso es un marca de ellos, ¿qué tiene que ver?
+[00:48:20.340 - 00:48:21.340] ¿Qué ha pasado?
+[00:48:22.480 - 00:48:33.020] Claro, por eso se divide así, pero generalmente estas marcas lo hacen porque ellos mismos manejan esa parte, esa área.
+[00:48:33.400 - 00:48:54.700] O sea por ejemplo viene un c de fallas que ellos solamente la misma marca o los que son partner de la marca los que tienen autorizaci de la marca pueden solucionar exacto si ha pasado ese caso ha pasado m que realmente con esas impresoras son
+[00:48:54.700 - 00:49:00.580] los que más usan en la parte de industria no donde hay un plan de un plan de los ejemplos
+[00:49:00.580 - 00:49:09.340] cambios de todo donde eres o simple el clases el helder no lo hace pero con el sagrado ya dime
+[00:49:10.000 - 00:49:18.540] Profe, lo que pasa es que en tema de varias modalidades solamente, que hay varias áreas
+[00:49:18.540 - 00:49:24.540] de lo que son encargados que tiene la impresora. En el caso, siempre tiene un soporte, de lo
+[00:49:24.540 - 00:49:29.300] cual si es fácil, de una manera fácil TTI lo puede ver y cambiar como dice todo y eso,
+[00:49:29.300 - 00:49:32.360] porque esa es la manera más sencilla de que puede verlo, ¿no? Pero ya mucho más adelante
+[00:49:32.360 - 00:49:37.120] especializado ya lo puede ver, ¿no? Como dice Servidex, porque Heldeck es la manera
+[00:49:37.120 - 00:49:42.820] más fácil y la servidaria lo ve poquito más especializado y creo que se me equivoco ya cuando
+[00:49:42.820 - 00:49:51.700] la marca tiene un tiempo de garantía con la empresa falla obviamente ya la misma empresa que está
+[00:49:51.700 - 00:50:00.000] convenida con él con la empresa tiene que vender el soporte de más especializado obviamente ya tema de
+[00:50:00.000 - 00:50:06.960] su marca o tema de su servicio que tiene eso creo que es así bueno mi punto de vista creo que es así
+[00:50:06.960 - 00:50:13.680] una consulta por ejemplo yo también yo he visto en este sistema de una marca en cien impresora
+[00:50:13.680 - 00:50:21.300] por ejemplo los gel de vía no tienen solución trasladan al en este caso al taller de la empresa
+[00:50:21.300 - 00:50:27.120] de la empresa pero los que son los técnicos hay que son niveles de los que ven impresoras no
+[00:50:27.120 - 00:50:28.740] necesariamente esa marca, ven diferente, ¿no?
+[00:50:29.440 - 00:50:30.900] Tantas cosas que pueden suceder
+[00:50:30.900 - 00:50:32.920] dentro de una empresa de equipos informáticos, hay un montón.
+[00:50:33.800 - 00:50:35.060] Entonces, ellos
+[00:50:35.060 - 00:50:37.080] revisan ese equipo, pero ya llegas a un
+[00:50:37.080 - 00:50:38.240] tope donde ya no puedes más.
+[00:50:40.180 - 00:50:41.160] Claro, y eso
+[00:50:41.160 - 00:50:43.180] pasa con un proceso de que tiene que ir
+[00:50:43.180 - 00:50:44.980] otro especializado para que lo puedan ver.
+[00:50:45.620 - 00:50:46.460] Ese es el nivel 3.
+[00:50:46.460 - 00:50:47.460] Ese es el nivel 3.
+[00:50:48.720 - 00:50:49.700] Ajá, ese sí
+[00:50:49.700 - 00:50:52.240] en mi empresa, o en la empresa
+[00:50:52.240 - 00:50:54.440] donde yo trabajo, sí veo
+[00:50:54.440 - 00:50:56.400] eso, sí he visto eso.
+[00:50:57.120 - 00:51:03.000] pero obviamente para dividirlo o sea yo no va a ser como que las funcionalidades
+[00:51:03.000 - 00:51:08.280] como que la teoría no lo escucho no lo he escuchado porque obviamente como veo
+[00:51:08.280 - 00:51:20.860] m como que tema o sea en su tiempo estuve en eso pero despu me pasaron a otro lugar donde yo programo Aj donde programo y donde veo m cosas como el front y el back
+[00:51:21.860 - 00:51:22.600] Claro, claro.
+[00:51:22.740 - 00:51:24.660] O sea, inicias ahí en la parte de...
+[00:51:24.660 - 00:51:25.920] La parte más está bien, claro.
+[00:51:26.660 - 00:51:27.860] Pero sácame una duda.
+[00:51:28.080 - 00:51:29.180] Sácame una duda de este tema.
+[00:51:29.280 - 00:51:35.940] Por ejemplo, yo tengo una empresa que me sale el código y no puedo utilizar Scanner.
+[00:51:35.940 - 00:51:38.840] ¿Tú crees que solamente por solicitar a ellos
+[00:51:38.840 - 00:51:40.880] Me dan un código y la solución del problema?
+[00:51:41.080 - 00:51:43.200] ¿O tienen que ellos cambiar algo ahí?
+[00:51:45.120 - 00:51:45.920] Según si
+[00:51:45.920 - 00:51:47.440] O sea, obviamente, claro
+[00:51:47.440 - 00:51:50.400] Las lactos que tienen las empresas
+[00:51:50.400 - 00:51:52.120] Con las impresoras están enlazadas
+[00:51:52.120 - 00:51:53.100] Casi todas
+[00:51:53.100 - 00:51:54.920] Obviamente con una red
+[00:51:54.920 - 00:51:57.780] Y lo que es decir, le manda un código
+[00:51:57.780 - 00:52:00.240] Le brinda un código a la impresora
+[00:52:00.240 - 00:52:01.500] Tiene que tener como que
+[00:52:01.500 - 00:52:04.080] Esa digitalización para que pueda tener
+[00:52:04.080 - 00:52:05.680] El acceso
+[00:52:06.440 - 00:52:07.760] Pero según lo que yo sé,
+[00:52:08.440 - 00:52:10.580] sí pasa por otra persona
+[00:52:10.580 - 00:52:11.980] porque realmente ese es un proceso.
+[00:52:12.160 - 00:52:13.760] Porque la empresa se divide por cada
+[00:52:13.760 - 00:52:15.440] función de trabajo.
+[00:52:17.180 - 00:52:18.380] Entonces, sí creo que
+[00:52:18.380 - 00:52:20.140] sí se dividiría. O sea, se divide.
+[00:52:20.620 - 00:52:21.780] Se dividen los procesos ahí.
+[00:52:22.880 - 00:52:24.400] Sí, yo
+[00:52:24.400 - 00:52:35.320] doy soporte y hay casos as No solamente en la empresa en varios sitios pero ac en provincias limitados por ejemplo Ceros aqu ya estas empresas
+[00:52:35.320 - 00:52:37.040] ya lo han comprado, ya lo tienen entonces
+[00:52:37.040 - 00:52:39.020] el costo es muy elevado
+[00:52:39.020 - 00:52:40.720] para darle soporte pero
+[00:52:40.720 - 00:52:43.420] no les queda de otra o comprar un equipo
+[00:52:43.420 - 00:52:44.300] nuevo, por ejemplo
+[00:52:44.300 - 00:52:47.520] el Ministerio de Educación
+[00:52:47.520 - 00:52:49.420] aquí en la Libertad
+[00:52:49.420 - 00:52:51.560] ha dado a todas las instituciones
+[00:52:51.560 - 00:52:52.980] ha dado impresoras
+[00:52:52.980 - 00:52:58.200] láser no para que manejen pero ya están fallando y la mayoría están están ahí
+[00:52:58.200 - 00:53:03.660] estancada porque no tienen el soporte de la marca y dar soporte a la marca cuesta
+[00:53:03.660 - 00:53:08.040] pues estamos hablando de un servicio de mil soles por lo menos para que te den
+[00:53:08.040 - 00:53:13.440] solución exacto pero si me da cuenta que es un poco tedioso es cuando son áreas
+[00:53:13.440 - 00:53:17.740] especializadas donde hacen diseño en que me encargo en que me en que me abarco es
+[00:53:17.740 - 00:53:22.800] que en la área de marketing en el área de recursos humanos usan tonel con color
+[00:53:22.800 - 00:53:29.800] entonces creo que me imagino que la funcionalidad de la impresora tendrá más es como que más caro y
+[00:53:29.800 - 00:53:37.860] según lo que dice usted depende la impresora y sus funciones en un tema de cantidad de cuáles
+[00:53:37.860 - 00:53:52.300] empresas abarcar una empresa si ser mucho no tengo la cuenta pero si es una cantidad fuerte de dinero que abarca la empresa porque aparte de aparte que te brinda el servicio de que pueda ayudar repente a los que son de cada
+[00:53:52.300 - 00:53:59.320] para que esté bien funcionando todo también es un estudioso en tema de que si vas a marketing
+[00:53:59.320 - 00:54:04.380] tienes que ver ese tema de repente otra cosa que falla entonces si así se está bien dividido un
+[00:54:04.380 - 00:54:10.800] tema de que si se habla de dejar de estar servido y lo otro área especializada donde vean mucho más
+[00:54:10.800 - 00:54:19.320] funciones pero yo creo que el otro que viene que ser obviamente la última especializado yo creo que
+[00:54:19.320 - 00:54:25.800] es la misma marca porque ella es su propia marca y eso ve en un gramo se pedido porque ya el servicio
+[00:54:25.800 - 00:54:32.540] ya viene se entiende la empresa que se marca como funcionamiento y también fuera globalmente
+[00:54:32.540 - 00:54:34.260] globalmente también se habla de eso
+[00:54:34.260 - 00:54:35.780] claro
+[00:54:35.780 - 00:54:38.820] ese es el detalle como te repito que hay en casos
+[00:54:38.820 - 00:54:40.400] por ejemplo a instituciones
+[00:54:40.400 - 00:54:42.820] a dos impresoras
+[00:54:42.820 - 00:54:44.060] láser de esta marca
+[00:54:44.060 - 00:54:46.460] pero ya
+[00:54:46.460 - 00:54:48.640] en todos los sitios están estancadas
+[00:54:48.640 - 00:54:50.880] el contrato ha sido
+[00:54:50.880 - 00:54:52.240] la venta de la impresora
+[00:54:52.240 - 00:54:54.600] es el misterio de educación
+[00:54:54.600 - 00:54:56.260] ellos han repartido
+[00:54:56.260 - 00:54:58.500] a las diferentes instituciones
+[00:54:58.500 - 00:55:00.000] pero ya
+[00:55:00.000 - 00:55:03.800] Casi toda la mayoría de instituciones lo tienen ya dado de baja los equipos.
+[00:55:03.900 - 00:55:08.020] ¿Por qué? Por fallos ya que los costos son muy elevados, pues.
+[00:55:08.200 - 00:55:12.900] Entonces ya no tienen la suficiente solidez para pagar, ¿no?
+[00:55:12.900 - 00:55:17.380] O de repente invertir, por ejemplo, que te cueste mil soles una reparación de una impresora.
+[00:55:18.720 - 00:55:21.900] Lógicamente que esta impresora también el costo también es muy elevado, ¿no?
+[00:55:22.680 - 00:55:25.360] Pero igual, no, ya no tienen el soporte.
+[00:55:25.360 - 00:55:28.080] lo que yo he hecho por ahí es algunas
+[00:55:28.080 - 00:55:30.260] cositas pero ya algunos
+[00:55:30.260 - 00:55:31.860] ya también incluso ya fallan ya
+[00:55:31.860 - 00:55:34.260] equipos ya que netamente
+[00:55:34.260 - 00:55:35.940] se tiene que ver directamente con la marca
+[00:55:35.940 - 00:55:37.080] y ahí está el detalle
+[00:55:37.080 - 00:55:40.340] así es
+[00:55:40.340 - 00:55:41.960] también igual ocurre también cuando
+[00:55:41.960 - 00:55:43.800] ustedes por ejemplo no sé si alguien ha comprado
+[00:55:43.800 - 00:55:45.080] una laptop
+[00:55:45.080 - 00:55:47.700] en algún
+[00:55:47.700 - 00:55:49.640] en algún mall
+[00:55:49.640 - 00:55:51.440] saga replay
+[00:55:51.440 - 00:55:54.040] no sé si les ha
+[00:55:54.040 - 00:55:58.180] pasado también ese detalle que cuando tú compras ahí en el mismo centro comercial,
+[00:55:59.200 - 00:56:04.840] pero el que te da la garantía, que te da el soporte, no es el centro comercial, es la marca.
+[00:56:09.100 - 00:56:34.600] La asistencia que te hacen la marca y vuelta a la marca por ejemplo HP esas marcas hacen convenios hacen trabajo con empresas como por ejemplo las empresas de TI que dan soporte de manera virtual son los helders virtual los que trabajan mediante alguna herramienta de asistencia remota o acceso remoto
+[00:56:34.600 - 00:56:42.840] ¿Con qué software van a utilizar para dar asistencia remota?
+[00:56:44.140 - 00:56:46.740] ¿Tim Weaver o Anidex? ¿Qué dicen? ¿Cuál es mejor?
+[00:56:47.560 - 00:56:50.880] Tim Weaver, porque creo que hasta ahorita no falla
+[00:56:50.880 - 00:56:52.720] Eso yo he estado utilizando en su tiempo
+[00:56:52.720 - 00:56:55.940] Porque algunos me decían que no estaba bien
+[00:56:55.940 - 00:56:57.820] Y entraba con Tim Weaver con su código
+[00:56:57.820 - 00:56:59.340] Y entraba su lacto
+[00:56:59.340 - 00:57:00.960] Y no he tenido fallas con eso
+[00:57:00.960 - 00:57:03.120] Y la empresa también, otras empresas no tienen fallas
+[00:57:03.120 - 00:57:04.000] Tiene buena reseña
+[00:57:04.000 - 00:57:06.440] Teamweaver
+[00:57:06.440 - 00:57:08.420] Teamweaver yo también
+[00:57:08.420 - 00:57:09.840] La última vez lo quise usar
+[00:57:09.840 - 00:57:11.860] Pero es más complejo ahorita
+[00:57:11.860 - 00:57:13.880] Ya te pide varias cositas para que puedas entrar
+[00:57:13.880 - 00:57:15.200] Ya no es como antes
+[00:57:15.200 - 00:57:19.080] Anidex es un poquito más
+[00:57:19.080 - 00:57:20.240] Da el soporte un poco mejor
+[00:57:20.240 - 00:57:21.320] A mi parecer
+[00:57:21.320 - 00:57:23.700] Teamweaver
+[00:57:23.700 - 00:57:36.140] Es que ya no es el mismo Teamweaver de antes Ha cambiado No s si actualmente ay yo no yo no sab eso pero me imagino que debe ser as si dice esto porque en su momento
+[00:57:36.140 - 00:57:38.720] con licencia me dice también
+[00:57:38.720 - 00:57:39.420] tal vez lo has usado
+[00:57:39.420 - 00:57:42.700] claro, es con licencia porque la empresa
+[00:57:42.700 - 00:57:43.640] sí maneja con licencia
+[00:57:43.640 - 00:57:46.080] ahí sí, tienes razón
+[00:57:46.080 - 00:57:48.700] ahí sí tienes razón, si es con licencia
+[00:57:48.700 - 00:57:50.040] sí pues, estamos hablando
+[00:57:50.040 - 00:57:50.980] digamos
+[00:57:50.980 - 00:57:54.560] sin licencia todavía como modo prueba
+[00:57:54.560 - 00:57:56.940] con licencia si, quien es TeamWeaver es bueno
+[00:57:56.940 - 00:58:00.220] muy bien
+[00:58:00.220 - 00:58:02.740] alguien ha usado otro software
+[00:58:02.740 - 00:58:04.740] para soporte remoto
+[00:58:04.740 - 00:58:05.500] acceso remoto
+[00:58:05.500 - 00:58:07.640] les voy a poner en el chat
+[00:58:07.640 - 00:58:10.620] un aplicativo y me dicen a ver si
+[00:58:10.620 - 00:58:12.360] si lo han usado
+[00:58:12.360 - 00:58:14.560] o que les parece a ver
+[00:58:14.560 - 00:58:18.620] les pide mal
+[00:58:18.620 - 00:58:20.560] les pide mal
+[00:58:24.560 - 00:58:28.320] Ese aplicativo
+[00:58:28.320 - 00:58:35.800] ¿Alguien ha usado ese aplicativo para hacer
+[00:58:35.800 - 00:58:37.060] A existencia remota?
+[00:58:40.000 - 00:59:02.400] Ese aplicativo me lo han dado, hay gente que trabaja en soporte
+[00:59:02.400 - 00:59:09.300] y dicen que es mucho mejor que Tim Weaver y Anidex.
+[00:59:10.000 - 00:59:12.880] a no ser que utilices licencia en TeamWeaver
+[00:59:12.880 - 00:59:14.480] bueno ahí sí es otra cosa ¿no? pero
+[00:59:14.480 - 00:59:16.740] este de acá es software libre
+[00:59:16.740 - 00:59:22.960] sería cuestión de que prueben ¿no?
+[00:59:23.100 - 00:59:25.060] los que hacen soporte
+[00:59:25.060 - 00:59:25.580] remoto
+[00:59:25.580 - 00:59:31.140] después las empresas
+[00:59:31.140 - 00:59:31.520] que
+[00:59:31.520 - 00:59:34.580] las empresas que trabajan en el rubro
+[00:59:34.580 - 00:59:36.560] tienen licencia, algunos tienen unos
+[00:59:36.560 - 00:59:38.840] software que netamente de la empresa
+[00:59:38.840 - 00:59:40.900] también, de la organización que hace soporte.
+[00:59:42.520 - 00:59:43.940] Otros optan por hacer
+[00:59:43.940 - 00:59:46.420] el tema del outsourcing en lo que es
+[00:59:46.420 - 00:59:48.740] el tema del arrendamiento,
+[00:59:48.880 - 00:59:51.160] ya sea de impresoras,
+[00:59:51.560 - 00:59:53.080] de hardware,
+[00:59:53.340 - 00:59:54.880] de software, de la infraestructura.
+[00:59:55.680 - 00:59:57.100] Así ya la organización
+[00:59:57.100 - 00:59:58.780] se olvida de la
+[01:00:00.000 - 01:00:05.480] Se olvida de la parte, ¿no? De la parte de soporte y eso.
+[01:00:14.740 - 01:00:24.820] ¿Qué creen ustedes? ¿Mejor es arrendamiento? ¿Mejor en eso para que la empresa se dedique netamente a su core business?
+[01:00:24.820 - 01:00:30.620] ¿Qué dicen? A ver
+[01:00:54.820 - 01:01:30.200] Hay que para evaluar el tema de arrendamiento o el tema del propio servicio hay que evaluar tambi el tema del tipo de organizaci tambi si es rentable El arrendamiento no es caro perd es caro no es barato
+[01:01:30.200 - 01:01:32.660] que te soluciona problemas
+[01:01:32.660 - 01:01:35.160] tecnológicos, sí, pues
+[01:01:35.160 - 01:01:37.100] porque ellos tienen los SLA
+[01:01:37.100 - 01:01:37.980] altos
+[01:01:37.980 - 01:01:41.000] donde las soluciones tienen que darse casi
+[01:01:41.000 - 01:01:41.780] inmediatamente
+[01:01:41.780 - 01:01:44.960] ellos se encargan de los
+[01:01:44.960 - 01:01:46.100] incidentes también
+[01:01:46.100 - 01:01:48.120] a nivel de soporte
+[01:01:48.120 - 01:01:51.120] hay empresas también que se dedican netamente
+[01:01:51.120 - 01:01:52.920] al soporte también, ya eso también es
+[01:01:52.920 - 01:01:55.080] o sea, si no quieres tener tu mesa
+[01:01:55.080 - 01:01:57.120] de servicios dentro de tu organización
+[01:01:57.120 - 01:01:59.480] tú puedes contratar
+[01:01:59.480 - 01:02:00.980] una mesa de servicios.
+[01:02:03.480 - 01:02:06.420] Pero también supongo que debe haber
+[01:02:06.420 - 01:02:09.220] puntos o momentos de que están
+[01:02:09.220 - 01:02:13.680] bastante ocupados, bastante...
+[01:02:13.680 - 01:02:15.220] Entonces arriesgas a eso también.
+[01:02:16.600 - 01:02:18.780] Y el tener tu propia mesa de servicio
+[01:02:18.780 - 01:02:22.660] también es un costo al que tienes que asumir.
+[01:02:29.480 - 01:02:35.500] mire que queda aqu presente que ETIL 5 reconoce solamente como pr
+[01:02:35.500 - 01:02:37.440] al service deck, estamos hablando de
+[01:02:37.440 - 01:02:39.600] Heldeps, otras áreas pero
+[01:02:39.600 - 01:02:41.700] no lo reconoce como tal
+[01:02:41.700 - 01:02:43.700] solamente a la práctica es el service deck
+[01:02:43.700 - 01:02:46.200] dentro de él ya hay otras modalidades
+[01:02:46.200 - 01:02:47.820] otras calificaciones
+[01:02:47.820 - 01:02:48.800] operativas ya
+[01:02:48.800 - 01:02:57.060] y entonces aquí habla de seis tipos
+[01:02:57.060 - 01:02:58.740] oficiales exclusivos de
+[01:02:58.740 - 01:03:06.720] por ejemplo principales tipos de
+[01:03:06.720 - 01:03:08.900] service deck tenemos la mesa de servicios
+[01:03:08.900 - 01:03:10.000] locales
+[01:03:10.000 - 01:03:13.340] mesas de servicios centralizadas
+[01:03:13.340 - 01:03:17.120] mesas de servicio virtual
+[01:03:17.120 - 01:03:20.360] mesa de servicio follow the zoom
+[01:03:20.360 - 01:03:23.000] mesa de servicio automatizada
+[01:03:23.000 - 01:03:25.160] mesa de servicio híbridas
+[01:03:33.260 - 01:03:33.940] en
+[01:03:33.940 - 01:03:36.080] cuando hablamos de mesas de servicio
+[01:03:36.080 - 01:03:37.600] locales
+[01:03:37.600 - 01:03:50.180] es cuando se encuentra f cerca de los usuarios facilita la atenci presencial especialmente cuando es necesario intervenir directamente sobre
+[01:03:50.180 - 01:03:53.180] los equipos tecnológicos. Si bien el
+[01:03:53.180 - 01:03:55.680] tema de la asistencia remota, soluciones
+[01:03:55.680 - 01:03:58.900] remotas que pueden dar, es limitado
+[01:03:58.900 - 01:04:00.520] cuando ya es problema de hardware, ¿no?
+[01:04:00.740 - 01:04:04.200] Problema de hardware ya es, tiene que ser
+[01:04:04.200 - 01:04:06.300] a nivel presencial.
+[01:04:06.300 - 01:04:11.200] entonces ¿qué ejemplo tenemos de las mesas
+[01:04:11.200 - 01:04:13.320] de servicios locales? tenemos a los técnicos
+[01:04:13.320 - 01:04:14.040] de soporte
+[01:04:14.040 - 01:04:17.520] que atienden los computadores, los laboratorios
+[01:04:17.520 - 01:04:18.680] de Cibertech por ejemplo
+[01:04:18.680 - 01:04:20.920] los que tienen clases presenciales
+[01:04:20.920 - 01:04:23.240] en cada
+[01:04:23.240 - 01:04:24.280] en cada
+[01:04:24.280 - 01:04:26.300] sede de Cibertech
+[01:04:26.300 - 01:04:27.860] hay laboratorios
+[01:04:27.860 - 01:04:29.840] cada laboratorio tiene
+[01:04:29.840 - 01:04:32.620] un service deck
+[01:04:32.620 - 01:04:35.060] y health devs
+[01:04:36.300 - 01:04:37.660] local
+[01:04:37.660 - 01:04:42.840] aquí también
+[01:04:42.840 - 01:04:44.600] cuando son universidades
+[01:04:44.600 - 01:04:45.540] son empresas también
+[01:04:45.540 - 01:04:46.660] acá entre taller bastante
+[01:04:46.660 - 01:04:47.940] el arrendamiento
+[01:04:47.940 - 01:04:48.420] que les digo
+[01:04:48.420 - 01:04:50.800] hacen el arrendamiento
+[01:04:50.800 - 01:04:51.480] de equipos
+[01:04:51.480 - 01:04:52.460] viene incluido
+[01:04:52.460 - 01:04:54.560] la mesa de servicio
+[01:04:54.560 - 01:04:56.980] por la cantidad
+[01:04:56.980 - 01:04:58.220] de equipos que manejan
+[01:04:58.220 - 01:04:58.580] pues
+[01:05:00.000 - 01:05:17.260] Las mesas de servicios centralizadas
+[01:05:17.260 - 01:05:22.860] concentran la atención de diferentes áreas o sedes
+[01:05:22.860 - 01:05:25.840] desde una ubicación central
+[01:05:25.840 - 01:05:28.880] utilizando canales de comunicación
+[01:05:28.880 - 01:05:31.900] y plataformas de gestión de tickets.
+[01:05:34.340 - 01:05:38.640] Un ejemplo de esto es un único equipo
+[01:05:38.640 - 01:05:42.840] que atiende incidentes de varias sedes educativas.
+[01:05:43.600 - 01:05:48.200] Existen organizaciones como las universidades, instituciones,
+[01:05:49.460 - 01:05:51.700] institutos, sedes educativas,
+[01:05:51.700 - 01:05:55.640] que manejan varias sedes.
+[01:05:55.640 - 01:06:00.180] y en todas las sedes tienen una infraestructura tecnológica
+[01:06:00.180 - 01:06:04.180] y para ello tienen una mesa de servicio centralizada.
+[01:06:05.600 - 01:06:20.480] Un equipo que atiende todos los incidentes que ocurren dentro de las sedes que haya Personalmente yo he visto por ejemplo una empresa de transportes
+[01:06:20.480 - 01:06:22.200] que tiene
+[01:06:22.200 - 01:06:23.500] la RUT, tiene los
+[01:06:23.500 - 01:06:25.620] sucursales o las sedes en
+[01:06:25.620 - 01:06:27.620] Tumbes, Piura, Chiclayo
+[01:06:27.620 - 01:06:30.100] Trujillo, después abarca
+[01:06:30.100 - 01:06:32.160] Chimbote, Huaraz, hasta Lima
+[01:06:32.160 - 01:06:34.180] de Lima, no sé, no estoy seguro
+[01:06:34.180 - 01:06:36.400] si pasa más allá de Lima
+[01:06:36.400 - 01:06:38.580] pero hasta Lima si llega
+[01:06:40.000 - 01:06:42.280] y Cajamarca
+[01:06:42.280 - 01:06:43.280] bueno Cajamarca por allá
+[01:06:43.280 - 01:06:46.640] su mesa de servicios
+[01:06:46.640 - 01:06:48.560] está localizada
+[01:06:48.560 - 01:06:49.600] en el punto central
+[01:06:49.600 - 01:06:51.840] han buscado una ubicación central
+[01:06:51.840 - 01:06:53.680] está acá en Trujillo
+[01:06:53.680 - 01:06:57.200] entonces
+[01:06:57.200 - 01:06:59.520] esta mesa de servicios es como la atención
+[01:06:59.520 - 01:07:00.860] es centralizada porque
+[01:07:00.860 - 01:07:04.140] ellos son los que de aquí se mueven para todas las áreas
+[01:07:04.140 - 01:07:06.200] ¿cómo es su forma de
+[01:07:06.200 - 01:07:06.800] trabajo?
+[01:07:08.700 - 01:07:09.560] por ejemplo
+[01:07:09.560 - 01:07:12.640] toda la infraestructura de la organización, de la empresa,
+[01:07:13.740 - 01:07:14.920] todo es una sola marca.
+[01:07:15.500 - 01:07:17.700] Una marca de equipos, una marca de impresoras,
+[01:07:17.800 - 01:07:18.900] una marca todo de lo mismo.
+[01:07:20.200 - 01:07:22.000] Para tener más capacidad de,
+[01:07:22.200 - 01:07:37.840] no de de asertividad y todo el tema de no de recuperaci todo Agotan agotan toda la parte remoto o sea es decir trabajan para dar la soluci remotamente
+[01:07:37.840 - 01:07:39.620] por medio
+[01:07:39.620 - 01:07:41.360] de reuniones también
+[01:07:41.360 - 01:07:42.440] videoconferencias
+[01:07:42.440 - 01:07:45.700] pero ya no poder
+[01:07:45.700 - 01:07:46.160] más
+[01:07:46.160 - 01:07:49.200] estos equipos
+[01:07:49.200 - 01:07:50.720] se mueven a nivel de
+[01:07:50.720 - 01:07:51.980] de sedes
+[01:07:51.980 - 01:07:55.700] entonces buscan
+[01:07:55.700 - 01:07:58.120] un sitio central
+[01:07:58.120 - 01:07:59.700] para que puedan desplazarse
+[01:07:59.700 - 01:08:00.420] puedan moverse
+[01:08:00.420 - 01:08:04.560] la empresa
+[01:08:04.560 - 01:08:06.660] la empresa que
+[01:08:06.660 - 01:08:12.160] la empresa ha creído conveniente
+[01:08:12.160 - 01:08:13.280] de esa manera trabajar
+[01:08:13.280 - 01:08:16.120] seguramente les dan resultados
+[01:08:16.120 - 01:08:23.240] hasta el momento trabajar así
+[01:08:23.240 - 01:08:55.000] entonces tenemos mesas de servicios centralizadas locales mesas de servicios virtuales
+[01:08:55.000 - 01:09:13.340] sus integrantes trabajan desde diferentes ubicaciones, pero operan de forma coordinada mediante herramientas digitales y procedimientos comunes.
+[01:09:14.420 - 01:09:20.380] Ejemplos especialistas de soporte que atienden remotamente de distintas ciudades.
+[01:09:25.000 - 01:09:35.080] por ejemplo
+[01:09:35.080 - 01:09:36.840] las empresas
+[01:09:36.840 - 01:09:38.740] también buscan
+[01:09:38.740 - 01:09:40.920] ¿no? lo que es el soporte
+[01:09:40.920 - 01:09:42.860] remoto ¿no? de otras empresas ¿no?
+[01:09:42.880 - 01:09:44.180] por ejemplo cambia
+[01:09:44.180 - 01:09:46.840] hay varias empresas
+[01:09:46.840 - 01:09:48.780] que otorgan el servicio remoto
+[01:09:48.780 - 01:09:50.500] ¿no? por ejemplo la atención al
+[01:09:50.500 - 01:09:52.860] al público ¿no?
+[01:09:52.860 - 01:09:54.760] por ejemplo el tema de las
+[01:09:54.760 - 01:09:55.880] licencias de software.
+[01:09:57.620 - 01:10:00.000] Ustedes saben que el usuario final
+[01:10:00.000 - 01:10:09.000] no puede activar a veces una licencia de Windows, Office, de antivirus, de programas.
+[01:10:11.420 - 01:10:15.980] No puede usar también algunos software, también no pueden usarlo.
+[01:10:16.100 - 01:10:20.000] Entonces, estas empresas que dan servicios tecnológicos virtuales,
+[01:10:21.840 - 01:10:27.000] se buscan trabajadores remotos para atenciones.
+[01:10:30.000 - 01:10:43.520] Mesa de servicio
+[01:10:43.520 - 01:10:46.440] distribuye la atención
+[01:10:46.440 - 01:10:48.120] entre equipos situados
+[01:10:48.120 - 01:10:49.720] en diferentes zonas horarias
+[01:10:49.720 - 01:10:52.560] transfiriendo el trabajo
+[01:10:52.560 - 01:10:54.400] conforme termina la jornada
+[01:10:54.400 - 01:10:55.560] de cada equipo
+[01:10:55.560 - 01:10:58.520] estos son a nivel mucho más grande
+[01:10:58.520 - 01:10:58.740] ¿no?
+[01:10:59.680 - 01:11:02.980] Por ejemplo, un incidente atendido inicialmente en Perú
+[01:11:02.980 - 01:11:07.320] continúa siendo gestionado por un equipo de otro continente.
+[01:11:17.820 - 01:11:20.220] Mesas de servicio automatizadas MESAS DE SERVICIO AUTOMATIZADAS
+[01:11:20.220 - 01:11:20.240] MESAS DE SERVICIO AUTOMATIZADAS
+[01:11:20.240 - 01:11:24.320] Cuando hablamos de mesas de servicio automatizadas,
+[01:11:24.520 - 01:11:26.700] incorpora portales de autoservicio,
+[01:11:27.620 - 01:11:29.700] asistentes virtuales y automatización
+[01:11:29.700 - 01:11:32.180] para resolver solicitudes frecuentes
+[01:11:32.180 - 01:11:34.440] o facilitar su atención.
+[01:11:35.220 - 01:11:39.360] Ejemplo de ello, un portal que te permite solicitar
+[01:11:39.360 - 01:11:41.820] el restablecimiento de contraseñas
+[01:11:41.820 - 01:11:43.460] mediante un proceso autorizado
+[01:11:43.460 - 01:11:45.680] miren, antes de pasar aquí
+[01:11:45.680 - 01:11:46.940] aquí quiero
+[01:11:46.940 - 01:11:49.440] ¿dónde estaba? acá estaba
+[01:11:49.440 - 01:11:50.680] ¿dónde estaba? acá
+[01:11:50.680 - 01:11:53.420] cuando hablamos de este
+[01:11:53.420 - 01:11:54.160] se me fue
+[01:11:54.160 - 01:11:57.000] ustedes saben que en Perú
+[01:11:57.000 - 01:11:59.280] hay mesas de servicio
+[01:11:59.280 - 01:12:00.160] de Perú
+[01:12:00.160 - 01:12:02.200] que trabajan fuera
+[01:12:02.200 - 01:12:03.820] para España
+[01:12:03.820 - 01:12:07.380] alguien ha tenido esa experiencia
+[01:12:07.380 - 01:12:07.620] ¿sí?
+[01:12:25.000 - 01:12:47.260] Hay varias empresas que desde Perú se trabaja para, no solamente para España, para Brasil, para México.
+[01:12:55.000 - 01:13:03.360] Ntdata, claro, también
+[01:13:03.360 - 01:13:04.140] otra
+[01:13:04.140 - 01:13:06.720] aunque Ntdata ya compró
+[01:13:06.720 - 01:13:08.380] a otras empresas, ¿no?
+[01:13:25.000 - 01:13:51.220] otra empresa No s a ver los que trabajan los que son de Lima en Lima hay otra empresa que que est pagando mucho mejor que en entidad
+[01:13:51.220 - 01:13:52.640] y hay más oportunidades de trabajo
+[01:13:52.640 - 01:13:54.280] no recuerdo el nombre
+[01:13:54.280 - 01:13:56.640] pero hay una empresa que pareciera
+[01:13:56.640 - 01:13:58.180] lo que hace en entidad también
+[01:13:58.180 - 01:13:59.480] lo mismo
+[01:13:59.480 - 01:14:05.420] no, no me acuerdo el nombre
+[01:14:05.420 - 01:14:07.700] pero por eso, a ver, los que son de Lima
+[01:14:07.700 - 01:14:12.540] pero sí
+[01:14:12.540 - 01:14:14.840] desde Perú se trabajan
+[01:14:14.840 - 01:14:15.100] para
+[01:14:15.100 - 01:14:18.120] para otro país
+[01:14:18.120 - 01:14:20.960] lógicamente
+[01:14:20.960 - 01:14:22.660] tienes que adecuarte a los horarios
+[01:14:22.660 - 01:14:23.080] pues no
+[01:14:23.080 - 01:14:28.560] cuando aquí estamos de madrugada
+[01:14:28.560 - 01:14:30.300] creo que en España está de día
+[01:14:30.300 - 01:14:30.660] ¿no?
+[01:14:37.700 - 01:14:59.700] Entonces...
+[01:15:00.000 - 01:15:03.440] más o menos aquí en el taller este tipo de mesas de servicio.
+[01:15:12.200 - 01:15:16.300] Ya, sí, aquí, bueno, creo que por la mano de obra, creo también,
+[01:15:16.300 - 01:15:21.240] acá en Perú, acá es más económico, pero, y dan las soluciones.
+[01:15:30.000 - 01:15:47.220] Ya, este sería este tipo de mesas de servicio.
+[01:15:53.520 - 01:15:59.840] Aquí, sí, ¿no? Las mesas de servicio automatizadas, ¿no? Por ejemplo, para restablecer contraseñas mediante un proceso autorizado.
+[01:16:00.000 - 01:16:02.280] hay aplicaciones
+[01:16:02.280 - 01:16:03.180] hay este
+[01:16:03.180 - 01:16:06.680] webs, hay sitios donde te permiten
+[01:16:06.680 - 01:16:08.400] por ejemplo, ¿no? el tema de las
+[01:16:08.400 - 01:16:09.880] contraseñas, restablecer
+[01:16:09.880 - 01:16:18.900] y no precisamente est actuando con alguien de una empresa simplemente es un aplicativo lo que te hace Actualizar contrase
+[01:16:28.640 - 01:16:31.400] Serían las mesas de servicio automatizadas.
+[01:16:32.520 - 01:16:34.780] Mesas de servicio híbridas también hay.
+[01:16:35.780 - 01:16:38.320] Combina atención presencial y remota.
+[01:16:38.320 - 01:16:44.320] pueden integrar equipos centralizados, virtuales y herramientas automatizadas.
+[01:16:45.020 - 01:16:48.820] Ejemplo de ello son soporte presencial para laboratorios
+[01:16:48.820 - 01:16:53.280] y atención remota para plataformas académicas.
+[01:16:58.620 - 01:17:03.260] ¿Alguien sabe cómo el software que utilizan las empresas, Pablo?
+[01:17:03.940 - 01:17:06.080] ¿Quién ha trabajado remotamente para una empresa?
+[01:17:06.080 - 01:17:08.840] el software que utiliza la empresa
+[01:17:08.840 - 01:17:12.920] para determinar que el trabajador
+[01:17:12.920 - 01:17:14.820] está ahí activo en la máquina
+[01:17:14.820 - 01:17:30.140] porque si tu si el trabajador no est activo en una m despu de 10 minutos te empiezan a llamar
+[01:17:39.940 - 01:17:44.220] Ese es un software que le ponen al equipo para...
+[01:17:44.220 - 01:17:50.180] Porque también cuando al trabajador le dan una laptop que use, que lo lleva a su casa y lo use en su casa, le ponen hasta el internet.
+[01:17:50.180 - 01:17:51.540] pero
+[01:17:51.540 - 01:17:54.460] cuando está inactivo
+[01:17:54.460 - 01:17:56.320] automáticamente empiezan las llamadas
+[01:18:05.020 - 01:18:06.880] nadie tenía esa modalidad de trabajo
+[01:18:06.880 - 01:18:07.120] nadie tenía esa modalidad de trabajo
+[01:18:20.180 - 01:18:50.160] no no te dan equipo no puedes usar tu equipo tuyo N es una de las
+[01:18:50.160 - 01:18:51.340] empresas, por ejemplo, de ese tipo
+[01:18:51.340 - 01:18:54.040] tú trabajas de manera remota
+[01:18:54.040 - 01:18:56.000] pero ellos te dan el equipo, no, tú no puedes
+[01:18:56.000 - 01:18:57.860] usar otro equipo
+[01:18:57.860 - 01:18:58.980] que no sea de
+[01:18:58.980 - 01:19:00.520] ese tipo
+[01:19:10.000 - 01:19:19.000] Ah, por Teams, no, pero en este caso es directamente sin Teams, no tienen la...
+[01:19:21.520 - 01:19:24.000] Así se llama el aplicativo...
+[01:19:25.640 - 01:19:28.420] Iván Biches, ¿tú has tenido experiencia de trabajar en estas empresas?
+[01:19:40.000 - 01:19:45.180] ¿Y qué tal la experiencia positiva o negativa para ti en este tipo de trabajos?
+[01:20:00.000 - 01:20:03.680] ¿qué conocimiento se requiere?
+[01:20:03.800 - 01:20:05.320] no, simplemente lo que pasa
+[01:20:05.320 - 01:20:07.240] que las empresas ya dejaron
+[01:20:07.240 - 01:20:09.220] de tener el tema
+[01:20:09.220 - 01:20:11.080] de que sus trabajadores estén
+[01:20:11.080 - 01:20:12.540] directamente en la empresa
+[01:20:12.540 - 01:20:13.780] se
+[01:20:13.780 - 01:20:16.960] gastan recursos
+[01:20:16.960 - 01:20:18.760] gastan ubicación
+[01:20:18.760 - 01:20:20.680] ahora son pequeños nomás
+[01:20:20.680 - 01:20:21.800] y
+[01:20:21.800 - 01:20:25.180] la mayor parte de trabajadores
+[01:20:25.180 - 01:20:26.600] está en su
+[01:20:26.600 - 01:20:28.660] localidad, en su sitio
+[01:20:30.000 - 01:20:34.320] Claro, no les conviene alquilar oficinas ni nada de esos temas, claro, así es.
+[01:20:34.860 - 01:20:37.040] Ojo, pero el hardware sí, porque el equipo es de ellos.
+[01:20:47.420 - 01:20:49.440] Claro, así es, claro, así es.
+[01:20:49.440 - 01:20:54.360] si he visto
+[01:20:54.360 - 01:20:56.400] el tema de
+[01:20:56.400 - 01:21:00.280] que hay gente que trabaja así
+[01:21:00.280 - 01:21:05.420] claro, no les conviene
+[01:21:05.420 - 01:21:07.620] si es correcto el tema de
+[01:21:07.620 - 01:21:22.500] por ejemplo Netflix es una un grande dicen que no tiene oficina la empresa no es muy grande La mayor casi el 90 de sus trabajadores es remoto
+[01:21:34.260 - 01:21:38.620] La modalidad de los trabajos ha cambiado bastante.
+[01:21:40.000 - 01:21:46.060] Hay modalidades que no manejan el horario, ¿no? Ellos quieren los resultados.
+[01:21:47.340 - 01:21:50.200] Ah, la empresa, no sé si su compañero les quiere dar la empresa.
+[01:21:51.340 - 01:21:54.600] O sea, reserva también, ¿no? Ya es decisión de él.
+[01:21:55.700 - 01:22:01.360] Yo solamente conozco la entidad que hace ese tipo de trabajos, pero no recuerdo.
+[01:22:01.360 - 01:22:06.360] No, miren, más bien si me acuerdo de esa empresa que les digo que también parecido a...
+[01:22:06.360 - 01:22:10.880] le lo voy a buscar
+[01:22:10.880 - 01:22:11.920] me da el nombre
+[01:22:25.000 - 01:22:52.200] Bien, seguimos.
+[01:22:52.200 - 01:22:57.140] Entonces, hay el tipo de mesa de servicio híbrido.
+[01:22:59.620 - 01:23:07.740] Mayormente la parte de hardware es presencial, lo que es para laboratorio, lo que es los sistemas, caída de sistemas, caída de acceso.
+[01:23:07.940 - 01:23:09.840] Entonces ya es por lo que hay que hacer remotamente.
+[01:23:11.420 - 01:23:13.240] Plataformas académicas, por ejemplo.
+[01:23:17.360 - 01:23:20.060] ¿Cuál es la mejor mesa de servicio según ETIL?
+[01:23:20.060 - 01:23:26.380] y TIL no establece un único modelo organizativo que sea superior en todo.
+[01:23:27.640 - 01:23:31.020] En todos los casos, la elección debe considerar los requisitos de los usuarios,
+[01:23:31.140 - 01:23:34.020] la complejidad de los servicios, la cobertura necesaria,
+[01:23:34.920 - 01:23:38.660] los costos, los riesgos y los resultados esperados.
+[01:23:38.660 - 01:23:52.260] va a depender bastante del tipo de complejidad
+[01:23:52.260 - 01:23:54.280] del caso para determinar
+[01:23:54.280 - 01:23:55.160] cuál es la mejor
+[01:23:55.160 - 01:23:59.320] mesa
+[01:23:59.320 - 01:23:59.520] ¿no?
+[01:24:10.000 - 01:24:31.880] Nos damos un break jóvenes, un break de 20 minutos, volvemos, volvemos también para explicar el caso del examen, ¿ya? El examen es algo, son un grupo de preguntas simples, la idea es que tenemos que tomar examen, esa es la idea, porque si no, no hubiera examen, pero tenemos que tomar, nos obligan a tomar examen.
+[01:24:31.880 - 01:24:35.780] a ver tu compañero está poniendo acá
+[01:24:35.780 - 01:24:36.000] a ver
+[01:24:36.000 - 01:24:39.460] volvemos ya
+[01:24:39.460 - 01:24:40.580] 20 minutos volvemos
+[01:25:00.000 - 01:25:01.000] Gracias.
+[01:25:30.000 - 01:25:31.000] Gracias.
+[01:26:00.000 - 01:26:01.000] Gracias.
+[01:26:10.000 - 01:26:11.000] Gracias.
+[01:26:40.000 - 01:26:41.000] Gracias.
+[01:27:10.000 - 01:27:11.000] Gracias.
+[01:27:25.000 - 01:27:26.000] Gracias.
+[01:27:55.000 - 01:27:56.000] Gracias.
+[01:28:25.000 - 01:28:26.000] Gracias.
+[01:28:40.000 - 01:28:41.000] Gracias.
+[01:29:10.000 - 01:29:11.000] Gracias.
+[01:29:40.000 - 01:29:41.000] Gracias.
+[01:30:00.000 - 01:30:01.000] Gracias.
+[01:30:30.000 - 01:30:31.000] Gracias.
+[01:31:00.000 - 01:31:01.000] Gracias.
+[01:31:10.000 - 01:31:11.000] Gracias.
+[01:31:40.000 - 01:31:41.000] Gracias.
+[01:32:10.000 - 01:32:11.000] Gracias.
+[01:32:25.000 - 01:32:26.000] Gracias.
+[01:32:55.000 - 01:32:56.000] Gracias.
+[01:33:25.000 - 01:33:26.000] Gracias.
+[01:33:40.000 - 01:33:41.000] Gracias.
+[01:34:10.000 - 01:34:11.000] Gracias.
+[01:34:40.000 - 01:34:41.000] Gracias.
+[01:35:00.000 - 01:35:01.000] Gracias.
+[01:35:30.000 - 01:35:31.000] Gracias.
+[01:36:00.000 - 01:36:01.000] Gracias.
+[01:36:10.000 - 01:36:11.000] Gracias.
+[01:36:40.000 - 01:36:41.000] Gracias.
+[01:37:10.000 - 01:37:11.000] Gracias.
+[01:37:25.000 - 01:37:26.000] Gracias.
+[01:37:55.000 - 01:37:56.000] Gracias.
+[01:38:25.000 - 01:38:26.000] Gracias.
+[01:38:40.000 - 01:38:41.000] Gracias.
+[01:39:10.000 - 01:39:11.000] Gracias.
+[01:39:40.000 - 01:39:41.000] Gracias.
+[01:40:00.000 - 01:40:01.000] Gracias.
+[01:40:30.000 - 01:40:31.000] Gracias.
+[01:41:00.000 - 01:41:01.000] Gracias.
+[01:41:10.000 - 01:41:11.000] Gracias.
+[01:41:40.000 - 01:41:41.000] Gracias.
+[01:42:10.000 - 01:42:11.000] Gracias.
+[01:42:25.000 - 01:42:26.000] Gracias.
+[01:42:55.000 - 01:42:56.000] Gracias.
+[01:43:25.000 - 01:43:26.000] Gracias.
+[01:43:40.000 - 01:43:41.000] Gracias.
+[01:44:10.000 - 01:44:11.000] Gracias.
+[01:44:40.000 - 01:44:41.000] Gracias.
+[01:45:00.000 - 01:45:08.920] Listo, volvemos.
+[01:45:08.920 - 01:45:23.280] volvemos
+[01:45:23.280 - 01:45:25.400] a ver, seguimos entonces aquí
+[01:45:25.400 - 01:45:27.680] dice, ¿cuál es la mejor mesa de servicio
+[01:45:27.680 - 01:45:28.640] de la que hemos visto?
+[01:45:29.580 - 01:45:31.520] y tiene establece único modelo
+[01:45:31.520 - 01:45:33.660] organizativo, va a depender bastante
+[01:45:33.660 - 01:45:35.660] de los requisitos de los
+[01:45:35.660 - 01:45:36.360] usuarios
+[01:45:36.360 - 01:45:53.360] la complejidad de los servicios, la cobertura necesaria, muy importante también los costos, los costos, los riesgos y los resultados esperados, los resultados que se esperan, ¿no?
+[01:45:53.360 - 01:46:26.340] Por ejemplo una instituci educativa con laboratorios inform pod beneficiarse de una mesa h qu Atenci presencial para problemas de hardware y soporte remoto para plataformas digitales
+[01:46:30.600 - 01:46:36.280] También es importante comprender que estos modelos no son mutuamente excluyentes.
+[01:46:36.280 - 01:46:39.660] una mesa centralizada
+[01:46:39.660 - 01:46:40.900] puede ser virtual
+[01:46:40.900 - 01:46:43.960] incorporar automatización
+[01:46:43.960 - 01:46:45.300] y operar bajo el esquema
+[01:46:45.300 - 01:46:47.020] for the zoom
+[01:46:47.020 - 01:46:49.480] con ese esquema es cuando tú
+[01:46:49.480 - 01:46:50.620] trabajas desde un país
+[01:46:50.620 - 01:46:55.400] das asistencia a
+[01:46:55.400 - 01:46:57.780] otro país en otro continente
+[01:46:57.780 - 01:46:57.980] ¿no?
+[01:46:57.980 - 01:47:00.300] o en el mismo
+[01:47:00.300 - 01:47:02.120] en el mismo también ¿no? por ejemplo
+[01:47:02.120 - 01:47:03.360] hay gente
+[01:47:03.360 - 01:47:06.220] que da asistencia
+[01:47:06.220 - 01:47:07.840] remota en Brasil, ¿no?
+[01:47:07.960 - 01:47:09.760] Desde Perú hacia Brasil.
+[01:47:14.800 - 01:47:16.280] Y así también hay
+[01:47:16.280 - 01:47:18.360] México también, para México.
+[01:47:23.320 - 01:47:24.020] Solamente
+[01:47:24.020 - 01:47:36.520] hay que adecuarse a los horarios se ha trabajado en un call center
+[01:47:46.380 - 01:47:51.600] ¿Alguien que haya trabajado en los call centers vendiendo servicios o algo?
+[01:47:51.600 - 01:47:53.860] ¿qué tal la experiencia
+[01:47:53.860 - 01:47:55.660] en Call Center?
+[01:47:58.060 - 01:47:59.520] Yo trabajaba para
+[01:47:59.520 - 01:48:01.220] una empresa en Lima
+[01:48:01.220 - 01:48:03.860] prestaba servicios a España
+[01:48:03.860 - 01:48:05.080] servicios de luz
+[01:48:05.080 - 01:48:07.540] la empresa se llamaba Endesa
+[01:48:07.540 - 01:48:09.020] pero
+[01:48:09.020 - 01:48:11.180] los clientes son
+[01:48:11.180 - 01:48:13.800] por decirlo especial
+[01:48:13.800 - 01:48:16.360] ¿en qué hora
+[01:48:16.360 - 01:48:18.460] estabas ahí?
+[01:48:19.680 - 01:48:21.420] en las 4 de la tarde
+[01:48:21.880 - 01:48:22.980] Cuatro de la tarde hasta
+[01:48:22.980 - 01:48:27.440] once de la noche, por ahí.
+[01:48:27.900 - 01:48:29.880] ¿Y en España
+[01:48:29.880 - 01:48:30.460] qué hora era?
+[01:48:32.240 - 01:48:33.740] No manejaba yo
+[01:48:33.740 - 01:48:35.680] los horarios de España. Solamente me decían eso.
+[01:48:35.800 - 01:48:37.780] Tenían un sistema que era
+[01:48:37.780 - 01:48:39.600] aleatorio y me decían eso.
+[01:48:39.840 - 01:48:50.080] Puedes realizar llamadas y ofrecer los servicios T me comentas que era de Trujillo Me comentas que eres de Trujillo S y ya pues el sistema
+[01:48:50.080 - 01:48:52.280] te conectaba con una persona
+[01:48:52.280 - 01:48:54.280] y entraba la llamada.
+[01:48:54.700 - 01:48:56.360] Ese que tú me dices del sistema
+[01:48:56.360 - 01:48:58.560] en España es una
+[01:48:58.560 - 01:49:00.620] empresa eléctrica que era.
+[01:49:01.900 - 01:49:02.760] Sí, en TESA era.
+[01:49:03.300 - 01:49:04.440] Sí, sí, sí, sabes que
+[01:49:04.440 - 01:49:06.420] he escuchado, creo que yo
+[01:49:06.420 - 01:49:08.500] conozco un compañero que trabajaba en esa empresa
+[01:49:08.500 - 01:49:09.160] también, creo.
+[01:49:10.000 - 01:49:14.400] Sí, sí, sistema eléctrico, sí, de España, sí me acuerdo, sí.
+[01:49:16.020 - 01:49:18.840] Pero tú desde tu casa hacías el trabajo.
+[01:49:19.780 - 01:49:24.280] Sí, o sea, había la opción de trabajar esto remoto o presencial.
+[01:49:25.400 - 01:49:28.840] Porque también había en Pizarro, creo que era un local, ¿no?
+[01:49:28.900 - 01:49:33.860] Que hay para trabajos remotos también así de ese tipo de car center.
+[01:49:35.040 - 01:49:35.240] Sí.
+[01:49:35.960 - 01:49:37.560] Sí, sí, claro, sí, sí.
+[01:49:37.560 - 01:49:39.820] a veces entonces así también hay para México
+[01:49:39.820 - 01:49:41.620] por ejemplo yo he conocido
+[01:49:41.620 - 01:49:44.220] a una persona que trabaja
+[01:49:44.220 - 01:49:45.340] en los grifos
+[01:49:45.340 - 01:49:47.080] Shell de México
+[01:49:47.080 - 01:49:48.660] desde acá desde Perú
+[01:49:48.660 - 01:49:51.380] por medio de
+[01:49:51.380 - 01:49:53.720] Enity Data, Enity Data es una empresa que está
+[01:49:53.720 - 01:49:54.680] en varios países
+[01:49:54.680 - 01:49:57.420] desde aquí hacen
+[01:49:57.420 - 01:50:00.000] el servicio para México
+[01:50:00.000 - 01:50:02.060] temas de
+[01:50:02.060 - 01:50:04.520] de la moneda
+[01:50:04.520 - 01:50:06.440] yo pienso que son temas económicos también
+[01:50:06.440 - 01:50:08.360] porque la moneda peruana
+[01:50:08.360 - 01:50:09.460] con la moneda mexicana
+[01:50:09.460 - 01:50:12.560] el pago en México debe ser mucho más mayor
+[01:50:12.560 - 01:50:12.960] acá
+[01:50:12.960 - 01:50:15.740] no debe ser diferente
+[01:50:15.740 - 01:50:18.600] entonces por ahí
+[01:50:18.600 - 01:50:20.720] va también el asunto pero la idea es que
+[01:50:20.720 - 01:50:22.120] si hace ese tipo de servicios
+[01:50:22.120 - 01:50:22.740] también
+[01:50:28.740 - 01:50:29.860] muy bien
+[01:50:29.860 - 01:50:42.040] La eficiencia de una mesa de servicios no depende únicamente de dónde se encuentra o de la tecnología que utiliza,
+[01:50:42.040 - 01:50:52.200] sino de su capacidad para atender las necesidades de los usuarios y contribuir a la generación de valor.
+[01:50:52.200 - 01:50:54.980] recuerden que se genera valor
+[01:50:54.980 - 01:50:58.020] cuando el usuario se siente
+[01:50:58.020 - 01:51:01.000] siente que el servicio le es útil
+[01:51:01.000 - 01:51:04.260] y le da la garantía del caso
+[01:51:04.260 - 01:51:22.620] una mesa de servicios completamente automatizada mediante inteligencia artificial podr reemplazar la atenci humana en todos los incidentes de TI dicen
+[01:51:22.620 - 01:51:37.280] ¿Creen ustedes que
+[01:51:37.280 - 01:51:42.880] una mesa automatizada con inteligencia artificial
+[01:51:42.880 - 01:51:45.720] puede reemplazar la atención humana?
+[01:51:52.620 - 01:51:53.620] Gracias.
+[01:52:22.620 - 01:52:35.380] si tiene la solvencia para usar modelos bien capaces est bien usted me est de que con inteligencia yo puedo armar mi mesa de servicio con inteligencia artificial
+[01:52:35.380 - 01:52:37.180] me va a solucionar todo tipo
+[01:52:37.180 - 01:52:39.100] porque, ojo a la pregunta, dice
+[01:52:39.100 - 01:52:39.340] ¿no?
+[01:52:41.640 - 01:52:42.720] Dice, ¿no? Dice
+[01:52:42.720 - 01:52:45.180] ¿reemplaza la atención humana
+[01:52:45.180 - 01:52:46.900] en todos los incidentes?
+[01:52:49.960 - 01:52:51.020] ¿En hardware
+[01:52:51.020 - 01:52:52.720] usted cree que una
+[01:52:52.720 - 01:52:54.720] IEA te puede apoyar más?
+[01:52:55.000 - 01:53:02.520] Yo creo que no
+[01:53:02.520 - 01:53:05.380] Al nivel 1, sí
+[01:53:05.380 - 01:53:07.520] Lo que está pasando acá dice
+[01:53:07.520 - 01:53:09.100] Con el tiempo la guía reemplazará
+[01:53:09.100 - 01:53:11.320] Casi completo al nivel 1
+[01:53:11.320 - 01:53:13.720] Y gran parte del nivel 2
+[01:53:13.720 - 01:53:15.720] Pero no podrá reemplazar la atención humana
+[01:53:15.720 - 01:53:17.300] En todos los incidentes, claro pues
+[01:53:17.300 - 01:53:19.700] En todos los incidentes
+[01:53:19.700 - 01:53:21.800] Creo que no, claro porque por ejemplo
+[01:53:21.800 - 01:53:22.460] El nivel 1
+[01:53:22.460 - 01:53:24.760] es configuración de la red
+[01:53:24.760 - 01:53:27.100] lo puede hacer la IE
+[01:53:27.100 - 01:53:28.720] así través con el tiempo
+[01:53:28.720 - 01:53:30.960] va a poder configurarte automáticamente
+[01:53:30.960 - 01:53:31.980] IP, se cambiará
+[01:53:31.980 - 01:53:34.480] o reemplazará
+[01:53:34.480 - 01:53:37.020] recuerden que es una red interna la que está
+[01:53:37.020 - 01:53:38.860] trabajando ahí, o sea la IP no es la
+[01:53:38.860 - 01:53:49.620] va a depender del servidor de HCP y todos esos temas pero la parte manual la parte humana lo veo un poco m dif
+[01:53:50.200 - 01:53:53.360] porque hay cosas que tiene que trabajar la parte humana.
+[01:53:53.360 - 01:53:55.380] Por ejemplo, en temas de frontend,
+[01:53:56.080 - 01:53:59.740] ha habido un despido muy alto
+[01:53:59.740 - 01:54:03.280] de todos los frontend a nivel de desarrollo.
+[01:54:03.500 - 01:54:07.460] ¿Por qué? Porque ya la IA está resolviendo estos problemas,
+[01:54:07.460 - 01:54:09.260] lo está haciendo el tema de
+[01:54:09.260 - 01:54:10.280] mucho más
+[01:54:10.280 - 01:54:13.280] a mucho más alto nivel que las
+[01:54:13.280 - 01:54:14.300] personas
+[01:54:14.300 - 01:54:17.720] pero
+[01:54:17.720 - 01:54:19.840] de igual manera
+[01:54:19.840 - 01:54:20.900] hay gente
+[01:54:20.900 - 01:54:23.420] hay gente que
+[01:54:23.420 - 01:54:25.460] que necesita
+[01:54:25.460 - 01:54:27.220] igual de personal también que esté por ejemplo
+[01:54:27.220 - 01:54:28.680] verificando
+[01:54:28.680 - 01:54:35.220] de alguna manera
+[01:54:35.220 - 01:54:36.800] la IA sí va a actuar
+[01:54:36.800 - 01:54:38.580] va también a ayudar bastante.
+[01:54:38.720 - 01:54:39.200] Por ejemplo,
+[01:54:40.540 - 01:54:42.600] atención en lo que es telefonía, por ejemplo,
+[01:54:42.700 - 01:54:44.720] los equipos proveedores de telefonía.
+[01:54:45.560 - 01:54:46.920] Cuando tienes alguna incidencia,
+[01:54:47.080 - 01:54:48.860] tú llamas, te atienden una guía, te atienden.
+[01:54:50.020 - 01:54:50.620] Pero la guía
+[01:54:50.620 - 01:54:52.760] llega hasta un cierto nivel. De ahí ya te pasan
+[01:54:52.760 - 01:54:55.060] a un agente especializado.
+[01:55:00.000 - 01:55:11.300] entonces ahí la respuesta
+[01:55:11.300 - 01:55:13.180] requiere
+[01:55:13.180 - 01:55:15.700] analizar la complejidad de los incidentes
+[01:55:15.700 - 01:55:17.340] también la experiencia
+[01:55:17.340 - 01:55:17.980] del usuario
+[01:55:17.980 - 01:55:18.040] ¿no?
+[01:55:23.040 - 01:55:23.900] ah, una empresa
+[01:55:23.900 - 01:55:25.900] que está, claro que sí, porque la gente
+[01:55:25.900 - 01:55:27.280] no se adecua tampoco al cambio
+[01:55:27.280 - 01:55:29.780] pero también hay que ver la experiencia del usuario
+[01:55:29.780 - 01:55:33.760] porque la IA sí te puede ayudar, pero también la experiencia del usuario
+[01:55:33.760 - 01:55:36.860] que también, ¿no? De poder, por ejemplo, hacer el seguimiento, ¿no?
+[01:55:36.920 - 01:55:40.300] De la asistencia remota, por ejemplo, de la IA.
+[01:55:42.780 - 01:55:45.280] La responsabilidad para la toma de decisiones.
+[01:55:45.420 - 01:55:49.300] El pensamiento crítico. Es muy importante aquí el pensamiento crítico.
+[01:55:50.200 - 01:55:53.340] El pensamiento crítico es la experiencia que tienen las personas.
+[01:55:54.420 - 01:55:57.260] Si bien es cierto, la IA te puede ayudar bastante, ¿no?
+[01:55:57.260 - 01:56:00.000] para resolver fallas,
+[01:56:00.000 - 01:56:03.380] pero el pensamiento crítico también es importante.
+[01:56:16.780 - 01:56:21.140] Una pregunta que les hago mira si un t repara una computadora
+[01:56:21.140 - 01:56:24.660] pero pierde
+[01:56:24.660 - 01:56:26.280] pero el docente pierde
+[01:56:26.280 - 01:56:28.600] tres horas de clase por la falta de
+[01:56:28.600 - 01:56:30.560] comunicación y coordinación con el técnico
+[01:56:30.560 - 01:56:32.040] o sea
+[01:56:32.040 - 01:56:34.460] digamos que una computadora se malogra
+[01:56:34.460 - 01:56:36.120] va al
+[01:56:36.120 - 01:56:38.000] soporte técnico
+[01:56:38.000 - 01:56:42.780] el soporte técnico le da la solución
+[01:56:42.780 - 01:56:47.360] pero la comunicación con el docente
+[01:56:47.360 - 01:56:50.500] no es fluida, no se coordina y se pierde
+[01:56:50.500 - 01:56:51.580] horas
+[01:56:51.580 - 01:56:57.060] ¿se puede afirmar que el servicio fue gestionado satisfactoriamente?
+[01:56:59.820 - 01:57:00.580] no
+[01:57:00.580 - 01:57:03.240] no, no, claro
+[01:57:03.240 - 01:57:07.520] si evaluamos la solución técnica, sí
+[01:57:07.520 - 01:57:09.360] fue satisfactorio
+[01:57:09.360 - 01:57:12.440] porque dio una solución
+[01:57:12.440 - 01:57:14.040] dio un resultado
+[01:57:14.040 - 01:57:14.880] positivo
+[01:57:14.880 - 01:57:18.040] pero en la parte de tiempos
+[01:57:18.040 - 01:57:19.760] la comunicación, la experiencia
+[01:57:19.760 - 01:57:21.280] no va a ser
+[01:57:21.280 - 01:57:22.680] positiva
+[01:57:22.680 - 01:57:23.120] entonces
+[01:57:23.120 - 01:57:36.720] no es un servicio gestionado satisfactoriamente recuerden que no solo la mesa de servicios no solo abarca la parte t operativa
+[01:57:37.640 - 01:57:44.640] también abarca la comunicación, abarca el nivel de satisfacción de los usuarios.
+[01:57:44.640 - 01:57:54.700] eso es lo que yo conozco mucho
+[01:57:54.700 - 01:57:56.360] por ejemplo cuando gestionan
+[01:57:56.360 - 01:57:57.080] tickets
+[01:57:57.080 - 01:58:08.720] la gestión de tickets muchas veces
+[01:58:08.720 - 01:58:10.860] nosotros optamos por gestión
+[01:58:10.860 - 01:58:11.740] de tickets pero
+[01:58:11.740 - 01:58:14.780] pero
+[01:58:14.780 - 01:58:16.440] en sí
+[01:58:16.440 - 01:58:18.720] los tickets no nos dan la
+[01:58:18.720 - 01:58:21.140] por ejemplo puede ser que un usuario tenga
+[01:58:21.140 - 01:58:23.240] fallas o tenga incidencias muy
+[01:58:23.240 - 01:58:24.080] seguidas
+[01:58:24.080 - 01:58:27.100] la gestión de tickets nos ayuda a solucionar las fallas
+[01:58:27.100 - 01:58:28.980] por prioridades
+[01:58:28.980 - 01:58:30.320] por orden
+[01:58:30.320 - 01:58:33.120] correlativo ¿no? pero no nos ayuda
+[01:58:33.120 - 01:58:33.880] a determinar
+[01:58:33.880 - 01:58:36.500] si es una falla masiva ¿no?
+[01:58:36.600 - 01:58:39.460] la falla masiva nos ayuda a otra gestión
+[01:58:39.460 - 01:58:46.260] o en este caso nos ayuda los reportes finales totales
+[01:58:57.760 - 01:59:01.140] Entonces, Heldex versus ServiceDecks según ETIL 5.
+[01:59:03.760 - 01:59:08.140] En la gestión de servicios de TI, los términos Heldex, que es mesa de ayuda,
+[01:59:08.140 - 01:59:15.740] y Service Decks, que es centro de servicios, se utilizan como sinónimos, o sea, se utilizan como si pensáramos que eran lo mismo.
+[01:59:17.120 - 01:59:26.800] Sin embargo, existen diferencias importantes en su enfoque, alcance y contribución al valor del servicio.
+[01:59:26.800 - 01:59:38.140] La distinción fundamental es que el Heldeps se asocia principalmente con la asistencia técnica,
+[01:59:38.140 - 01:59:45.560] la resolución de dificultades, mientras que el ServiceDec adopta un enfoque más amplio de
+[01:59:45.560 - 01:59:50.740] atención al usuario, gestión de interacciones relacionadas con los servicios de TI. O sea,
+[01:59:51.400 - 01:59:54.060] El gel depth es directamente parte de asistencia técnica.
+[01:59:54.600 - 01:59:55.580] Son cambios de cable,
+[01:59:56.720 - 01:59:58.680] configuraciones impresoras,
+[01:59:59.240 - 02:00:00.000] cambios de toner,
+[02:00:00.000 - 02:00:00.980] directamente, ¿no?
+[02:00:01.040 - 02:00:03.680] Algo, dificultades rápidas que puede solucionar.
+[02:00:05.060 - 02:00:08.060] Ya Service Deck se encarga ya de situaciones un poco más
+[02:00:08.060 - 02:00:11.620] complejas y también del tema de la atención al usuario.
+[02:00:12.660 - 02:00:17.000] Nivel de satisfacción, tickets, nivel de incidencias,
+[02:00:17.100 - 02:00:18.780] todo ese tema se encarga el Service Deck.
+[02:00:21.760 - 02:00:26.480] Es importante precisar que ITIL solo reconoce a la práctica
+[02:00:26.480 - 02:00:27.300] Service Deck.
+[02:00:27.300 - 02:00:31.300] no reconoce al Heldeps como práctica.
+[02:00:32.300 - 02:00:35.020] Heldeps es un término que se utiliza dentro de la industria,
+[02:00:35.120 - 02:00:37.360] pero que está comprendido dentro del Service Deck.
+[02:00:40.640 - 02:00:41.800] ¿Qué es Heldeps?
+[02:00:41.900 - 02:00:45.300] Entonces es una función o equipo de asistencia que proporciona
+[02:00:45.940 - 02:00:50.360] soporte técnico a los usuarios
+[02:00:50.360 - 02:00:54.300] cuando experimentan dificultades con equipos, aplicaciones,
+[02:00:54.300 - 02:01:04.700] sistemas o recursos tecnológicos su enfoque habitual es reactivo porque responde a problemas
+[02:01:04.700 - 02:01:21.220] o solicitudes que se ha presentado entre sus actividades frecuentes se encuentra la recuperaci de contrase instalaci de aplicaciones soluci de problemas de conectividad diagn de fallas de hardware
+[02:01:27.180 - 02:01:32.880] por ejemplo aquí cuando hacen diagnóstico de fallas de hardware el gel deps llega a
+[02:01:32.880 - 02:01:39.100] diagnosticar descartar fallas no memorias procesadores pero quien hace el cambio o
+[02:01:39.100 - 02:01:41.020] el que ahora se reemplaza es el ServiceDeck
+[02:01:41.020 - 02:01:43.460] el ServiceDeck
+[02:01:43.460 - 02:01:44.980] mediante la gestión de cambios
+[02:01:44.980 - 02:01:47.140] hace los cambios
+[02:01:47.140 - 02:01:48.540] respectivos a los equipos
+[02:01:48.540 - 02:01:50.980] también
+[02:01:50.980 - 02:01:52.180] lógicamente tiene que
+[02:01:52.180 - 02:01:55.300] en su base de datos de la gestión de la configuración
+[02:01:55.300 - 02:01:55.860] tiene que
+[02:01:55.860 - 02:01:58.380] haber puesto
+[02:01:58.380 - 02:02:00.680] los cambios
+[02:02:00.680 - 02:02:02.840] ya eso lo hace el ServiceDeck
+[02:02:02.840 - 02:02:04.920] solamente el Dev se encarga
+[02:02:04.920 - 02:02:07.220] del cambio, de detección
+[02:02:07.220 - 02:02:08.060] de fallas
+[02:02:09.100 - 02:02:16.240] Por ejemplo, Geldex. ¿Qué ejemplo tenemos de Geldex?
+[02:02:16.980 - 02:02:21.320] Un estudiante de Cibertech no puede conectarse a la red inalámbrica.
+[02:02:23.160 - 02:02:33.500] El t de Geldex verifica la configuraci de red y restablece la conectividad Ese tipo de trabajos hace el Service Deck
+[02:02:36.120 - 02:02:36.800] Perdón,
+[02:02:37.120 - 02:02:38.300] el GELDEPS.
+[02:02:40.760 - 02:02:42.420] ¿Y qué hace un Service Deck?
+[02:02:42.980 - 02:02:45.160] El Service Deck, en la
+[02:02:45.160 - 02:02:46.780] práctica de gestión de servicios,
+[02:02:47.920 - 02:02:48.880] proporciona un punto
+[02:02:48.880 - 02:02:50.620] único de contacto, ya hemos dicho,
+[02:02:50.800 - 02:02:52.220] entre el proveedor
+[02:02:52.220 - 02:02:54.420] y los usuarios.
+[02:02:55.000 - 02:03:11.620] Su función comprende la comunicación, recepción de incidentes, solicitudes de seguimiento, coordinación con equipos especializados y apoyo a la experiencia del usuario.
+[02:03:11.620 - 02:03:15.740] el service deck no necesariamente
+[02:03:15.740 - 02:03:17.860] resuelve todos los problemas por sí mismo
+[02:03:17.860 - 02:03:19.780] puede
+[02:03:19.780 - 02:03:21.900] coordinar con otras prácticas
+[02:03:21.900 - 02:03:23.820] y equipos para conseguir que el usuario
+[02:03:23.820 - 02:03:26.040] reciba la atención
+[02:03:26.040 - 02:03:26.860] necesaria
+[02:03:26.860 - 02:03:29.700] claro, no puede
+[02:03:29.700 - 02:03:31.360] pasar a un nivel más avanzado
+[02:03:31.360 - 02:03:33.680] que es ya fuera de la
+[02:03:33.680 - 02:03:35.620] organización, como comentábamos hace rato
+[02:03:35.620 - 02:03:39.560] ...
+[02:03:41.620 - 02:03:51.440] ejemplo de ser viste tenemos la plataforma acad de Cybertech deja de funcionar el Service Deck registra
+[02:03:51.440 - 02:03:52.340] los reportes
+[02:03:52.340 - 02:03:55.800] coordina con el equipo responsable
+[02:03:55.800 - 02:03:59.700] comunica el estado de la interrupción
+[02:03:59.700 - 02:04:03.260] y realiza seguimiento hasta el
+[02:04:03.260 - 02:04:04.800] restablecimiento del servicio
+[02:04:04.800 - 02:04:07.360] esa es la función de un
+[02:04:07.360 - 02:04:09.300] Service Deck, por ejemplo cuando
+[02:04:09.300 - 02:04:12.080] no hay mantenimiento de la plataforma también, ¿no?
+[02:04:12.640 - 02:04:14.060] ¿Quién hace el informe?
+[02:04:14.260 - 02:04:14.860] ¿Quién informa?
+[02:04:14.960 - 02:04:16.980] El Service Deck informa.
+[02:04:17.080 - 02:04:19.840] El mantenimiento de las plataformas
+[02:04:19.840 - 02:04:21.560] será, digamos,
+[02:04:23.080 - 02:04:25.940] fuera de puesta de comunicación
+[02:04:25.940 - 02:04:27.160] por mantenimiento.
+[02:04:30.120 - 02:04:31.160] Mayormente el Service Deck
+[02:04:31.160 - 02:04:32.860] se encarga de coordinar las gestiones
+[02:04:32.860 - 02:04:34.520] con otras gestiones también, ¿no?
+[02:04:34.520 - 02:04:36.480] Gestión de cambios, gestión de versiones,
+[02:04:36.480 - 02:04:40.100] base de datos de la configuración
+[02:04:40.100 - 02:04:42.360] errores conocidos
+[02:04:42.360 - 02:04:43.760] lo que es el
+[02:04:43.760 - 02:04:45.840] Workaround, una solución alternativa
+[02:04:45.840 - 02:04:53.700] entonces
+[02:04:53.700 - 02:04:55.780] las diferencias entre un Helder
+[02:04:55.780 - 02:04:56.880] y un ServiceDex
+[02:04:56.880 - 02:05:00.000] va a depender de que criterio lo quieres
+[02:05:00.000 - 02:05:06.020] ver con qué criterio por ejemplo desde el enfoque el gel de soporte técnico directamente
+[02:05:07.180 - 02:05:15.700] el service de la gestión de las interacciones del servicio no como el ejemplo que di no por ejemplo
+[02:05:15.700 - 02:05:23.300] detecta que la memoria ram está dañada servide casas el reporte envía al perdón gel de los el
+[02:05:23.300 - 02:05:32.120] reporte envía al service de service de hacer la gestión del cambio y entrega memoria al ángel
+[02:05:32.120 - 02:05:43.540] de si solucionó el problema ser service de que se encarga de archivar de ponerla de gestionar
+[02:05:43.540 - 02:05:48.420] el cambio no de poner en la base de la configuración el incidente la solución del incidente y todo eso
+[02:05:48.420 - 02:05:59.480] Desde el objetivo, el GELDEPS, resolver dificultades y del ServiceDeck, facilitar la atención y mejorar la experiencia del usuario.
+[02:06:01.480 - 02:06:26.020] Desde la orientaci el GELDEPS es reactiva o sea reacciona reactivamente y ServiceDeck es reactiva y proactiva El alcance Heldeps equipos aplicaciones y conectividad ServiceDex gesti de incidentes solicitudes comunicaciones del servicio
+[02:06:28.100 - 02:06:38.080] ¿Cómo es la relación con los usuarios? Heldeps, atención técnica. ServiceDex, relación continua
+[02:06:38.080 - 02:06:38.900] con los usuarios.
+[02:06:40.260 - 02:06:42.080] Los indicadores para el Heldeps,
+[02:06:42.240 - 02:06:44.200] tiempo de resolución, casos resueltos.
+[02:06:45.260 - 02:06:46.340] Y para ServiceDecks,
+[02:06:46.580 - 02:06:48.680] los SLA, nivel de satisfacción,
+[02:06:48.880 - 02:06:50.020] calidad de atención.
+[02:06:53.700 - 02:06:54.560] En ETIL 5,
+[02:06:55.420 - 02:06:57.040] no es una práctica el Heldeps.
+[02:06:58.380 - 02:07:01.760] Es parte de lo que es ServiceDeck, ¿no?
+[02:07:01.760 - 02:07:01.880] ¿No?
+[02:07:08.080 - 02:07:09.680] Preguntas jóvenes.
+[02:07:10.340 - 02:07:13.860] Estas diapositivas no están en el aula virtual.
+[02:07:14.040 - 02:07:16.540] Ya se las voy a pasar para los que desean.
+[02:07:21.620 - 02:07:36.740] En el aula virtual est otras diapositivas Ambas son buenas Ser cuesti de que las revise A ver delegado por favor si me env un mensaje para No ya s lo tengo verdad s lo tengo ya
+[02:07:38.900 - 02:07:45.660] Las anteriores diapositivas, creo que sí, a ver, ¿cuáles son ya? A ver, si no lo puedo pasar
+[02:07:45.660 - 02:07:50.080] ahorita, lo paso después al delegado para que lo comparta, ¿ya? Pero esta sí la paso ahorita.
+[02:07:55.000 - 02:07:56.000] Gracias.
+[02:08:25.000 - 02:08:26.000] Gracias.
+[02:08:40.000 - 02:08:41.000] Gracias.
+[02:09:10.000 - 02:09:11.000] Gracias.
+[02:09:40.000 - 02:09:41.000] Gracias.
+[02:10:00.000 - 02:10:01.000] Gracias.
+[02:10:30.000 - 02:10:31.000] Gracias.
+[02:11:00.000 - 02:11:01.000] Gracias.
+[02:11:10.000 - 02:11:11.000] Gracias.
+[02:11:40.000 - 02:11:41.000] Gracias.
+[02:12:10.000 - 02:12:35.180] me puede informar A ver revisen por favor en Blackboard si est la evaluaci figura la evaluaci ah
+[02:12:55.000 - 02:12:57.520] Sí, ya está, profesor, ya está
+[02:12:57.520 - 02:12:59.460] ¿Vean la fecha también?
+[02:13:01.460 - 02:13:02.020] A ver, pero
+[02:13:02.020 - 02:13:04.240] Sí, hasta el 22 está
+[02:13:04.240 - 02:13:08.340] Vean también el examen
+[02:13:08.340 - 02:13:09.860] Ya es solamente un examen simple
+[02:13:09.860 - 02:13:12.580] Nada más es para contestar preguntas
+[02:13:12.580 - 02:13:17.900] En ITIL y más que todo
+[02:13:17.900 - 02:13:19.380] Acá en temas de gestión
+[02:13:19.380 - 02:13:22.360] El pensamiento crítico es muy importante
+[02:13:22.360 - 02:13:26.120] no es tanto la teoría
+[02:13:26.120 - 02:13:28.180] la teoría también, porque la teoría te dice
+[02:13:28.180 - 02:13:29.220] cómo seguir
+[02:13:29.220 - 02:13:32.920] listos jóvenes
+[02:13:32.920 - 02:13:35.660] creo que es suficiente por hoy
+[02:13:35.660 - 02:13:44.180] as poner una opci m para cargar para cargar el documento a ver entend
+[02:13:53.920 - 02:13:57.740] pero fue una consulta sobre respecto al examen lo va a montar
+[02:13:59.160 - 02:14:07.080] black box si tienes que subirlo ahí pues no pero lo va a poner ahí no y cuánto tiempo
+[02:14:07.080 - 02:14:11.120] ya está puesto
+[02:14:11.120 - 02:14:12.040] por eso le digo que revisen
+[02:14:12.040 - 02:14:15.620] y ahí también está la fecha y hora
+[02:14:26.140 - 02:14:27.300] puede haber un error
+[02:14:27.300 - 02:14:28.920] a subir el documento
+[02:14:28.920 - 02:14:30.360] ya pues si es que
+[02:14:30.360 - 02:14:32.360] mira cuando tú lo subes
+[02:14:32.360 - 02:14:33.760] tienes un error
+[02:14:33.760 - 02:14:36.800] le mandas a tu delegado con tu nombre
+[02:14:36.800 - 02:14:38.740] completo y mi
+[02:14:38.740 - 02:14:40.900] tu entregado me lo hace llegar a mí pues
+[02:14:40.900 - 02:14:44.820] así es, en Google o PDF
+[02:14:44.820 - 02:14:45.600] como gustes
+[02:14:53.260 - 02:14:54.880] si por motivos X
+[02:14:54.880 - 02:14:56.980] no sé, te enfermaste, te dio el dengue
+[02:14:56.980 - 02:14:58.900] o algo, no lo terminas el domingo
+[02:14:58.900 - 02:14:59.900] ...
+[02:15:00.000 - 02:15:00.860] Te comunicas.
+[02:15:01.500 - 02:15:05.340] Tan simple la pregunta, lo puedes hacer ahorita y lo terminas en menos de 20 minutos, creo.
+[02:15:07.820 - 02:15:08.280] ¿Sí?
+[02:15:15.420 - 02:15:16.580] Ok, profesor, listo.
+[02:15:17.220 - 02:15:17.660] Listo.
+[02:15:18.600 - 02:15:21.280] Nos vemos jóvenes la siguiente semana.
+[02:15:21.800 - 02:15:22.940] Profesor, en Word nomás, ¿no?
+[02:15:23.380 - 02:15:26.100] Sí, en Word o PDF, como gustes.
+[02:15:26.900 - 02:15:27.280] Ya listo.
+[02:15:27.280 - 02:15:27.760] Ok.
+[02:15:27.760 - 02:15:29.860] Nos vemos.
+[02:15:57.760 - 02:15:58.760] Gracias.
+[02:16:10.000 - 02:16:11.000] Gracias.
+[02:16:40.000 - 02:16:41.000] Gracias.
+[02:17:10.000 - 02:17:11.000] Gracias.
+[02:17:25.000 - 02:17:26.000] Gracias.
+[02:17:55.000 - 02:17:56.000] Gracias.
+[02:18:25.000 - 02:18:26.000] Gracias.
+[02:18:40.000 - 02:18:41.000] Gracias.
+[02:19:10.000 - 02:19:11.000] Gracias.
+[02:19:40.000 - 02:19:41.000] Gracias.
+[02:20:00.000 - 02:20:01.000] Gracias.
+[02:20:30.000 - 02:20:31.000] Gracias.
+[02:21:00.000 - 02:21:01.000] Gracias.
+[02:21:30.000 - 02:21:31.000] Gracias.
+[02:21:33.549 - 02:21:34.549] Gracias.
+[02:22:03.549 - 02:22:04.549] Gracias.
+[02:22:33.549 - 02:22:34.549] Gracias.
+[02:23:03.549 - 02:23:04.549] Gracias.
+
+SHA-256 del audio: c4b24df0cc1dd42cce5b27fb7be54d068eab3022fc513b44e5c17864696b9746

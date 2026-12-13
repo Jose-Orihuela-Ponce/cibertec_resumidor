@@ -173,7 +173,8 @@ def timed_segments(part):
 
 def completed_transcript(audio, digest):
     marker = (AUDIO_DIGEST_LABEL + digest).encode("ascii")
-    folders = dict.fromkeys((audio.parent, INBOX, *(PROJECT_ROOT / course for course in COURSES)))
+    archives = (root / course for root in (PROJECT_ROOT / "cursos", PROJECT_ROOT) for course in COURSES)
+    folders = dict.fromkeys((audio.parent, INBOX, *archives))
     for folder in folders:
         for transcript in folder.glob("*.txt"):
             try:

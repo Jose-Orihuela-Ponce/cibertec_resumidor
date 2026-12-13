@@ -1,0 +1,172 @@
+{
+  "version": 1,
+  "curso": "Lenguaje de ciencia de datos 2",
+  "semana": 1,
+  "titulo": "Ingesta de datos desde API REST",
+  "fuente": {
+    "transcripcion": "Semana 01 - Ingesta de datos desde API REST.txt",
+    "sha256_audio_original": "aea045915d3113ae6181656d9e9f09d58409790ce917ec643c132e543927bf6e",
+    "cobertura": "Sesión completa examinada, incluido el cierre. Síntesis de teoría y práctica audible; los tramos con errores de reconocimiento no permiten reconstruir todo el código mostrado en pantalla."
+  },
+  "uso": {
+    "proposito": "Base breve para desarrollar actividades con el enfoque de la clase sin releer habitualmente la transcripción completa.",
+    "criterio": "Leer junto con la consigna, rúbrica y materiales disponibles. Las aplicaciones orientan el desarrollo; no agregan exigencias de entrega.",
+    "volver_al_txt": "Para citas literales, preguntas sobre qué se dijo, discrepancias o detalles ausentes. Consultar código y documentación de la API cuando se necesiten instrucciones exactas.",
+    "atribucion": "Resumen, enfoque y ejemplos sintetizan la sesión y el video proyectado, indicado cuando corresponde. Los complementos son aclaraciones añadidas y no demuestran que el docente haya ejecutado esas partes en clase."
+  },
+  "idea_central": "Una ingesta desde una API conecta con una fuente externa, consulta y extrae datos, interpreta su estructura, los prepara y los almacena para análisis. Consumir una API y mostrar dos campos es el inicio del flujo, no la ingesta completa.",
+  "temas": [
+    {
+      "id": "LCD2-S01-T01",
+      "tema": "API REST, recursos y comunicación entre sistemas",
+      "resumen": "Una API ofrece una interfaz de interacción entre aplicaciones. En las API web tratadas en clase, el cliente envía solicitudes HTTP a recursos identificados por una URL y recibe una respuesta.",
+      "enfoque_docente": "Entender cómo un ingeniero de datos obtiene información de servicios externos y la prepara para analizarla. El video inicial explica recursos, endpoints y una organización por sustantivos, como productos, en lugar de acciones.",
+      "ejemplos_clase": [
+        {"caso": "Productos, en el video", "idea": "El recurso se identifica en la ruta y la operación se expresa mediante el método HTTP."},
+        {"caso": "API de Pokémon", "idea": "Consultar el detalle de un personaje permite observar datos externos sin construir el servicio."}
+      ],
+      "aplicacion": "Identificar proveedor, recurso, endpoint y documentación antes de programar. Distinguir consumir una API existente de crear una propia.",
+      "complemento": {"tipo": "precision_conceptual", "texto": "API sí significa interfaz de programación; no equivale a una interfaz gráfica. REST es un estilo arquitectónico, no un lenguaje ni un formato. Sin estado significa que la solicitud lleva el contexto necesario; no que el servidor carezca de datos almacenados."
+      },
+      "referencias_clase": ["00:15:00-00:20:10", "00:56:00-01:00:10", "01:13:00-01:15:30", "02:03:25-02:04:20"]
+    },
+    {
+      "id": "LCD2-S01-T02",
+      "tema": "Métodos HTTP y estructura de la solicitud",
+      "resumen": "El video relaciona GET con lectura, POST con creación, PUT con actualización y DELETE con eliminación. Se introducen URL, cabeceras y cuerpo de la solicitud.",
+      "enfoque_docente": "Reconocer qué operación se ejecuta y observar en Postman el método, la dirección y la respuesta antes de trasladar el consumo a Python.",
+      "ejemplos_clase": [
+        {"caso": "Consulta del detalle de un Pokémon", "idea": "La operación recupera un JSON del servicio; corresponde a una lectura."}
+      ],
+      "aplicacion": "Usar el método documentado y separar parámetros de consulta, cabeceras y cuerpo. No asumir que todos los endpoints reciben datos del mismo modo.",
+      "complemento": {"tipo": "correccion_de_transcripcion_y_precision", "texto": "GET aparece repetidamente como head en la transcripción. HEAD existe, pero devuelve cabeceras sin el cuerpo del recurso y no sustituye GET para descargar JSON. PUT representa creación o reemplazo del estado del recurso según el endpoint; PATCH se usa para modificaciones parciales. No confundir métodos HTTP con instrucciones SQL.", "fuentes": ["HTTP"]},
+      "referencias_clase": ["00:16:00-00:18:00", "00:21:00-00:24:30", "01:07:00-01:10:30", "02:03:25-02:04:20", "02:14:20-02:15:00"]
+    },
+    {
+      "id": "LCD2-S01-T03",
+      "tema": "Respuestas HTTP y diagnóstico de errores",
+      "resumen": "El código HTTP comunica el resultado de la petición. El video diferencia respuestas 2xx exitosas, 4xx relacionadas con la solicitud o el acceso y 5xx asociadas al servidor. La práctica comprueba 200 antes de leer datos.",
+      "enfoque_docente": "Verificar si la conexión produjo una respuesta válida y revisar el código cuando el consumo falla, en vez de asumir que siempre llegará el JSON esperado.",
+      "ejemplos_clase": [
+        {"caso": "Consulta pública en Python", "idea": "Comprobar el estado y, si es exitoso, obtener el JSON y seleccionar campos. Al cambiar la consulta aparece un error, pero el reconocimiento del código exacto es poco claro."}
+      ],
+      "aplicacion": "Comprobar estado y contenido antes de procesar. Diferenciar errores HTTP de fallas de red o de decodificación.",
+      "complemento": {"tipo": "complemento_tecnico", "texto": "200 indica éxito; 400, solicitud inválida; 401, falta de credenciales válidas; 403, acceso rechazado; 404, recurso no encontrado; 429, exceso de solicitudes. Una respuesta 204 no trae contenido. Leer JSON no prueba por sí solo el éxito HTTP: el cuerpo de un error también puede ser JSON.", "fuentes": ["HTTP", "REQUESTS", "POKEAPI"]},
+      "referencias_clase": ["00:17:00-00:18:30", "01:08:00-01:10:30", "01:28:00-01:29:00", "02:06:00-02:14:10"]
+    },
+    {
+      "id": "LCD2-S01-T04",
+      "tema": "JSON, objetos y datos anidados",
+      "resumen": "JSON es un formato de intercambio con pares clave y valor, objetos y listas. Puede representar estructuras jerárquicas y no equivale a una tabla relacional.",
+      "enfoque_docente": "Examinar la respuesta real para entender sus campos antes de extraerlos. En el ejemplo se seleccionan nombre y peso y se menciona la posibilidad de obtener habilidades.",
+      "ejemplos_clase": [
+        {"caso": "Respuesta del personaje", "idea": "Acceder a name y weight ilustra extraer campos específicos; las habilidades introducen estructuras con mayor anidamiento."}
+      ],
+      "aplicacion": "Revisar el nivel y el tipo de cada campo: valor simple, objeto o lista. Definir qué datos necesita el análisis.",
+      "complemento": {"tipo": "complemento_tecnico", "texto": "En Python, un objeto JSON suele convertirse en dict y un arreglo en list. En PokéAPI, weight se expresa en hectogramos; no asumir kilogramos por el nombre del campo. Los atributos anidados requieren recorrer su estructura, no solo leer la primera clave.", "fuentes": ["REQUESTS", "POKEAPI"]},
+      "referencias_clase": ["01:03:00-01:04:20", "01:15:00-01:17:30", "02:03:25-02:04:20", "02:10:30-02:13:28", "02:45:20-02:45:42"]
+    },
+    {
+      "id": "LCD2-S01-T05",
+      "tema": "Autenticación, autorización y credenciales",
+      "resumen": "La sesión presenta la autenticación como comprobación de identidad antes del acceso y menciona API keys, tokens, JWT y OAuth 2.0. El cuestionario identifica OAuth 2.0 con autorización entre aplicaciones.",
+      "enfoque_docente": "La API pública permite empezar con una consulta sencilla; después se intenta acceder a otro servicio con credenciales y token. La demostración autenticada no queda resuelta de forma clara y se retomará.",
+      "ejemplos_clase": [
+        {"caso": "Prueba de un servicio con token", "idea": "Se observa el envío de parámetros de acceso y pruebas de cabeceras, con dificultades. La transcripción no permite identificar de forma fiable el endpoint ni reconstruir su mecanismo."}
+      ],
+      "aplicacion": "Consultar el mecanismo exigido por la API, cómo se obtiene la credencial y dónde debe enviarse. No copiar un esquema de otra API sin comprobarlo.",
+      "complemento": {"tipo": "precision_conceptual_y_tecnica", "texto": "Autenticación responde quién accede; autorización, a qué puede acceder. OAuth 2.0 es un marco de autorización; JWT es un formato de token, no sinónimo de OAuth. Cuando se exige Bearer, se usa Authorization: Bearer <token>. Una API key no se convierte por eso en Bearer. Guardar credenciales fuera del código compartido y enviarlas por HTTPS.", "fuentes": ["OAUTH", "BEARER"]},
+      "referencias_clase": ["00:24:00-00:25:30", "01:00:10-01:03:15", "01:10:00-01:11:30", "01:26:00-01:27:00", "02:26:40-02:45:17"]
+    },
+    {
+      "id": "LCD2-S01-T06",
+      "tema": "Flujo de ingesta desde una API",
+      "resumen": "La secuencia de repaso es consumir, extraer, normalizar y almacenar. La finalidad es transformar una respuesta externa en datos utilizables para análisis.",
+      "enfoque_docente": "Conectar conceptos de API, autenticación y formato con el trabajo del ingeniero de datos. La práctica comienza por consumir el servicio y seleccionar información, sin completar todavía todo el flujo.",
+      "ejemplos_clase": [
+        {"caso": "Pregunta del cuestionario", "idea": "Ordenar las operaciones permite distinguir la obtención de la información de su preparación y persistencia."}
+      ],
+      "aplicacion": "Explicar qué recibe y produce cada etapa. Conservar la relación entre datos originales, campos seleccionados y resultado almacenado.",
+      "complemento": {"tipo": "complemento_didactico", "texto": "Validar registros, tipos, campos requeridos y duplicados ayuda a comprobar la ingesta. Una consulta exitosa no demuestra que se haya descargado toda la colección ni que el archivo final sea correcto. Estos controles completan el flujo explicado, sin atribuirlos a una práctica ejecutada en la sesión."},
+      "referencias_clase": ["00:25:00-00:29:40", "01:11:00-01:13:00", "01:29:00-01:30:00", "02:20:30-02:20:55", "02:45:00-02:46:48"]
+    },
+    {
+      "id": "LCD2-S01-T07",
+      "tema": "Paginación, reintentos y versiones de una API",
+      "resumen": "El video propone paginar respuestas grandes y menciona limit y offset. También introduce versiones para facilitar cambios compatibles y la necesidad de cuidado al repetir solicitudes.",
+      "enfoque_docente": "Reconocer que una API puede entregar información por partes. Estos conceptos se introducen en la teoría y el video, pero no se desarrolla un recorrido completo de páginas en Python.",
+      "ejemplos_clase": [
+        {"caso": "Colección de recursos, en el video", "idea": "Limitar la cantidad por respuesta y avanzar en la colección evita solicitar todo en una sola operación."}
+      ],
+      "aplicacion": "Identificar si la API pagina por offset, cursor o enlace siguiente y definir cómo termina la extracción.",
+      "complemento": {"tipo": "precision_conceptual_y_tecnica", "texto": "Paginar no significa tomar una muestra aleatoria: puede ser necesario recorrer todas las páginas. Idempotencia significa que repetir una operación tiene el mismo efecto previsto que ejecutarla una vez. Evitar reintentos ciegos, especialmente al crear recursos; usar límites y pausas según la API. PokéAPI documenta next, previous, limit y offset.", "fuentes": ["HTTP", "POKEAPI"]},
+      "referencias_clase": ["00:18:00-00:20:10", "00:28:00-00:29:40"]
+    },
+    {
+      "id": "LCD2-S01-T08",
+      "tema": "Entorno Python, Postman y consumo con Requests",
+      "resumen": "Se prepara una carpeta de trabajo y se utiliza Python para consultar una API pública. Postman permite inspeccionar métodos y respuestas. La práctica importa una biblioteca de solicitudes, comprueba el estado y lee el JSON.",
+      "enfoque_docente": "Avanzar con un ejemplo visible y resolver dificultades del entorno durante la sesión. Un alumno logra continuar tras instalar la biblioteca que faltaba.",
+      "ejemplos_clase": [
+        {"caso": "Pokémon en Python", "idea": "Consultar el servicio, comprobar respuesta 200 y mostrar nombre y peso."},
+        {"caso": "Módulo no encontrado", "idea": "Instalar la dependencia resuelve un problema distinto de la API; también se detecta que copiar el código en una sola línea daña su estructura."}
+      ],
+      "aplicacion": "Confirmar el intérprete y las dependencias, probar el endpoint en Postman y luego reproducir la petición en Python respetando la indentación.",
+      "complemento": {"tipo": "normalizacion_tecnica", "texto": "El paquete y el import correctos son requests, en plural; puede instalarse con python -m pip install requests en el mismo entorno. El patrón es requests.get(url, timeout=...), response.status_code y response.json(). Agregar un tiempo de espera y tratar errores de red completa el ejemplo básico; no reconstruye literalmente el código proyectado.", "fuentes": ["REQUESTS"]},
+      "referencias_clase": ["01:48:00-01:57:32", "02:03:25-02:20:55"]
+    },
+    {
+      "id": "LCD2-S01-T09",
+      "tema": "Normalización de JSON con pandas",
+      "resumen": "La sesión introduce convertir datos JSON anidados en una estructura tabular y menciona pandas.json_normalize en el cuestionario. El cierre deja su desarrollo práctico para la siguiente clase.",
+      "enfoque_docente": "Examinar primero el formato real con Postman para saber cómo preparar los datos. No tratar todos los JSON como si ya fueran tablas planas.",
+      "ejemplos_clase": [
+        {"caso": "Pregunta sobre json_normalize", "idea": "Reconocer la función apropiada para aplanar estructuras es parte del repaso conceptual, no evidencia de una transformación ejecutada."}
+      ],
+      "aplicacion": "Elegir la unidad de cada fila y revisar objetos y listas antes de construir el DataFrame. Comprobar que la transformación conserve el significado de los registros.",
+      "complemento": {"tipo": "complemento_tecnico_de_tema_pendiente", "texto": "pandas.json_normalize aplana datos semiestructurados. record_path permite elegir una lista de registros y meta conservar datos del nivel superior. Las listas pueden requerir una tabla separada o expansión; no multiplicar filas accidentalmente ni perder su identificador. Esta normalización tabular no es lo mismo que aplicar formas normales a una base relacional.", "fuentes": ["NORMALIZE"]},
+      "referencias_clase": ["01:11:00-01:13:00", "01:27:00-01:28:00", "02:45:00-02:46:48"]
+    },
+    {
+      "id": "LCD2-S01-T10",
+      "tema": "Almacenamiento analítico en Parquet",
+      "resumen": "Se presenta Parquet como formato orientado a columnas, con compresión y lectura eficiente para análisis. Se relaciona con volúmenes grandes y almacenamiento de datos preparados.",
+      "enfoque_docente": "La elección del formato forma parte de la ingesta. La clase lo introduce y lo incluye en el cuestionario, pero deja el almacenamiento práctico pendiente al cierre.",
+      "ejemplos_clase": [
+        {"caso": "Comparación conceptual de formatos", "idea": "La pregunta de repaso destaca compresión y lectura por columnas como ventajas de Parquet."}
+      ],
+      "aplicacion": "Después de preparar la tabla, guardar el resultado y volver a leerlo para comprobar filas, columnas, tipos y valores.",
+      "complemento": {"tipo": "complemento_tecnico_de_tema_pendiente", "texto": "Parquet es un formato de archivo, no una base de datos. pandas ofrece DataFrame.to_parquet y read_parquet; la escritura requiere un motor compatible, como pyarrow o fastparquet. El formato resulta útil al leer columnas seleccionadas, pero no garantiza por sí solo que todo análisis sea más rápido.", "fuentes": ["PARQUET", "PANDAS_PARQUET"]},
+      "referencias_clase": ["01:11:00-01:13:00", "01:27:00-01:29:00", "02:45:00-02:46:48"]
+    }
+  ],
+  "ruta_para_aplicar": [
+    "Leer la documentación y definir qué datos se necesitan y en qué endpoint están.",
+    "Comprobar acceso, método, parámetros y formato de la respuesta.",
+    "Consultar desde Python y tratar estados HTTP, fallas de red y respuestas no válidas.",
+    "Recorrer la paginación cuando se necesite una colección completa.",
+    "Extraer y normalizar los campos conservando identificadores y relaciones.",
+    "Validar, almacenar y volver a leer el resultado para verificar la ingesta."
+  ],
+  "estado_del_desarrollo_en_clase": {
+    "desarrollado": ["Conceptos iniciales y cuestionario de repaso", "Inspección de una API pública", "Consulta básica desde Python y extracción de campos", "Resolución de una dependencia faltante"],
+    "pendiente_al_cierre": ["Completar la práctica de autenticación", "Normalizar respuestas JSON anidadas", "Completar el almacenamiento de datos"],
+    "criterio": "Los complementos cierran la explicación conceptual, pero no sustituyen el código de clase ni permiten afirmar que la práctica pendiente ya se realizó."
+  },
+  "precauciones_de_la_fuente": [
+    "La transcripción alterna español con fragmentos en otros idiomas y numerosas frases de relleno aparentemente reconocidas en pausas. No se extraen hechos de esos tramos.",
+    "Se normalizan jason como JSON, parque como Parquet y request como Requests cuando el contexto lo permite. No se reconstruyen URLs, credenciales, versiones ni líneas exactas de código que no sean legibles.",
+    "La referencia a otro formato de almacenamiento por filas tiene reconocimiento poco claro; no se atribuye un desarrollo de Avro que no queda documentado con claridad.",
+    "Las instrucciones de autenticación dependen de la API elegida. La sesión no demuestra un flujo OAuth completo ni una ingesta completa hasta archivo."
+  ],
+  "fuentes_complementarias": [
+    {"id": "HTTP", "autor": "IETF", "titulo": "RFC 9110 HTTP Semantics", "url": "https://www.rfc-editor.org/rfc/rfc9110.html"},
+    {"id": "REQUESTS", "autor": "Proyecto Requests", "titulo": "Quickstart", "url": "https://requests.readthedocs.io/en/latest/user/quickstart/"},
+    {"id": "POKEAPI", "autor": "PokéAPI", "titulo": "API v2 documentation", "url": "https://pokeapi.co/docs/v2"},
+    {"id": "OAUTH", "autor": "IETF", "titulo": "RFC 6749 The OAuth 2.0 Authorization Framework", "url": "https://www.rfc-editor.org/rfc/rfc6749.html"},
+    {"id": "BEARER", "autor": "IETF", "titulo": "RFC 6750 Bearer Token Usage", "url": "https://www.rfc-editor.org/rfc/rfc6750.html"},
+    {"id": "NORMALIZE", "autor": "Proyecto pandas", "titulo": "pandas.json_normalize", "url": "https://pandas.pydata.org/docs/reference/api/pandas.json_normalize.html"},
+    {"id": "PARQUET", "autor": "Apache Software Foundation", "titulo": "Apache Parquet Overview", "url": "https://parquet.apache.org/docs/overview/"},
+    {"id": "PANDAS_PARQUET", "autor": "Proyecto pandas", "titulo": "pandas.DataFrame.to_parquet", "url": "https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.to_parquet.html"}
+  ]
+}

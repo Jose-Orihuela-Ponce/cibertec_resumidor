@@ -1,0 +1,51 @@
+{
+  "curso": "Gestión de procesos de negocio",
+  "semana": 4,
+  "tema": "Fase C de TOGAF: arquitectura de datos y aplicaciones",
+  "fuente": "Transcripción completa de semana 4",
+  "advertencia": "Resumen de explicaciones docentes; los casos empresariales son ejemplos de clase no verificados. La consigna y rúbrica de Actividad 4 y T2 deben consultarse cuando estén disponibles.",
+  "temas": [
+    {
+      "tema": "Fase C y secuencia",
+      "explicacion": "Relaciona la arquitectura de sistemas de información con el negocio mediante datos y aplicaciones. La docente recomienda definir primero los datos necesarios para el proceso y después las aplicaciones que los usan."
+    },
+    {
+      "tema": "Arquitectura de datos conceptual",
+      "explicacion": "Definir entidades, fuentes, salidas, responsables, relaciones, calidad, clasificación y seguridad conforme al proceso; comparar la situación actual con el destino y documentar brechas. El modelo conceptual expresa necesidades del negocio."
+    },
+    {
+      "tema": "Modelo lógico",
+      "explicacion": "Representar entidades o tablas, campos, identificadores y relaciones en coherencia con el proceso futuro. Ejemplo docente: vincular inscripción y pago con su estado si se habilita el pago digital."
+    },
+    {
+      "tema": "Recorrido de datos",
+      "explicacion": "Describir fuentes, extracción, transformación, carga, almacenamiento y visualización según el material y el proceso; comparar las etapas actuales y futuras sin afirmar que un sistema existe sin evidencia."
+    },
+    {
+      "tema": "Brechas de datos",
+      "explicacion": "Comparar datos y capacidades actuales con las requeridas en el destino; indicar qué mantener, mejorar, implementar o eliminar según la matriz y el contexto de la consigna."
+    },
+    {
+      "tema": "Arquitectura de aplicaciones",
+      "explicacion": "Inventariar componentes, asociarlos a procesos y datos, y establecer situación actual y destino; mantener componentes útiles, integrar o cambiar solo cuando se justifique."
+    },
+    {
+      "tema": "Capas de aplicación",
+      "explicacion": "La presentación recibe y muestra información; la capa de proceso ejecuta reglas y coordina operaciones; la de datos almacena y recupera información. Su separación facilita el cambio y la reutilización."
+    },
+    {
+      "tema": "Casos de uso y brechas de aplicaciones",
+      "explicacion": "Distinguir un caso de negocio de una interacción con la aplicación; describir el estado actual, el futuro y el proyecto, con matriz de brechas coherente."
+    }
+  ],
+  "aplicacion_al_proyecto": {
+    "caracter": "Propuestas de análisis por validar; no evidencia del funcionamiento real de Alicorp.",
+    "puntos": [
+      "Partir de Actividad 3 y decisiones de T1; conservar lote, proveedor, extractora, parcelas, evidencia, verificación y pendientes.",
+      "Identificar datos, relaciones, responsables y controles del piloto, y su vínculo con el proceso de Compras, Recepción y Sostenibilidad.",
+      "Inventariar las herramientas existentes solo donde estén respaldadas; declarar desconocidas las no verificadas y no presuponer reemplazos.",
+      "Contrastar productos, mínimos y orden con la consigna y rúbrica vigentes antes de elaborar la Actividad 4 o T2."
+    ]
+  },
+  "calidad": "Transcripción automática, con errores en algunos pasajes y repeticiones durante la pausa; para citas específicas comprobar el audio."
+}

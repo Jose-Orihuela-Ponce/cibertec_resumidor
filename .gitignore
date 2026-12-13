@@ -7,6 +7,19 @@ __pycache__/
 # Grabaciones y archivos locales de trabajo
 /audios/*
 !/audios/.gitkeep
+/Tareas/
+/tmp/
+/.codex-attachments/
+
+# Materiales de referencia y entregables locales
+*.pdf
+*.doc
+*.docx
+*.xls
+*.xlsx
+*.ppt
+*.pptx
+*.drawio
 
 # Grabaciones de audio y video
 *.[mM]4[aAvV]

@@ -1,0 +1,177 @@
+{
+  "version": 1,
+  "curso": "Gestión de servicios de TI",
+  "semana": 2,
+  "titulo": "ITIL 4 y sistema de valor del servicio",
+  "fuente": {
+    "transcripcion": "Semana 02 - ITIL 4 y sistema de valor del servicio.txt",
+    "sha256_audio_original": "5e52f58510fd7c67f6483ddefaa3abfda6576e27ebdc19247be546d6e03e4574",
+    "cobertura": "Sesión completa examinada; síntesis de teoría, ejemplos y preguntas conceptuales. Se omiten coordinación, datos personales y plazos administrativos."
+  },
+  "uso": {
+    "proposito": "Base breve para desarrollar actividades con el enfoque de la clase sin releer habitualmente la transcripción completa.",
+    "criterio": "Leer junto con la consigna, rúbrica y retroalimentaciones pertinentes. Las aplicaciones son orientaciones de esta síntesis, no requisitos nuevos de entrega.",
+    "volver_al_txt": "Para citas literales, preguntas sobre qué se dijo, discrepancias o detalles que no aparezcan en esta guía.",
+    "atribucion": "Resumen, enfoque y ejemplos sintetizan la sesión. Cuando proceden de un video proyectado se indica. Los complementos son precisiones añadidas, no palabras del docente. Los casos no constituyen verificación independiente de datos comerciales, históricos o legales."
+  },
+  "idea_central": "Gestionar TI significa sostener servicios útiles para el negocio y sus usuarios. No basta comprar equipos o resolver fallas: hacen falta personas, proveedores, acuerdos, coordinación y mejora continua.",
+  "temas": [
+    {
+      "id": "GSTI-S02-T01",
+      "tema": "Gobierno de TI y gestión de servicios",
+      "resumen": "El gobierno relaciona las decisiones tecnológicas con la dirección y los objetivos de la organización. La gestión organiza y ejecuta el trabajo necesario para prestar los servicios.",
+      "enfoque_docente": "La entrevista proyectada contrasta ITIL, orientado a gestión de servicios, con COBIT, orientado al gobierno y la gestión de TI. La idea es elegir y combinar enfoques según la necesidad, sin tratarlos como alternativas excluyentes.",
+      "ejemplos_clase": [
+        {"caso": "Paciente y tratamiento, analogía del entrevistado", "idea": "No limitarse a entregar lo solicitado: considerar lo que el negocio necesita y participar en la decisión estratégica."},
+        {"caso": "Métodos para proyectos, en el video", "idea": "PMBOK, PRINCE2 y enfoques ágiles se presentan como recursos con alcances distintos que pueden complementarse."}
+      ],
+      "aplicacion": "Distinguir decisiones sobre prioridades y resultados de las tareas para operar el servicio. Explicar qué necesidad atiende el marco elegido.",
+      "complemento": {"tipo": "precision_didactica", "texto": "Las comparaciones del entrevistado son ilustrativas: no prueban que PMBOK sirva solo para megaproyectos ni que la agilidad carezca de enfoque de negocio. Se normaliza COVID como COBIT cuando el contexto identifica el marco de gobierno."},
+      "referencias_clase": ["00:06:00-00:20:30"]
+    },
+    {
+      "id": "GSTI-S02-T02",
+      "tema": "ITIL como marco adaptable de buenas prácticas",
+      "resumen": "ITIL reúne orientación para gestionar servicios. Las buenas prácticas se adaptan al contexto, capacidades y necesidades de la organización; no constituyen una receta única de implementación.",
+      "enfoque_docente": "El docente corrige expresamente la idea de que ITIL impone una metodología rígida. Puede guiar la implementación, pero no obliga a todas las empresas a seguir un flujo idéntico.",
+      "ejemplos_clase": [
+        {"caso": "Frameworks de desarrollo", "idea": "La comparación con una biblioteca reutilizable ilustra aprovechar conocimiento existente en vez de empezar de cero."},
+        {"caso": "Carrera de automóviles, ejemplo del material", "idea": "Se observan prácticas que producen mejores resultados y se adaptan buscando mejorar el desempeño."}
+      ],
+      "aplicacion": "Describir el contexto del servicio y justificar qué prácticas se adoptarán y cómo se ajustarán. Evitar afirmar que usar ITIL garantiza por sí solo el éxito.",
+      "complemento": {"tipo": "precision_conceptual", "texto": "Un marco puede contener recomendaciones y guías sin ser una obligación legal ni una metodología rígida. La comparación oral con ISO no significa que todas las normas ISO dicten procedimientos operativos idénticos. Si una actividad exige una norma concreta, revisar sus requisitos por separado."},
+      "referencias_clase": ["01:37:00-01:43:50", "01:45:00-02:00:50"]
+    },
+    {
+      "id": "GSTI-S02-T03",
+      "tema": "Servicio, valor, cliente, usuario y proveedor",
+      "resumen": "El servicio se evalúa por su utilidad y por el resultado que facilita. El proveedor presta el servicio; el usuario lo utiliza. En clase se diferencia al usuario del cliente que adquiere o solicita la prestación.",
+      "enfoque_docente": "Mirar la experiencia de quien recibe y usa el servicio, no solo el funcionamiento del equipo. Una atención accesible y un sistema intuitivo ayudan a obtener el valor esperado.",
+      "ejemplos_clase": [
+        {"caso": "Compra y uso de una laptop", "idea": "La venta no termina la relación: instalación, licencias, orientación y soporte afectan la experiencia del usuario."}
+      ],
+      "aplicacion": "Identificar proveedor, cliente y usuarios reales del caso, qué resultado necesitan y cómo sabrán si el servicio les sirve.",
+      "complemento": {"tipo": "aclaracion_didactica", "texto": "No reducir el valor a satisfacción o ventas: también puede incluir continuidad, tiempo ahorrado o menor riesgo. Cliente y usuario pueden coincidir, pero no siempre. La compra es una simplificación de clase; conviene identificar además quién define las necesidades y quién autoriza el presupuesto."},
+      "referencias_clase": ["00:27:00-00:28:40", "00:53:00-01:03:20", "01:35:00-01:36:40"]
+    },
+    {
+      "id": "GSTI-S02-T04",
+      "tema": "Incidentes, soluciones alternativas y continuidad",
+      "resumen": "Una interrupción no planificada requiere recuperar el servicio y reducir el impacto. Un workaround permite continuar temporalmente mientras se atiende la falla. La contingencia prepara respuestas para sostener o recuperar actividades críticas.",
+      "enfoque_docente": "El objetivo no es prometer que nunca ocurrirán fallas, sino reducir su efecto y restablecer el servicio con rapidez y orden.",
+      "ejemplos_clase": [
+        {"caso": "Impresora de Recursos Humanos", "idea": "Usar temporalmente la impresora de un área cercana permite continuar el trabajo; luego debe atenderse la falla original."},
+        {"caso": "Interrupción de servicios Microsoft", "idea": "El docente usa la recuperación progresiva para explicar preparación y restablecimiento; no se confirma aquí la fecha ni la causa del incidente narrado."}
+      ],
+      "aplicacion": "Explicar servicio afectado, impacto, alternativa temporal, responsables de recuperación y seguimiento necesario.",
+      "complemento": {"tipo": "precision_conceptual", "texto": "No todo evento es un incidente: el incidente implica interrupción o reducción de calidad. La gestión de incidentes restaura el servicio; la de problemas investiga causas o causas potenciales. Un incidente no se convierte automáticamente en problema solo por repetirse. La alternativa temporal no demuestra que la causa esté resuelta."},
+      "referencias_clase": ["00:20:30-00:27:00", "02:13:00-02:14:50"]
+    },
+    {
+      "id": "GSTI-S02-T05",
+      "tema": "Tercerización, arrendamiento y costo total de TI",
+      "resumen": "La tercerización encarga actividades a un proveedor externo. El arrendamiento permite utilizar equipamiento bajo contrato. Comparar alternativas exige considerar operación, soporte y personas, además de la compra o el salario.",
+      "enfoque_docente": "El costo visible es solo una parte: incorporar licencias, instalación, capacitación, seguridad, reemplazos, mantenimiento y retiro de activos. Evaluar si se necesita personal propio permanente o acceso a especialistas según la operación.",
+      "ejemplos_clase": [
+        {"caso": "Iceberg de costos", "idea": "La adquisición es visible, pero hay gastos de operación y sostenimiento que también deben compararse."},
+        {"caso": "Grupo FG y soporte de laptops", "idea": "Los videos y ejemplos muestran contratos de equipamiento y soporte que pueden incluir renovación, asistencia y personal de respaldo."}
+      ],
+      "aplicacion": "Comparar opciones en el mismo horizonte y con el mismo alcance de servicio. Detallar qué incluye el contrato y quién asume cada responsabilidad.",
+      "complemento": {"tipo": "precision_didactica", "texto": "Arrendar equipos y tercerizar soporte son decisiones distintas, aunque un contrato pueda combinarlas. La tercerización no garantiza menor costo ni transfiere toda responsabilidad. Los porcentajes del iceberg y los salarios citados son ejemplos de la sesión, no parámetros universales. El video sobre legislación mexicana no define obligaciones peruanas."},
+      "referencias_clase": ["00:28:00-01:00:40"]
+    },
+    {
+      "id": "GSTI-S02-T06",
+      "tema": "SLA, mesa de servicios y escalamiento",
+      "resumen": "Un SLA es un acuerdo de nivel de servicio que hace explícita la atención esperada. La sesión vincula cobertura, reemplazos de personal y respaldo de equipos con el cumplimiento del servicio contratado.",
+      "enfoque_docente": "El usuario no debería quedar desatendido por ausencias o fallas si el acuerdo requiere continuidad. El proveedor debe organizar recursos y especialistas para sostener la cobertura pactada.",
+      "ejemplos_clase": [
+        {"caso": "Punto de atención crítico", "idea": "Si se requiere atención continua, prever quién cubre ausencias y qué respaldo mantiene el servicio."},
+        {"caso": "Atención remota de una laptop", "idea": "Resolver casos básicos y derivar dificultades que requieren especialización."}
+      ],
+      "aplicacion": "Precisar servicio, horario, tiempos de respuesta y recuperación, prioridades, medición y responsabilidades, según la consigna.",
+      "complemento": {"tipo": "correccion_conceptual", "texto": "Service desk no significa simplemente soporte de segundo nivel: es el punto de contacto entre proveedor y usuarios. Los niveles de especialización dependen de la organización. Tampoco un SLA supone atención 24/7 para todos los servicios; la cobertura debe acordarse.", "fuentes": ["MESA_SERVICIOS"]},
+      "referencias_clase": ["00:03:00-00:05:30", "00:55:00-01:00:00", "01:10:00-01:16:40"]
+    },
+    {
+      "id": "GSTI-S02-T07",
+      "tema": "Diferencia entre ITIL v3 e ITIL 4",
+      "resumen": "La comparación de clase presenta v3 mediante el ciclo de vida del servicio: estrategia, diseño, transición, operación y mejora continua. ITIL 4 organiza su enfoque alrededor del sistema de valor del servicio y de prácticas de gestión.",
+      "enfoque_docente": "Distinguir los 26 procesos de la comparación con v3 de las 34 prácticas de ITIL 4. La referencia central del material del curso es ITIL 4, aunque se menciona una versión posterior.",
+      "ejemplos_clase": [
+        {"caso": "Preguntas de repaso", "idea": "El docente comprueba que el alumnado diferencie el número de procesos de v3 y el número de prácticas de ITIL 4."}
+      ],
+      "aplicacion": "Indicar qué versión se está usando y no mezclar sus diagramas, cantidades o terminología.",
+      "complemento": {"tipo": "precision_conceptual_y_temporal", "texto": "ITIL 4 amplía la mirada más allá de procesos; no significa que desaparezca la necesidad de diseñarlos. La referencia oral a que ITIL 4 ya no existe no debe tomarse literalmente: PeopleCert indica que continúa disponible durante la introducción gradual de Version 5. Esta guía conserva el enfoque de ITIL 4 de la clase, sin actualizarlo silenciosamente a otra versión.", "fuentes": ["PRACTICAS", "VERSIONES"], "fecha_consulta": "2026-11-17"},
+      "referencias_clase": ["01:59:00-02:06:50", "02:10:00-02:14:50", "02:24:00-02:26:50"]
+    },
+    {
+      "id": "GSTI-S02-T08",
+      "tema": "Sistema de valor del servicio y cadena de valor",
+      "resumen": "El sistema de valor del servicio, SVS, relaciona oportunidades y demanda con la creación de valor. Comprende principios guía, gobierno, cadena de valor del servicio, prácticas y mejora continua.",
+      "enfoque_docente": "La cadena de valor está dentro del sistema, no es todo el sistema. Los componentes deben combinarse para que el trabajo tecnológico produzca valor para las partes interesadas.",
+      "ejemplos_clase": [
+        {"caso": "Lectura del diagrama SVS", "idea": "La demanda y las oportunidades son entradas; la coordinación de componentes permite generar valor como resultado."}
+      ],
+      "aplicacion": "Relacionar una necesidad del caso con la respuesta del servicio, las prácticas participantes y el resultado esperado por los interesados.",
+      "complemento": {"tipo": "precision_didactica", "texto": "No equiparar automáticamente la cadena de valor de ITIL 4 con las cinco fases del ciclo de vida de v3. Tampoco basta entregar una propuesta para demostrar valor: hay que considerar el resultado obtenido con el consumidor. La clase presenta el SVS de forma general, sin desarrollar cada flujo de valor."},
+      "referencias_clase": ["02:01:00-02:06:50", "02:10:00-02:12:30"]
+    },
+    {
+      "id": "GSTI-S02-T09",
+      "tema": "Cuatro dimensiones de la gestión de servicios",
+      "resumen": "Organizaciones y personas; información y tecnología; socios y proveedores; flujos de valor y procesos. Las cuatro deben considerarse de forma conjunta al diseñar, operar y mejorar el servicio.",
+      "enfoque_docente": "Relacionarlas con factores externos económicos, sociales, tecnológicos, ecológicos y políticos que afectan el contexto y las restricciones.",
+      "ejemplos_clase": [
+        {"caso": "Contratación de soporte, conexión didáctica con el ejemplo de clase", "idea": "El caso permite observar personal y reemplazos, equipos e información, proveedor contratado y flujo de atención. Esta lectura conjunta es una síntesis de los bloques de la sesión."}
+      ],
+      "aplicacion": "Comprobar que una propuesta no atienda solo equipos y software: explicar también personas, relaciones con proveedores y forma de trabajar.",
+      "complemento": {"tipo": "aclaracion_didactica", "texto": "Son perspectivas simultáneas, no cuatro etapas consecutivas. Los factores legales también pueden condicionar el servicio; cualquier obligación específica requiere una fuente vigente y pertinente al caso."},
+      "referencias_clase": ["02:07:00-02:08:50", "02:21:00-02:22:30"]
+    },
+    {
+      "id": "GSTI-S02-T10",
+      "tema": "Siete principios guía y pensamiento holístico",
+      "resumen": "Centrarse en el valor; empezar donde se está; progresar iterativamente con retroalimentación; colaborar y promover visibilidad; pensar y trabajar holísticamente; mantenerlo simple y práctico; optimizar y automatizar.",
+      "enfoque_docente": "La explicación más desarrollada es la holística: coordinar áreas y evaluar efectos sobre todo el servicio, evitando que una solución local perjudique al conjunto.",
+      "ejemplos_clase": [
+        {"caso": "Organización como un cuerpo", "idea": "Las partes dependen unas de otras. Cumplir la meta de un área sin atender el efecto en otras puede dañar el resultado global."}
+      ],
+      "aplicacion": "Elegir los principios pertinentes y describir decisiones concretas del caso, en lugar de enumerarlos sin explicación.",
+      "complemento": {"tipo": "aclaracion_didactica", "texto": "Se normaliza interactiva como iterativa. Empezar donde se está supone examinar lo que ya funciona; optimizar y automatizar supone revisar el trabajo antes de automatizarlo. Estas son orientaciones de aplicación, no ejemplos nuevos atribuidos al docente.", "fuentes": ["PRINCIPIOS"]},
+      "referencias_clase": ["02:14:50-02:20:50"]
+    },
+    {
+      "id": "GSTI-S02-T11",
+      "tema": "Prácticas, mejora continua y condiciones de adopción",
+      "resumen": "Una práctica combina recursos organizacionales para realizar trabajo o alcanzar un objetivo. La clase agrupa las 34 prácticas de ITIL 4 en gestión general, gestión de servicios y gestión técnica: 14, 17 y 3, respectivamente.",
+      "enfoque_docente": "La mejora es continua y necesita compromiso, cultura, herramientas y capacidad de trabajo. Adoptar el marco puede exigir tiempo y recursos; los beneficios no aparecen por nombrar prácticas.",
+      "ejemplos_clase": [
+        {"caso": "Equipo sobrecargado y pocas herramientas", "idea": "La rutina puede impedir mejorar si no se asignan recursos y apoyo a la transformación."}
+      ],
+      "aplicacion": "Escoger las prácticas que responden al problema, asignar responsables y explicar cómo se comprobará la mejora del servicio.",
+      "complemento": {"tipo": "precision_conceptual", "texto": "Una práctica no equivale a un procedimiento ni a un proceso aislado: incluye personas, responsabilidades, tecnología, conocimiento y comunicación. No es necesario aplicar las 34 a la vez. La sesión las introduce y clasifica, pero no desarrolla su catálogo completo.", "fuentes": ["PRACTICAS"]},
+      "referencias_clase": ["02:05:00-02:06:00", "02:21:00-02:26:50"]
+    }
+  ],
+  "ruta_para_aplicar": [
+    "Identificar el servicio, sus consumidores y el resultado que necesitan.",
+    "Describir el problema y su impacto en el negocio o en la experiencia del usuario.",
+    "Revisar personas, tecnología, proveedores y flujo de trabajo.",
+    "Seleccionar principios y prácticas pertinentes, con acuerdos y responsabilidades explícitos.",
+    "Comparar costos y capacidades cuando se evalúe una prestación interna o tercerizada.",
+    "Medir el resultado del servicio y ajustar la propuesta mediante retroalimentación."
+  ],
+  "precauciones_de_la_fuente": [
+    "ITIL aparece como ETIL o TIL; COBIT como COVID; help desk y service desk presentan variantes de reconocimiento. Se normalizan los términos sin modificar la transcripción.",
+    "La entrevista inicial habla de versiones y enfoques de su propio momento. No mezclar automáticamente ese material con ITIL 4 ni usarlo como orientación actual sobre certificaciones.",
+    "Los videos de arrendamiento y outsourcing son material de apoyo; sus promesas comerciales no garantizan continuidad ni ahorro en otro contrato.",
+    "No se confirman en esta guía precios de certificación, salarios, fechas de versiones, requisitos laborales ni causas de caídas de servicios citadas oralmente."
+  ],
+  "fuentes_complementarias": [
+    {"id": "MESA_SERVICIOS", "autor": "PeopleCert", "titulo": "ITIL 4 Practitioner Service Desk", "url": "https://www.peoplecert.org/browse-certifications/it-governance-and-service-management/itil-1/itil4-practices-service-desk-3706/"},
+    {"id": "PRACTICAS", "autor": "Adam Griffith, PeopleCert", "titulo": "ITIL 4 Management Practices 2023", "url": "https://www.peoplecert.org/news-and-announcements/2023/itil-4-management-practices-2023"},
+    {"id": "PRINCIPIOS", "autor": "PeopleCert", "titulo": "Material de presentación con los siete principios guía de ITIL 4", "url": "https://www.peoplecert.org/news-and-announcements/2024/-/media/2048efb812304872960038ec981a791a.ashx"},
+    {"id": "VERSIONES", "autor": "PeopleCert", "titulo": "Understanding the evolution of ITIL", "url": "https://www.peoplecert.org/itil-version-5-explained"}
+  ]
+}
