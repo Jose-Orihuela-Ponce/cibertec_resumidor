@@ -38,9 +38,9 @@ ESTADO_PROYECTO.md                       Avances y pendientes para retomar el tr
 
 Git conserva el código, las transcripciones archivadas en `cursos/`, sus guías teóricas y `ESTADO_PROYECTO.md`. Las transcripciones de consulta ajenas a los cursos se guardan en `transcripciones/`. El marcador `.gitkeep` conserva `audios/` para grabaciones nuevas.
 
-Las actividades de `Tareas/`, los PDF y documentos de Office, las grabaciones, los auxiliares de `audios/`, los temporales y `.env` son archivos locales. `ESTADO_PROYECTO.md` conserva las referencias a las actividades, las entregas y los pendientes. Las rutas de materiales locales se resuelven en la máquina principal. Si necesitas uno en otra PC, copia únicamente ese archivo y conserva su ruta relativa.
+`Tareas/` conserva las consignas, los PDF y Word, el código, los archivos de requisitos y los recursos de documentación. `ESTADO_PROYECTO.md` registra las entregas y pendientes. Los entornos virtuales, las dependencias instaladas y las cachés se excluyen a cualquier profundidad. En otra PC, recrea el entorno de cada actividad e instala las dependencias indicadas en su documentación o en `requirements.txt`, cuando exista.
 
-Algunos PDF y Word de actividades se incluyeron en commits antiguos. Para clonar solo la versión actual y evitar descargar esos commits, usa `git clone --depth 1 https://github.com/Jose-Orihuela-Ponce/cibertec_resumidor.git`.
+Los datos locales CSV y Parquet de las tareas, los binarios, los manuales PDF de `cursos/`, las grabaciones, los temporales y `.env` se conservan localmente. Usa la fuente o el comando de descarga indicado en la actividad cuando esté disponible. También puedes copiar los datos necesarios desde la máquina principal.
 
 ## Requisitos
 

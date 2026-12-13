@@ -2,7 +2,7 @@
 
 ## Disponibilidad al clonar el repositorio
 
-Las transcripciones archivadas y las guías teóricas acompañan al repositorio. Todas las rutas bajo `Tareas/` se refieren a materiales de la máquina principal. Los PDF de manuales y recursos dentro de `cursos/` también son locales. Las entradas siguientes conservan el avance y el estado de las entregas para retomarlas en otra PC. Si se necesita un archivo de trabajo, se puede copiar individualmente desde la máquina principal.
+Las transcripciones y las guías teóricas acompañan al repositorio, junto con los PDF, Word, código y materiales de documentación de `Tareas/`. Los entornos virtuales, dependencias instaladas, cachés, datos CSV y Parquet, binarios y manuales PDF de `cursos/` se conservan en la máquina principal. Las entradas siguientes registran el avance y el estado de las entregas para retomarlas en otra PC.
 
 ## Procesos: revisión de coherencia del proyecto Alicorp y consigna de Actividad 6, 10 de diciembre de 2026
 

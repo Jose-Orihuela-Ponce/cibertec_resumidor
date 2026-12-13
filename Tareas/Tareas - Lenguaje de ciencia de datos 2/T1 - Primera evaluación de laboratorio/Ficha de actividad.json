@@ -1,0 +1,125 @@
+{
+  "version": 1,
+  "curso": "Lenguaje de ciencia de datos 2",
+  "codigo_curso": "5481",
+  "actividad": "Primera evaluación de laboratorio - T1",
+  "docente": "Alex Javier Tomaylla Castillo",
+  "fecha_documento": "2026-11-21",
+  "duracion_minutos": 90,
+  "grupo_en_plantilla": "01",
+  "modalidad": "No declarada expresamente; campo singular Alumno (a).",
+  "consigna": {
+    "archivo": "Evaluacion_T1.pdf",
+    "paginas": 4,
+    "sha256": "a0e1f9ba5409a4d20a8266bdc3ce481ed704fe60e233419608c65c2b010082b9",
+    "revision": "Texto completo extraído con pypdf; cuatro páginas renderizadas con Poppler e inspeccionadas visualmente."
+  },
+  "habilitada_segun_usuario": true,
+  "plazo_entrega": null,
+  "plataforma_entrega": null,
+  "formato_empaquetado_entrega": null,
+  "preguntas": [
+    {
+      "numero": 1,
+      "puntaje": 5,
+      "tema": "Ingesta API REST a Parquet",
+      "requisitos": [
+        "Python requests; GET https://fakestoreapi.com/products; comprobar 200 o raise_for_status y manejar errores con código HTTP.",
+        "Bearer Token u OAuth 2.0; cabecera Authorization: Bearer <token> u obtención configurable.",
+        "Parsear lista JSON; normalizar campos reales como id, title a nombre, price float, category e image.",
+        "Almacenar resultado en Parquet; pandas y pyarrow son ejemplos."
+      ],
+      "opcional": "PyJWT para generar/validar JWT HS256 con expiración de 60 minutos UTC. No confundir generación local con autenticación aceptada por servidor.",
+      "rubrica_maxima": "Consumo correcto, autenticación, normalización JSON y almacenamiento Parquet."
+    },
+    {
+      "numero": 2,
+      "puntaje": 8,
+      "tema": "Scraping estático y automatización",
+      "requisitos": [
+        "requests y BeautifulSoup: titulares h2 y h3 de https://peru21.pe/ultimas-noticias/, User-Agent, Accept-Language en español y listado numerado en consola.",
+        "Pausa: texto dice 3 segundos, ejemplo dice time.sleep(2); discrepancia por aclarar.",
+        "Selenium: XE https://www.xe.com/currencyconverter/ o formulario equivalente; monto no fijado; USD a PEN, WebDriverWait, activar conversión, esperar resultado, captura tipo_cambio.png y driver.quit()."
+      ],
+      "rubrica_adicional": [
+        "Headers y timeout",
+        "Logs de actividades",
+        "Automatización y exportación de datos procesados"
+      ],
+      "discrepancia": "Enunciado pide combinar ambas técnicas; rúbrica dice BeautifulSoup o Selenium. Cubrir ambos apartados para cumplir el enunciado. Formato de exportación de titulares no especificado."
+    },
+    {
+      "numero": 3,
+      "puntaje": 7,
+      "tema": "Limpieza, TF-IDF y agrupamiento",
+      "requisitos": [
+        "Crear productos.csv con columna producto y variaciones de escritura, tildes y espacios dobles.",
+        "pd.read_csv; fillna(\"\"); normalización mínima de espacios y minúsculas según corresponda.",
+        "TfidfVectorizer(analyzer=\"char\", ngram_range=(2,4)); mostrar X.shape.",
+        "KMeans(n_clusters=2, random_state=42); columna cluster e inercia kmeans.inertia_.",
+        "Ordenar por cluster; mostrar registros y conteos por cluster; exportar productos_clusterizados.csv."
+      ],
+      "rubrica": "Genérica de integración y limpieza; no exige expresamente eliminar duplicados ni unir fuentes adicionales. Conservar los registros para mostrar su agrupamiento."
+    }
+  ],
+  "materiales_disponibles": [
+    "cursos/Lenguaje de ciencia de datos 2/Semana 01 - Temas y guía de aplicación.json",
+    "cursos/Lenguaje de ciencia de datos 2/Semana 01 - Ingesta de datos desde API REST.txt"
+  ],
+  "cobertura_materiales": "Semana 1 aporta base de API, JSON, autenticación, normalización y Parquet; autenticación práctica, normalización y almacenamiento quedaron pendientes al cierre. No hay material procesado de scraping, Selenium o TF-IDF/KMeans.",
+  "estado": {
+    "consigna_recibida": true,
+    "consigna_revisada": true,
+    "solucion_preparada": true,
+    "solucion_ejecutada": true,
+    "envio_confirmado": true,
+    "calificacion_confirmada": false,
+    "solucion_verificada": true,
+    "actividad_cerrada_por_usuario": true,
+    "fecha_confirmacion_cierre": "2026-11-23"
+  },
+  "siguiente_paso": "Esperar nuevas actividades, calificación o retroalimentación. La T1 está entregada y cerrada según el usuario; no reabrir su preparación por pendientes administrativos históricos.",
+  "solucion": {
+    "fecha": "2026-11-22",
+    "archivos": [
+      "pregunta_1_api.py",
+      "pregunta_2_web.py",
+      "pregunta_3_limpieza.py"
+    ],
+    "entorno": ".venv (Python 3.14.0)",
+    "dependencias": "requirements.txt y requirements-lock.txt",
+    "guia": "LEEME.txt",
+    "resultados": "resultados/pregunta_1, resultados/pregunta_2 y resultados/pregunta_3",
+    "envio_confirmado": true,
+    "version_actual": "Ejemplos mínimos del 22/11/2026: P1 19 líneas, P2 42 líneas, P3 26 líneas. Ejecutados con resultados reales.",
+    "resultados_actuales": {
+      "pregunta_1": "20 productos en Parquet",
+      "pregunta_2": "12 titulares en CSV, log y tipo_cambio.png; 100 USD = 342.6958 PEN en el conversor de ejemplo",
+      "pregunta_3": "6 productos; matriz (6,163); inercia 2.320681848298927; grupos con 2 y 4 elementos"
+    },
+    "nota_envio": "El usuario confirmó la entrega de la T1; no identificó los archivos exactos ni el empaquetado presentado."
+  },
+  "decisiones_implementacion": [
+    "P1: login público de demostración, GET con Bearer y estado HTTP en consola, campos pedidos y price float, Parquet. Se omite manejo de errores por instrucción expresa del usuario aunque lo pide la consigna.",
+    "P2: headers completos de navegador, timeout, h2/h3 con enlace, CSV y log exigidos por rúbrica; pausa de 3 segundos. Selenium en UnitConverters USD a PEN, monto 100, espera explícita, botón Convert, captura y quit. Sin parámetros ni lógica de contingencia.",
+    "P3: cada ejecución crea el CSV de seis ejemplos, normaliza nulos, minúsculas y espacios; conserva tildes. TF-IDF char (2,4), KMeans(2,random_state=42), orden, inercia, conteos y CSV. Sin columnas adicionales ni métricas JSON.",
+    "Se desinstaló python-dotenv y se actualizaron requirements y lock. Se eliminaron .env.example, registro auxiliar de verificación, __pycache__ y los resultados adicionales de las versiones anteriores. Se conserva .cache de Selenium para ejecutar el navegador."
+  ],
+  "preferencia_usuario_codigo": "Solo ejemplos directos con lo exigido por pregunta; sin try/except, validaciones, pruebas implementadas ni resultados auxiliares. Dependencias estrictamente necesarias.",
+  "confirmacion_envio": {
+    "fuente": "Confirmación expresa del usuario en el chat.",
+    "fecha_confirmacion": "2026-11-23",
+    "declaracion": "La T1 de los tres cursos se ha presentado esta semana, ya están entregadas. Hasta el día de hoy están cerradas todas las actividades enviadas.",
+    "fecha_efectiva_envio": null,
+    "archivo_exacto_presentado": null,
+    "formato_presentado": null
+  },
+  "observaciones_previas_a_entrega": [
+    "Confirmar cierre y hora límite en aula virtual; fecha de portada no demuestra plazo de entrega.",
+    "Confirmar formato de presentación: .py o notebook, archivos de resultados, capturas y empaquetado.",
+    "Aclarar pausa de 3 frente a 2 segundos."
+  ],
+  "pendientes": [
+    "Esperar calificación o retroalimentación y nuevas actividades; sin entregas pendientes al 23 de noviembre de 2026."
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "curso": "Gestión de procesos de negocio",
+  "actividad": "Actividad 4 - semana 4",
+  "fuente": "GPN_5442_Semana4_Actividad4_Blackboard.pdf",
+  "objetivo": "Ampliar el documento del mismo proyecto con Fase C: arquitectura de datos y aplicaciones, coherente con el TO BE de Fase B.",
+  "modalidad": "Mismo grupo de 3 a 5 integrantes con coordinador.",
+  "entrega": {
+    "plataforma": "Blackboard",
+    "formato": "Un único Word o PDF, documento completo",
+    "responsable": "Coordinador",
+    "fecha_en_pdf": "lunes 30 de noviembre, 23:59",
+    "año": "No indicado en PDF; 2026 coherente con calendario y contexto",
+    "estado": "Entregada, confirmado por el usuario el 2 de diciembre de 2026; fecha efectiva y archivo presentado no precisados."
+  },
+  "productos": [
+    {
+      "nombre": "Nivel conceptual de datos",
+      "minimo": "Cinco entidades, dueño, fuente actual y política de seguridad o calidad; si hay datos personales, protección según Ley 29733.",
+      "peso": "10%"
+    },
+    {
+      "nombre": "Diagrama lógico de datos",
+      "minimo": "Cinco tablas, campos principales, llave primaria y relaciones; soporta TO BE de fase B.",
+      "peso": "15%"
+    },
+    {
+      "nombre": "Fases de datos",
+      "minimo": "Cuadro AS IS y TO BE de cinco columnas: fuentes; extracción, transformación y carga; almacenamiento; agregación; visualización.",
+      "peso": "15%"
+    },
+    {
+      "nombre": "Brechas de datos",
+      "minimo": "Textos AS IS, TO BE y proyecto tecnológico y matriz eliminar, implementar, mejorar o mantener.",
+      "peso": "10%"
+    },
+    {
+      "nombre": "Componentes de aplicaciones AS IS",
+      "minimo": "Inventario de aplicaciones y herramientas actuales, código único, nombre y uso.",
+      "peso": "10%"
+    },
+    {
+      "nombre": "Diagramas de aplicaciones",
+      "minimo": "Relaciones entre aplicaciones, usuarios y datos en AS IS y TO BE; capas de presentación, proceso y datos en TO BE.",
+      "peso": "15%"
+    },
+    {
+      "nombre": "Casos de uso de aplicaciones",
+      "minimo": "Al menos dos actores frente a aplicaciones TO BE.",
+      "peso": "10%"
+    },
+    {
+      "nombre": "Brechas de aplicaciones",
+      "minimo": "Textos AS IS, TO BE y proyecto, matriz y justificación de tres a cinco líneas para comprar, suscribir o construir.",
+      "peso": "15%"
+    }
+  ],
+  "continuidad": "Misma empresa, proceso y proyecto; integrar fase C después de fase B y observaciones de Actividad 3. Modelo GymFit, manual páginas 57-74.",
+  "clase": "En el cierre la docente cree que el plazo es viernes y agradece entrega viernes o sábado; el PDF fija lunes 30 de noviembre a las 23:59. Comprobar Blackboard si hay cambios posteriores; la clase no confirma prórroga.",
+  "pendientes": [
+    "Aplicar y verificar las observaciones de la Actividad 4 en la siguiente entrega.",
+    "Consultar la consigna archivada de T2 y verificar si se publicó una rúbrica con puntajes.",
+    "Confirmar calificación."
+  ],
+  "preparacion": "Documento integrado corregido con retroalimentación de Actividad 3, Word y PDF de 13 páginas. Entrega confirmada por el usuario; retroalimentación de Actividad 4 archivada por separado. Calificación no confirmada."
+}

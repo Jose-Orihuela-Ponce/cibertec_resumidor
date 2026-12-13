@@ -1,0 +1,1 @@
+# El script usa la biblioteca estándar de Python. No requiere paquetes de pip.

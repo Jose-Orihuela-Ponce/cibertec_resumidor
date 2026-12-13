@@ -17,23 +17,21 @@ node_modules/
 .mypy_cache/
 .ruff_cache/
 .ipynb_checkpoints/
+.cache/
 
 # Grabaciones y archivos locales de trabajo
 /audios/*
 !/audios/.gitkeep
-/Tareas/
 /tmp/
 /.codex-attachments/
 
-# Materiales de referencia y entregables locales
-*.pdf
-*.doc
-*.docx
-*.xls
-*.xlsx
-*.ppt
-*.pptx
-*.drawio
+# Manuales del curso y archivos locales de ejecución de las tareas
+/cursos/**/*.pdf
+/Tareas/**/*.csv
+/Tareas/**/*.parquet
+/Tareas/**/*.exe
+/Tareas/**/*.zip
+/Tareas/**/*.log
 
 # Grabaciones de audio y video
 *.[mM]4[aAvV]

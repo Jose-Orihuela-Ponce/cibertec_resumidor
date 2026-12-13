@@ -1,0 +1,14 @@
+{
+  "actividad": "Actividad semana 3",
+  "curso": "Gestión de procesos de negocio",
+  "fuente": "Comentarios y notas de Blackboard transcritos por el usuario",
+  "calificacion": "18/20",
+  "comentario_docente": [
+    "Tu Fase B mantiene la precisión de las entregas anteriores. Los actores tienen funciones claras, el flujo incluye dos decisiones bien planteadas (documentación completa y conformidad de Sostenibilidad) y el dolor está marcado con color y con nota. El análisis de brechas es muy bueno: los párrafos AS IS, TO BE y proyecto son concretos y la matriz aplica correctamente las cuatro acciones. Es un acierto que presentes el modelo como hipótesis por validar.",
+    "Hay dos aspectos a mejorar.",
+    "El primero está en el flujo AS IS. El carril del Responsable de Compras no tiene ninguna actividad, solo una nota; si interviene para resolver excepciones, esa actividad debe dibujarse con su entrada y su salida. Lo mismo ocurre con el proveedor: aparece como pool, pero no se ve la actividad de subsanar la evidencia, que es justamente el reproceso que señalas como dolor.",
+    "El segundo son los casos de uso. Cada actor tiene un único caso, y uno de ellos (\"Revisar documentos y seguir pendientes\") junta dos acciones distintas. Separarlas y agregar los casos que hoy faltan, como registrar el resultado verificado o comunicar diferencias, dará un diagrama más fiel al flujo. En el mapa, la nota dice que Compras se conecta con Sostenibilidad, pero esa conexión no está dibujada.",
+    "Para la T2 sigue pendiente lo indicado en la T1: O1 aún dice \"medir la base en el mes 1\". Incorpora como línea base el 42.16% de volumen trazable que ya citas en el diagnóstico."
+  ],
+  "incorporacion": "Actividad 4, páginas 5 a 8 y 10. Modelos editables en Diagramas de Actividad 4."
+}

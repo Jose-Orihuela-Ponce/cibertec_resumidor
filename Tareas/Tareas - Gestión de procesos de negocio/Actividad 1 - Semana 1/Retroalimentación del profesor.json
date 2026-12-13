@@ -1,0 +1,34 @@
+{
+  "curso": "Gestión de procesos de negocio",
+  "semana": 1,
+  "actividad": 1,
+  "informe": "Actividad 1 - Informe presentado.pdf",
+  "autor": "Profesor del curso",
+  "texto_original": "Estimado José Alfredo:\n\nGracias por tu entrega. Tu documento es preciso y se apoya en datos verificables de la propia empresa, una base excelente para construir una arquitectura sobre información real.\n\nLa presentación describe bien los negocios de Alicorp, sus cuatro tipos de puntos de venta y su propósito, con la misión y la visión de su memoria. La estrategia funcional del área de compras está muy bien elegida y tiene un dato concreto: la evaluación del 100% de proveedores críticos y estratégicos en 2025. El FODA cumple con tres elementos por cuadrante y casi todos tienen cifras: más de 150 marcas, trazabilidad del 76%, 88% de plásticos con diseño reciclable, crecimiento del mercado de pastas y el peso de los alimentos fortificados o sin octógonos. La amenaza regulatoria del rotulado y la oportunidad del pedido en línea de las bodegas, respaldada en la encuesta de OSIPTEL, están bien elegidas. La cadena de valor tiene un ejemplo concreto en cada actividad primaria. Y el dolor es muy específico y medible: el 24% de la palma sin trazabilidad entre la finca y la extractora. Ubicarlo en la dimensión de datos, porque falta información de origen comprobable, es un diagnóstico muy acertado.\n\n**Hay algunos puntos por mejorar.** En varias frases quedaron espacios antes del punto (“acuicultura .”, “conveniencia .”, “ISO 9001 .”), como si se hubieran borrado las citas, y un corchete suelto en F2; coloca la referencia en el lugar de cada dato. La lista de fuentes no incluye el reporte donde aparecen el 76% de trazabilidad y el 100% de proveedores evaluados, que son las cifras centrales de tu trabajo; agrégalo con su enlace. Para la encuesta de OSIPTEL, cita el documento desde la página oficial del regulador. La estrategia competitiva se limita a la categoría de aceites; muestra primero cómo compite Alicorp en general y usa Primor y Tondero como ejemplo. En la cadena de valor, aclara si el procesamiento en Industrias del Espino es una operación de Alicorp o de otra empresa del mismo grupo económico, porque eso cambia los límites de tu proceso. Ten en cuenta también que el abastecimiento de palma corresponde a compras, una actividad de soporte, mientras que su recepción y almacenamiento son logística de entrada; precisa cuál es tu macroproceso. En el dolor, amplía a quién afecta: además de Compras y Sostenibilidad, considera a los clientes y mercados que exigen origen libre de deforestación y a los inversionistas.\n\n**Como aporte para tu proyecto**, te dejo tres pistas. Primero, en la industria de la palma se distinguen dos niveles de trazabilidad, hasta la extractora y hasta la plantación; tu 76% corresponde al segundo, el más difícil, porque implica a muchos productores pequeños. Investigar la certificación RSPO y las exigencias de los mercados sobre deforestación te dará el contexto regulatorio del problema. Segundo, piensa la solución como arquitectura de datos: un registro del origen de cada lote en la recepción, con la ubicación de la finca y el proveedor, vinculado a la evaluación de proveedores que ya hace Compras. Tercero, para que el proyecto sea manejable, acota el alcance a una zona de abastecimiento o a un grupo de proveedores, y define como objetivo subir el porcentaje de trazabilidad hasta una meta concreta en un plazo determinado.\n\nTe recuerdo que el proyecto del curso es grupal. Como **el Grupo 10&#x20;**&#x74;ambién está desarrollando Alicorp, te sugiero integrarte a ese equipo; coordínalo con el delegado del aula para que tu incorporación quede confirmada antes de la Actividad 2. Al sumarte, compartan tu análisis del abastecimiento de palma, porque puede enriquecer el trabajo del grupo y ayudarlos a definir juntos el macroproceso que desarrollarán.",
+  "anotaciones": [
+    {
+      "seccion": "Fuentes y redacción",
+      "resumen": "Reponer citas junto a los datos, corregir espacios antes del punto y el corchete en F2. Añadir el reporte con las cifras del 76% y el 100%, y citar la encuesta desde la página oficial de OSIPTEL."
+    },
+    {
+      "seccion": "Estrategia competitiva",
+      "resumen": "Describir cómo compite Alicorp en general y usar Primor y Tondero como ejemplos."
+    },
+    {
+      "seccion": "Cadena de valor",
+      "resumen": "Aclarar la relación con Industrias del Espino y delimitar el macroproceso entre compras y logística de entrada."
+    },
+    {
+      "seccion": "Problema y alcance",
+      "resumen": "Incluir a clientes, mercados e inversionistas entre los afectados. Distinguir trazabilidad hasta la extractora y hasta la plantación, revisar RSPO y los requisitos sobre deforestación, y acotar la propuesta a una zona o grupo de proveedores con meta y plazo."
+    },
+    {
+      "seccion": "Arquitectura de datos",
+      "resumen": "Registrar el origen de cada lote al recibirlo, con finca y proveedor, y vincularlo a la evaluación de proveedores de Compras."
+    },
+    {
+      "seccion": "Coordinación del proyecto grupal",
+      "resumen": "El profesor sugirió integrarse al Grupo 10, coordinar la incorporación con el delegado antes de la Actividad 2 y compartir el análisis del abastecimiento de palma."
+    }
+  ]
+}

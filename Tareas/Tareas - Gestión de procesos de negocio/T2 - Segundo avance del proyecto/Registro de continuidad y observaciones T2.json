@@ -1,0 +1,422 @@
+{
+  "curso": "Gestión de Procesos de Negocio",
+  "proyecto": "Trazabilidad del aceite de palma en Alicorp",
+  "actualizado": "2026-12-03",
+  "uso": "Punto de partida para la Actividad 5. Leer primero este registro, luego la consigna vigente y el Word integrado de la T2. Las páginas se refieren al PDF T2 de 13 páginas.",
+  "avance_vigente": {
+    "id": "T2",
+    "carpeta": "Tareas/Tareas - Gestión de procesos de negocio/T2 - Segundo avance del proyecto",
+    "word": {
+      "archivo": "T2_Grupo 1_Alicorp.docx",
+      "sha256": "387FF0289C169BB75E8A9DAF1AA5A725FAACB88FBACC7E15E7638E3349905404"
+    },
+    "pdf": {
+      "archivo": "T2_Grupo 1_Alicorp.pdf",
+      "sha256": "DC4EF7EB58B8E0BA686D9DC36BFF6FDEBFE13B475FD6DECDFB02A6F1A43AD378",
+      "paginas": 13
+    },
+    "consigna": "Consigna T2.md",
+    "diagramas": "Diagramas",
+    "alcance_documental": "Diagnóstico estratégico, Fase Preliminar, Fase A de visión, Fase B de negocio y Fase C de datos y aplicaciones. T2 es una evaluación integradora, sin productos de Fase D ni E.",
+    "estado": "Preparada y revisada, incluida la aclaración posterior de A02 y A03. El usuario confirmó el 3 de diciembre que ya se entregó y está en espera de revisión. No indicó el archivo exacto presentado ni la fecha efectiva de envío. Calificación y retroalimentación pendientes.",
+    "fecha_limite": {
+      "fecha": "2026-12-04",
+      "hora": null,
+      "fuente": "Confirmada por el usuario. La consigna indica un PDF, por el coordinador, en Blackboard."
+    },
+    "caratula": {
+      "grupo": "1, conservado del avance anterior",
+      "integrantes": [
+        "José Alfredo Orihuela Ponce"
+      ],
+      "coordinador": "José Alfredo Orihuela Ponce",
+      "seccion": null,
+      "aclaracion": "El usuario confirmó que trabaja solo. El 5442 figura junto al curso y no se ha confirmado como sección."
+    },
+    "mapa_t2": [
+      {
+        "paginas": [
+          1,
+          2
+        ],
+        "contenido": "Carátula e índice"
+      },
+      {
+        "paginas": [
+          3,
+          4,
+          5
+        ],
+        "contenido": "Diagnóstico estratégico, Fase Preliminar y Fase A, respectivamente"
+      },
+      {
+        "paginas": [
+          6,
+          7,
+          8
+        ],
+        "contenido": "Fase B: actores y BPMN, casos de uso de negocio y mapa, brechas y matriz de objetivos versus procesos"
+      },
+      {
+        "paginas": [
+          9,
+          10
+        ],
+        "contenido": "Fase C, datos: entidades y modelo lógico, recorrido del dato, brechas y medición"
+      },
+      {
+        "paginas": [
+          11,
+          12
+        ],
+        "contenido": "Fase C, aplicaciones: inventario y diagramas AS IS y TO BE, casos de uso, brechas y decisión de construir"
+      },
+      {
+        "paginas": [
+          13
+        ],
+        "contenido": "Fuentes enlazadas"
+      }
+    ]
+  },
+  "historial_y_fuentes_docentes": [
+    {
+      "hito": "Actividad 1",
+      "producto": "Diagnóstico estratégico",
+      "nota": "15/20",
+      "feedback": "Tareas/Tareas - Gestión de procesos de negocio/Actividad 1 - Semana 1/Retroalimentación del profesor.json"
+    },
+    {
+      "hito": "Actividad 2",
+      "producto": "Fase Preliminar y Fase A",
+      "nota": "16/20",
+      "feedback": "Tareas/Tareas - Gestión de procesos de negocio/Actividad 2 - Semana 2/Retroalimentación del profesor.json"
+    },
+    {
+      "hito": "T1",
+      "producto": "Primer avance integrado de actividades 1 y 2",
+      "nota": "18/20",
+      "feedback": "Tareas/Tareas - Gestión de procesos de negocio/Actividad 3/Retroalimentación del profesor.json",
+      "tipo_evidencia": "Referencia indirecta. El comentario de Actividad 3 reproduce el pedido sobre O1 y el de Actividad 4 dice que se atendieron las observaciones de la T1. No se dispone del texto íntegro de la T1."
+    },
+    {
+      "hito": "Actividad 3",
+      "producto": "Fase B de Arquitectura de Negocio",
+      "nota": "18/20",
+      "feedback": "Tareas/Tareas - Gestión de procesos de negocio/Actividad 3/Retroalimentación del profesor.json"
+    },
+    {
+      "hito": "Actividad 4",
+      "producto": "Fase C de Arquitectura de Datos y Aplicaciones, con avances previos integrados. El usuario confirmó la entrega.",
+      "nota": null,
+      "feedback": "Tareas/Tareas - Gestión de procesos de negocio/Actividad 4/Retroalimentación del profesor.json"
+    },
+    {
+      "hito": "T2",
+      "producto": "Segundo avance integrado de las cuatro actividades y las observaciones conocidas",
+      "nota": null,
+      "feedback": null
+    }
+  ],
+  "resoluciones": [
+    {
+      "origen": "Actividad 1",
+      "observacion": "Reponer citas locales, retirar errores de puntuación y corchete de F2, citar reporte de trazabilidad y proveedores y usar fuente oficial de OSIPTEL.",
+      "aplicacion": "La T2 conserva FODA con citas, el 100 % de proveedores críticos y estratégicos evaluados, 76,18 % de trazabilidad finca–extractora y la referencia oficial de OSIPTEL. La T2 añadió una cita explícita a F1, más de 150 marcas.",
+      "estado": "aplicada",
+      "paginas": [
+        3,
+        13
+      ]
+    },
+    {
+      "origen": "Actividad 1",
+      "observacion": "Describir primero la estrategia competitiva de Alicorp y usar Primor y Tondero como ejemplos.",
+      "aplicacion": "Mantiene separadas las estrategias corporativa, competitiva y funcional. La competitiva explica marcas, precios y distribución a nivel empresa.",
+      "estado": "aplicada",
+      "paginas": [
+        3
+      ]
+    },
+    {
+      "origen": "Actividades 1 y 2",
+      "observacion": "Aclarar Industrias del Espino, ubicar compras y separar recepción y almacenamiento.",
+      "aplicacion": "Industrias del Espino es subsidiaria con personalidad jurídica propia, fuera de este tramo interno. Compras es apoyo y se conecta con Recepción, que corresponde a logística de entrada.",
+      "estado": "aplicada",
+      "paginas": [
+        3,
+        7
+      ]
+    },
+    {
+      "origen": "Actividad 1",
+      "observacion": "Precisar a quién afecta la falta de origen, distinguir niveles de trazabilidad, acotar el piloto y fijar metas.",
+      "aplicacion": "D2 centra el problema en comprobar el lote recibido. Se distinguen el recorrido finca–extractora y la trazabilidad a polígono, con universos distintos. Se incluyen Compras, Sostenibilidad, clientes e inversionistas. El piloto delimita lugar, proveedores propuestos y seis meses. La Fase A fija tres metas.",
+      "estado": "aplicada",
+      "paginas": [
+        3,
+        5,
+        10
+      ]
+    },
+    {
+      "origen": "Actividad 1",
+      "observacion": "Vincular el registro de proveedor y origen por lote con la evaluación de proveedores.",
+      "aplicacion": "El expediente guarda proveedor, extractora, parcelas y evidencias. Compras puede usar el resultado para su evaluación vigente de proveedores, fuera del alcance operativo del módulo.",
+      "estado": "aplicada",
+      "paginas": [
+        4,
+        8,
+        9
+      ]
+    },
+    {
+      "origen": "Actividad 1",
+      "observacion": "Sugerencia inicial de coordinar incorporación al Grupo 10.",
+      "aplicacion": "El usuario confirmó que es el único integrante. La carátula conserva Grupo 1 y su nombre como coordinador. No se presume incorporación al Grupo 10.",
+      "estado": "aclarada por el usuario",
+      "paginas": [
+        1
+      ]
+    },
+    {
+      "origen": "Actividad 2",
+      "observacion": "Completar fuentes APA, actualizar el sustento de misión y visión y dibujar el organigrama.",
+      "aplicacion": "Las referencias empresariales se conservan en fuentes. Se cita la Guía de Compromisos Éticos, sección 02, para misión y visión y el Reporte Integrado 2025 para el propósito vigente. Figura 1 muestra Directorio, Gerencia General y las vicepresidencias vinculadas.",
+      "estado": "aplicada",
+      "paginas": [
+        3,
+        4,
+        13
+      ]
+    },
+    {
+      "origen": "Actividad 2",
+      "observacion": "Separar restricciones, precisar el motivador externo y explicar el supuesto de 48 horas. Incluir clientes e inversionistas en stakeholders.",
+      "aplicacion": "La T2 usa un subtítulo explícito de restricciones. El motivador de O1 es el origen verificable exigido en mercados de destino. Las 48 h suponen un día de reunir documentos y otro de validación, con medición real en mes 1. La matriz incluye clientes con exigencias de origen e inversionistas.",
+      "estado": "aplicada",
+      "paginas": [
+        5
+      ]
+    },
+    {
+      "origen": "Actividad 2",
+      "observacion": "Considerar geolocalización y explorar el vínculo con la responsabilidad compartida de la RSPO.",
+      "aplicacion": "El reglamento europeo se usa como motivador y criterio de diseño. El modelo incorpora geolocalización. El resultado de O3 puede aportar evidencia a reportes ASG siguiendo los criterios de RSPO, sin equivalencia con su puntuación.",
+      "estado": "incorporada con alcance delimitado",
+      "paginas": [
+        5,
+        9,
+        10,
+        13
+      ]
+    },
+    {
+      "origen": "Actividad 2",
+      "observacion": "Preparar Fase B con actores, BPMN, casos en infinitivo, mapa, cuatro acciones de brecha y vínculo entre objetivos y procesos.",
+      "aplicacion": "La T2 conserva las funciones por actor, BPMN con inicio, fin, decisiones y reproceso resaltado, casos de uso, mapa de apoyo y matrices de brechas y objetivos. Su operación actual se identifica como modelo a contrastar.",
+      "estado": "aplicada",
+      "paginas": [
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "origen": "T1, citada en Actividad 3 y confirmada en Actividad 4",
+      "observacion": "Incorporar en O1 el 42,16 % de volumen trazable ya citado en diagnóstico.",
+      "aplicacion": "Actividad 4 incorporó la referencia y el docente la reconoció. La T2 la conserva con reporte, página y denominador. El objetivo de 90 % corresponde al número de lotes del piloto al cierre del mes 6. No se calcula mejora en puntos porcentuales entre ambos indicadores.",
+      "estado": "aplicada y reconocida por el docente",
+      "paginas": [
+        3,
+        5,
+        10,
+        13
+      ]
+    },
+    {
+      "origen": "Actividad 3",
+      "observacion": "Dibujar la tarea del Responsable de Compras y la subsanación del proveedor.",
+      "aplicacion": "El BPMN de Actividad 4 incorporó Resolver excepción con entrada de la decisión y retorno al seguimiento, y Subsanar y remitir evidencia en el pool externo. T2 conserva los diagramas y explica el retorno al cotejo.",
+      "estado": "aplicada en Actividad 4 y conservada",
+      "paginas": [
+        6,
+        8
+      ],
+      "diagramas": [
+        "Flujo AS IS actualizado.drawio"
+      ]
+    },
+    {
+      "origen": "Actividad 3",
+      "observacion": "Separar los casos de uso de negocio, agregar acciones faltantes y dibujar la relación de Compras y Sostenibilidad.",
+      "aplicacion": "El analista revisa documentos, sigue pendientes y registra el resultado verificado en acciones distintas. Recepción comunica diferencias. La flecha verde une Compras con Riesgos y sostenibilidad en el mapa.",
+      "estado": "aplicada en Actividad 4 y conservada",
+      "paginas": [
+        7
+      ],
+      "diagramas": [
+        "Casos de uso AS IS actualizados.drawio",
+        "04_Mapa_de_procesos_actualizado.drawio"
+      ]
+    },
+    {
+      "origen": "Actividad 4",
+      "observacion": "Precisar soporte real de A02, canal de A03 y herramientas informales mediante consulta a Recepción o Compras.",
+      "aplicacion": "La T2 precisó nombres, roles y datos. Para A02 se documentó B2M como consulta de guías de materiales por orden de compra, sin extrapolarlo al sistema interno de cotejo del lote. Para A03 se describió el intercambio de evidencia, sin atribuirle un canal ya operativo. El TO BE define ficha CSV de Recepción y buzón dedicado de Compras.",
+      "estado": "resuelta en diseño, validación interna del AS IS pendiente",
+      "paginas": [
+        11,
+        12,
+        13
+      ],
+      "verificacion_faltante": "Seguir un lote real con las áreas para identificar soporte, canal y herramientas informales. No hay entrevista ni registro de lote verificado en los materiales."
+    },
+    {
+      "origen": "Actividad 4",
+      "observacion": "Dibujar cómo A01, A02 y A03 se conectan con el nuevo módulo.",
+      "aplicacion": "El AS IS grafica la conciliación manual. El TO BE dibuja las tres entradas a la capa de proceso: origen desde A01, ficha CSV desde A02 y adjuntos por lote desde A03. Presentación, proceso y datos quedan separados. Tecnología debe confirmar permisos y mecanismo de acceso a A01.",
+      "estado": "aplicada como propuesta",
+      "paginas": [
+        11,
+        12
+      ],
+      "diagramas": [
+        "06_Aplicaciones_AS_IS.drawio",
+        "07_Aplicaciones_TO_BE.drawio"
+      ]
+    },
+    {
+      "origen": "Actividad 4",
+      "observacion": "Ampliar los casos de uso de aplicaciones por actor.",
+      "aplicacion": "Nueve interacciones para cuatro actores. Recepción registra el cotejo y consulta historial. El analista de Compras solicita subsanación, recibe el aviso de evidencia corregida y registra el resultado. Sostenibilidad revisa la geolocalización y evidencia y registra conformidad u observación. El responsable de Compras revisa vencidos y consulta decisiones y excepciones.",
+      "estado": "aplicada",
+      "paginas": [
+        12
+      ],
+      "diagramas": [
+        "08_Casos_de_uso_aplicaciones.drawio"
+      ]
+    },
+    {
+      "origen": "Actividad 4",
+      "observacion": "Incluir geolocalización de Parcela, fuente y fecha de verificación conforme a la recomendación sobre el reglamento europeo.",
+      "aplicacion": "Parcela guarda área, latitud y longitud, polígono cuando corresponda, fuente y fecha de verificación. Se prevén seis decimales como mínimo y polígono para parcelas de palma mayores de cuatro hectáreas. El dato se incorpora en el modelo lógico, controles, recorrido, brecha y requisito.",
+      "estado": "aplicada como criterio de diseño",
+      "paginas": [
+        5,
+        9,
+        10,
+        13
+      ],
+      "diagramas": [
+        "05_Modelo_logico.drawio"
+      ]
+    },
+    {
+      "origen": "Actividad 4",
+      "observacion": "Conservar los aciertos del expediente por asociación y los cortes de medición.",
+      "aplicacion": "Lote_Parcela vincula varios orígenes con un lote. Evidencia referencia una asociación concreta, con versión, dictamen, validador y fecha. Los cortes conservan responsable y casos abiertos en ese momento aunque cambie la asignación después.",
+      "estado": "conservada",
+      "paginas": [
+        9,
+        10
+      ]
+    }
+  ],
+  "base_tecnica_para_continuar": {
+    "organizacion": "Alicorp S.A.A. El tramo pertenece a Compras con participación de Recepción y Sostenibilidad. Industrias del Espino queda fuera del proceso interno modelado.",
+    "dolor": "Al recibir aceite crudo de palma, es difícil verificar oportunamente el origen de cada lote cuando faltan pruebas o las referencias están dispersas. Repite la revisión, la solicitud de corrección y el cotejo.",
+    "alcance": "Piloto propuesto de 6 meses, un punto de recepción del Callao y hasta dos proveedores directos vinculados a extractoras de Ucayali. Revisión al mes 4. Alcance operativo desde el ingreso físico hasta verificar origen o gestionar el pendiente. Se excluyen otros insumos, operaciones de fincas y extractoras, almacén posterior, producción y certificación. La sede exacta y los proveedores se eligen al inicio.",
+    "objetivos": [
+      {
+        "id": "O1",
+        "definicion": "Lotes verificados al corte del mes sobre los lotes recibidos ese mes, incluidos los pendientes en el denominador.",
+        "base": "42,16 % por volumen de Alicorp S.A.A. como referencia externa al piloto.",
+        "meta": "Al menos 90 % por número de lotes en mes 6."
+      },
+      {
+        "id": "O2",
+        "definicion": "Horas promedio desde el ingreso físico hasta registrar el lote verificado. Mostrar los abiertos por separado con su antigüedad.",
+        "base": "48 h estimadas, por medir y validar en mes 1.",
+        "meta": "Hasta 24 h en mes 6."
+      },
+      {
+        "id": "O3",
+        "definicion": "Pendientes abiertos con responsable entre los abiertos al corte semanal. Si el total es cero, registrar «sin pendientes». Guardar el corte.",
+        "base": "Por medir en mes 1.",
+        "meta": "100 % desde mes 3."
+      }
+    ],
+    "modelo_b": "Recepción coteja el ingreso. Compras revisa y abre el pendiente si hay faltante o diferencia. El responsable de Compras resuelve excepciones, el proveedor subsana y se repite el cotejo. Sostenibilidad valida origen y evidencia. Compras registra la decisión solo tras el cotejo conforme y la validación de las parcelas.",
+    "modelo_c": "Expediente único por lote; proveedor y extractora vinculados con Lote; Lote_Parcela asocia todas las parcelas y Evidencia documenta cada asociación. Decisión y Pendiente conservan responsable, estado y fechas. Guardar la historia y los cortes, limitar datos personales y accesos por función.",
+    "aplicaciones": [
+      {
+        "codigo": "A01",
+        "actual": "Plataforma de trazabilidad y monitoreo de palma documentada en el Reporte Integrado 2024, p. 59.",
+        "propuesta": "Reutilizar referencias de origen en el nuevo módulo. Confirmar cobertura, permisos, formato de intercambio y posible integración."
+      },
+      {
+        "codigo": "A02",
+        "actual": "Función de registro de ingreso y cotejo. El manual de eBIZ, p. 5, documenta consulta de guías en B2M. El soporte interno de recepción de palma no está acreditado.",
+        "propuesta": "Ficha CSV con código de lote, fecha, número de guía y resultado del cotejo. La carga se vincula con el expediente."
+      },
+      {
+        "codigo": "A03",
+        "actual": "Función de intercambio documental entre proveedor y Compras. Canal actual para evidencia y subsanación de origen sin identificar.",
+        "propuesta": "Buzón dedicado de Compras. Código de lote en el asunto y adjuntos versionados en el expediente. Compras recibe y gestiona correcciones."
+      }
+    ],
+    "decision": "Construir una ampliación o módulo pequeño conectado a A01, sujeto a la validación de Tecnología. Mantener consulta de origen y evaluación de proveedores. No se eligió producto, proveedor de nube, hardware, ERP ni un método automático de integración.",
+    "prueba_prevista": "Recorrer con las tres áreas un lote conforme y otro con subsanación. Verificar que el expediente mantiene las versiones, la decisión, el responsable y los datos al corte. Es una prueba propuesta, aún no ejecutada."
+  },
+  "fuentes_clave_para_verificar": [
+    {
+      "tema": "Trazabilidad 76,18 % y 42,16 %",
+      "fuente": "Reporte Integrado 2025 de Alicorp, p. 94, tablas 57 y 58. Tabla 57: grupo, finca a molino. Tabla 58: 42,16 % de la columna Alicorp S.A.A., volumen comprado en Perú trazable a polígono. No usar la columna consolidada de Alicorp e IDE.",
+      "url": "https://www.alicorp.com.pe/s3/media/PDF/reporte_integrado_2025_esp.pdf"
+    },
+    {
+      "tema": "A01 y justificación del Callao",
+      "fuente": "Reporte Integrado 2024 de Alicorp, p. 59.",
+      "url": "https://www.alicorp.com.pe/media/PDF/REPORTE-INTEGRADO-ALICORP-2024-VF.pdf"
+    },
+    {
+      "tema": "Guías de materiales y límites de B2M",
+      "fuente": "Manual B2M de eBIZ para proveedores del Grupo Alicorp, p. 5; las secciones de facturación no acreditan el canal de evidencia de origen.",
+      "url": "https://www.alicorp.com.pe/media/PDF/Manual-de-navegacion-B2M.pdf"
+    },
+    {
+      "tema": "Geolocalización",
+      "fuente": "Reglamento (UE) 2023/1115, arts. 2.28 y 9.1.d, versión consolidada consultada al 18 de septiembre de 2026. Usado como criterio de diseño, sin certificar cumplimiento.",
+      "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?qid=1789224411959&uri=CELEX%3A02023R1115-20260918"
+    },
+    {
+      "tema": "Modelo del curso",
+      "fuente": "Manual de Gestión de Procesos de Negocios AC4363. Fase B, pp. 48–55; Fase C, pp. 57–74; Fases D y E, pp. 75–84. Caso GymFit como modelo para la Actividad 5.",
+      "ruta": "cursos/Gestión de procesos de negocio/2.- Manual 2026 04 Gestión de Procesos de Negocios (4363).pdf"
+    }
+  ],
+  "actividad_5": {
+    "estado": "Consigna y rúbrica verificadas. Solución por desarrollar.",
+    "consigna": "Tareas/Tareas - Gestión de procesos de negocio/Actividad 5/GPN_5442_Semana5_Actividad5_Blackboard.pdf",
+    "entrega": "Lunes 7 de diciembre de 2026, 23:59. La consigna indica modalidad grupal y que el coordinador sube a Blackboard un solo Word o PDF con el documento completo y las fases D y E después de C, incorporando las observaciones de la Actividad 4.",
+    "indicio_de_clase": {
+      "fuente": "cursos/Gestión de procesos de negocio/Semana 04 - Arquitectura de datos y aplicaciones - Fase C de TOGAF.txt",
+      "tramo": "02:14:38 a 02:15:10",
+      "contenido": "Se anunciaron tema 7 de arquitectura tecnológica (Fase D, inventario de hardware/software y brecha tecnológica) y tema 8 de oportunidades y soluciones (Fase E, agrupar brechas en proyectos y hoja de ruta). Esto anuncia teoría de la próxima sesión y no fija el alcance de la Actividad 5."
+    },
+    "ruta": [
+      "Aplicar la consigna y rúbrica de Actividad 5. Usar las páginas 75 a 84 ya revisadas del manual como modelo. Si se incorpora material de la semana 5, verificar sus aclaraciones de alcance y coordinación.",
+      "Abrir el Word vigente de la T2 y cotejar cualquier nueva retroalimentación con las observaciones y páginas de este registro. Mantener la relación entre dolor, objetivos, brechas y evidencia de origen. Usar la carpeta de diagramas para localizar las versiones editables.",
+      "En Fase D, documentar inventarios y diagramas AS IS y TO BE, comparar nube e infraestructura propia y construir la matriz de brechas. Llevar a tecnología los requisitos descritos en Fase C: vínculo con A01, ficha de recepción, buzón, expediente, permisos, historial y cortes. Distinguir los datos operativos confirmados, los que requieren validación y las propuestas.",
+      "En Fase E, reunir las brechas de negocio, datos, aplicaciones y tecnología, agruparlas en al menos tres paquetes y plantear al menos una arquitectura de transición. Justificar el enfoque en cinco a ocho líneas y ordenar los paquetes según valor, dependencias, riesgo y restricciones.",
+      "Integrar solo las secciones que pida la nueva consigna y las correcciones justificadas. Mantener redacción breve, cuadros legibles y decisiones explícitas. Actualizar este registro y ESTADO_PROYECTO.md con la versión, las observaciones nuevas y su evidencia."
+    ],
+    "por_confirmar": [
+      "Calificación y retroalimentación de T2 en espera de revisión.",
+      "Sección de la carátula.",
+      "Planta o punto de recepción exacto, proveedores elegidos, fuentes de operación, soportes de A02 y A03, herramientas informales y permisos de acceso e intercambio con A01."
+    ]
+  }
+}

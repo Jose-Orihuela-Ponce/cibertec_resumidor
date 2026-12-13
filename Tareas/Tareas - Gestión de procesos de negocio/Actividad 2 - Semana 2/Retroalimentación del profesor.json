@@ -1,0 +1,34 @@
+{
+  "curso": "Gestión de procesos de negocio",
+  "semana": 2,
+  "actividad": 2,
+  "informe": "Actividad 2 - Alicorp.pdf",
+  "autor": "Profesor del curso",
+  "texto_original": "**Alicorp**\n\nRetroalimentación de la Actividad 2 (Alicorp)\n\nEstimado José Alfredo:\n\nGracias por la Actividad 2. Tu documento destaca por su claridad y precisión: cada sección dice lo necesario y todas se conectan con el mismo problema, el origen comprobable del aceite de palma.\n\nEl proyecto tecnológico está muy bien acotado: un registro digital que vincula cada lote con su finca, su extractora y su evidencia de origen, y que señala los lotes que requieren revisión. Los principios son muy concretos y verificables. Destaco “un código por lote”, que evita duplicar datos entre Compras, Recepción y Sostenibilidad, y “acceso según función”, que separa el registro de la validación y deja constancia de quién revisó cada evidencia; ese es un criterio de control interno muy valioso. El equipo de arquitectura incluye al patrocinador y al responsable de recepción, que ejecuta el control en el día a día. Los objetivos tienen indicador, línea base y meta, y es un acierto reconocer que el 76% es una referencia general de la empresa y que medirás la línea base propia del piloto al inicio. El alcance está bien delimitado, las restricciones son realistas, sobre todo la dependencia de los datos que entreguen las fincas y las extractoras, y la matriz de stakeholders incluye al proveedor del piloto. También corregiste los espacios donde faltaban las citas en la Actividad 1.\n\nHay algunos puntos por mejorar en este mismo documento. El más importante es que todavía no tiene lista de fuentes. Las cifras centrales de tu trabajo, como el 76% de trazabilidad, las más de 150 marcas, la certificación ISO 9001 y el crecimiento de 1,2% del mercado de pastas, necesitan su referencia en formato APA con enlace, y la misión y la visión deben citar la memoria de la que provienen. Sobre ese punto, la memoria citada es de 2021; revisa el reporte integrado más reciente de Alicorp y actualízalas. El organigrama está presentado como una tabla de niveles; reemplázalo por un organigrama gráfico simple que muestre la jerarquía. En la cadena de valor, aclara que Industrias del Espino es una empresa del mismo grupo económico y no un área de Alicorp, porque eso define los límites de tu proceso. En la sección 8, agrega el subtítulo “Restricciones” antes de los tres puntos.\n\nTambién te sugiero precisar dos elementos de la Fase A. El motivador externo de tu primera meta describe una acción de los proveedores; un motivador externo explica por qué la empresa debe cambiar, por ejemplo las exigencias de los compradores internacionales o las evaluaciones de la RSPO. Y explica cómo estimaste la línea base de 48 horas para verificar un lote. En la matriz de stakeholders, considera agregar a los clientes que exigen un origen libre de deforestación y a los inversionistas, como se sugirió en la Actividad 1.\n\nComo aporte de consultoría, te dejo dos recomendaciones. La primera: revisa normas de mercados internacionales como el reglamento de la Unión Europea sobre productos libres de deforestación, que incluye el aceite de palma y exige conocer la ubicación geográfica de las parcelas de origen. Úsalo como motivador externo y como requerimiento de datos: si incorporas desde ya las coordenadas de la finca en el registro de cada lote, tu arquitectura de datos quedará alineada con lo que piden los mercados más exigentes. La segunda: el ranking de responsabilidad compartida de la RSPO evalúa justamente la trazabilidad, y los resultados de tu piloto podrían alimentar ese indicador corporativo.\n\nPara la Actividad 3 continuarás con el mismo proceso y el mismo proyecto, y agregarás la Fase B a este documento. Te sugiero trabajarla así. En la matriz de actores, describe lo que hoy hacen el responsable y el analista de Compras, el responsable de Sostenibilidad, el responsable de recepción y el proveedor. En el diagrama AS IS en BPMN, dibuja un carril por actor, desde que el proveedor envía la información del lote hasta que Compras lo da por verificado o lo deja pendiente, y marca con color los puntos donde hoy falta la evidencia de origen o se busca en distintos archivos. En los casos de uso, usa verbos en infinitivo, como “registrar el lote” o “validar el origen”. En el mapa de procesos, ubica el abastecimiento de palma dentro de los procesos de apoyo de Alicorp, porque Compras es una actividad de soporte. En la matriz de brechas, usa los términos eliminar, implementar, mejorar o mantener; por ejemplo, eliminar la búsqueda de evidencia en archivos dispersos, implementar el código único por lote y mantener la evaluación de proveedores que ya realiza Compras. Y en la matriz de objetivos versus procesos, relaciona tus tres objetivos con las áreas que los impactan. Entrega el documento completo con estas correcciones incorporadas.",
+  "anotaciones": [
+    {
+      "seccion": "Fuentes, misión y visión",
+      "resumen": "Agregar una lista de fuentes en APA con enlaces para el 76% de trazabilidad, las más de 150 marcas, ISO 9001 y el crecimiento de 1,2% del mercado de pastas. Revisar el reporte integrado más reciente de Alicorp para actualizar y citar la misión y la visión."
+    },
+    {
+      "seccion": "Presentación y cadena de valor",
+      "resumen": "Dibujar un organigrama que muestre la jerarquía, aclarar que Industrias del Espino es una empresa del mismo grupo económico y agregar el subtítulo «Restricciones» en la sección 8."
+    },
+    {
+      "seccion": "Fase A",
+      "resumen": "Reformular el motivador externo de la primera meta, explicar cómo se estimó la línea base de 48 horas y considerar a los clientes que exigen un origen libre de deforestación y a los inversionistas en la matriz de stakeholders."
+    },
+    {
+      "seccion": "Recomendaciones de consultoría",
+      "resumen": "Revisar el reglamento de la Unión Europea sobre productos libres de deforestación como posible motivador externo y considerar las coordenadas de la finca como dato de cada lote. Explorar cómo los resultados del piloto podrían alimentar el indicador de responsabilidad compartida de la RSPO."
+    },
+    {
+      "seccion": "Actividad 3 — Fase B",
+      "resumen": "Continuar con el mismo proceso y proyecto. Describir los roles actuales en la matriz de actores y modelar el AS IS en BPMN con un carril por actor, marcando dónde falta evidencia o se busca en distintos archivos. Redactar los casos de uso en infinitivo y ubicar el abastecimiento de palma en los procesos de apoyo."
+    },
+    {
+      "seccion": "Actividad 3 — Brechas y entrega",
+      "resumen": "Usar eliminar, implementar, mejorar o mantener en la matriz de brechas. Relacionar los tres objetivos con las áreas que los impactan en la matriz de objetivos versus procesos. Entregar el documento completo con la Fase B y las correcciones incorporadas."
+    }
+  ]
+}

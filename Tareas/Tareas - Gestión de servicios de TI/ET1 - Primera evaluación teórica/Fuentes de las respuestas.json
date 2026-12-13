@@ -1,0 +1,35 @@
+{
+  "documento": "Tareas\\Tareas - Gestión de servicios de TI\\ET1 - Primera evaluación teórica\\Respuestas ET1 - Gestión de servicios de TI.docx",
+  "pregunta_1": {
+    "fuentes": [
+      "Guía semana 2: temas 2 y 3",
+      "Guía semana 3: temas 3 y 8",
+      "Diapositivas U01 T01, páginas 9 y 10"
+    ],
+    "ejemplos": "Blackboard y soporte de impresora adaptan ejemplos de las guías. El registro de tickets como buena práctica es una aplicación didáctica."
+  },
+  "pregunta_2": {
+    "fuentes": [
+      "Guía semana 2: tema 3",
+      "Diapositivas U01 T01, página 16"
+    ],
+    "complemento": "La distinción sencilla producto frente a servicio y el ejemplo conjunto se redactaron como explicación didáctica. No se atribuyen literalmente al docente. Un producto puede ser físico o digital."
+  },
+  "pregunta_3": {
+    "fuentes": [
+      "Diapositivas U01 T01, página 14",
+      "Guía semana 3: tema 8, indicadores de atención"
+    ],
+    "archivo_pdf": "cursos/Gestión de servicios de TI/recursos del curso/5.- PPT 2025 04 U01 T01 Gestión de Servicios de TI (2401).pdf",
+    "complemento": "El ejemplo de 18 incidentes de 20 y el 90 % es hipotético; no es un dato medido ni un caso narrado en clase."
+  },
+  "pregunta_4": {
+    "fuentes": [
+      "Guía semana 3: temas 3 y 5"
+    ],
+    "ejemplos": "Se adaptan los ejemplos de laboratorios, sedes, especialistas remotos, relevo entre zonas horarias y recuperación de contraseñas. No se afirma que Cibertec opere exactamente con todos estos modelos."
+  },
+  "formato": "Word editable sencillo, sin carátula ni gráficos porque ninguna pregunta los exige. Respuestas de conceptos e indicadores en primera página y seis modalidades de mesa de servicios en segunda.",
+  "estado": "Preparado y revisado visualmente en dos páginas exportadas con Microsoft Word. No presentado ni calificado.",
+  "sha256_docx": "1cff7c49ce71cfec6dfd02bab451b844a5b3b15ee8e4444efbd972130a1fa875"
+}

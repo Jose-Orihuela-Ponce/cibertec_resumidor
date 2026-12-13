@@ -1,0 +1,31 @@
+T2 de Lenguaje de Ciencia de Datos 2
+Ingesta automatizada de llamadas de emergencia de Ventanilla
+
+Archivos
+
+- ingesta_llamadas_ventanilla.py contiene el código de descarga.
+- DATASET_DE_DATOS_LLAMADAS_CENTRAL_EMERGENCIAS.csv es la copia incluida
+  para consultar los datos sin conexión.
+- requerimientos.txt indica las dependencias del script.
+
+Cómo probar la descarga
+
+Con Python 3.11 o posterior y conexión a internet, abra una terminal en
+esta carpeta y ejecute:
+
+    python ingesta_llamadas_ventanilla.py --salida prueba_ventanilla.csv
+
+El comando guarda el resultado en prueba_ventanilla.csv y conserva la
+copia incluida. Si se omite --salida, el script guarda el resultado junto
+al código con el nombre original del CSV. El separador es el punto y coma.
+
+Fuente
+
+Ficha del conjunto de datos en la Plataforma Nacional de Datos Abiertos:
+https://www.datosabiertos.gob.pe/dataset/llamadas-central-de-emergencias-de-la-municipalidad-distrital-de-ventanilla
+
+El script intenta descargar el CSV desde:
+https://www.datosabiertos.gob.pe/sites/default/files/DATASET_DE_DATOS_LLAMADAS_CENTRAL_EMERGENCIAS.csv
+
+Si el enlace oficial falla, intenta la copia archivada del mismo enlace:
+https://web.archive.org/web/20251104185329id_/https://www.datosabiertos.gob.pe/sites/default/files/DATASET_DE_DATOS_LLAMADAS_CENTRAL_EMERGENCIAS.csv

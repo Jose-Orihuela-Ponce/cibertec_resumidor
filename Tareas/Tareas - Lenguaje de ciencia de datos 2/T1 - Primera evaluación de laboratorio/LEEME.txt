@@ -1,0 +1,31 @@
+T1 - LENGUAJE DE CIENCIA DE DATOS 2
+
+Ejecutar desde esta carpeta en PowerShell:
+.\.venv\Scripts\python.exe pregunta_1_api.py
+.\.venv\Scripts\python.exe pregunta_2_web.py
+.\.venv\Scripts\python.exe pregunta_3_limpieza.py
+
+1: login de demostración, Bearer, estado HTTP en consola, normalización y Parquet.
+2: titulares de Perú21, CSV, logs, pausa de 3 segundos, Selenium y captura.
+   Usa el formulario equivalente UnitConverters USD a PEN con 100 dólares.
+   Chrome se ejecuta oculto; la captura queda guardada. Requiere Internet.
+3: crea productos.csv con seis ejemplos, limpia nulos/minúsculas/espacios,
+   TF-IDF char (2,4), KMeans con 2 grupos y random_state=42, inercia y conteos.
+   Cada ejecución vuelve a crear el CSV de ejemplo.
+
+Resultados mínimos:
+resultados/pregunta_1/productos.parquet
+resultados/pregunta_2/titulares.csv
+resultados/pregunta_2/ejecucion.log
+resultados/pregunta_2/tipo_cambio.png
+resultados/pregunta_3/productos_clusterizados.csv
+
+Son ejemplos directos sin try/except ni validaciones adicionales.
+P1 muestra el código HTTP; se omitió su manejo de errores por petición del usuario,
+aunque la consigna lo solicita. El catálogo de Fake Store es público: enviar
+Bearer no significa que el endpoint lo valide. La cuenta usada es ficticia pública.
+La consigna dice pausa de 3 segundos aunque su ejemplo muestra sleep(2).
+No se eliminan filas en el agrupamiento; 2 grupos es el parámetro del examen.
+
+.venv contiene las dependencias. requirements.txt lista las necesarias y
+requirements-lock.txt sus versiones. No se usa .env ni python-dotenv.
